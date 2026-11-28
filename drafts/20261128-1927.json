@@ -1,0 +1,69 @@
+{
+  "pilar": "ia",
+  "formato": "dinheiro",
+  "tema": "IA e carreira: SAP prepara 10 mil cortes enquanto projetos freelance com IA têm orçamentos 52% maiores (OpenAI/Upwork) e prémio salarial de 62% (PwC)",
+  "capa_titulo": "IA corta 10 mil na SAP e dá projetos 52% maiores",
+  "capa_subtitulo": "Onde está o dinheiro da IA no trabalho, segundo os dados mais recentes",
+  "slides": [
+    {
+      "titulo": "A SAP prepara pelo menos 10 mil cortes",
+      "texto": "Segundo a Bloomberg (26/11), a gigante alemã do software, com mais de 110 mil trabalhadores, quer reorganizar-se para a era da IA. Produto, engenharia e vendas estão em foco. A SAP diz que ainda não há decisões.",
+      "destaque": "10 000+"
+    },
+    {
+      "titulo": "Não é um caso isolado",
+      "texto": "Nos EUA, as empresas apontaram a IA como motivo de 121 401 cortes de emprego anunciados até outubro de 2026, cerca de 20% do total, segundo a consultora Challenger, Gray & Christmas.",
+      "destaque": "121 401"
+    },
+    {
+      "titulo": "O outro lado: projetos com IA valem mais",
+      "texto": "Estudo da OpenAI com a Upwork (10/11): na Upwork, os projetos de preço fixo ligados a IA têm orçamentos 52% maiores do que trabalhos comparáveis. Mas o valor por hora é quase igual, com uma diferença de só 1,5%.",
+      "destaque": "+52%"
+    },
+    {
+      "titulo": "O segredo: mais trabalho em cada projeto",
+      "texto": "O dinheiro extra vem de projetos maiores. Os contratos à hora ligados a IA somam cerca de 41% mais horas nos primeiros 90 dias. O cliente não paga a ferramenta: paga quem junta várias tarefas num só serviço.",
+      "destaque": "+41% horas"
+    },
+    {
+      "titulo": "O que encolhe e o que cresce",
+      "texto": "Os pedidos de escrita de conteúdos perderam cerca de 31% do peso na Upwork entre o 1.º semestre de 2025 e o de 2026. Ganharam espaço: campanhas nas redes sociais, vídeo feito com IA, automação de marketing e integração de IA.",
+      "destaque": "-31% escrita"
+    },
+    {
+      "titulo": "Saber usar IA já se nota no salário",
+      "texto": "A PwC analisou mais de mil milhões de anúncios de emprego em seis continentes: as vagas que pedem competências de IA pagam, em média, 62% mais do que vagas comparáveis que não as pedem.",
+      "destaque": "62%"
+    }
+  ],
+  "cta_titulo": "Que tarefas juntarias num só serviço com a ajuda da IA?",
+  "convite_seguir": "A SAP pode cortar 10 mil lugares. Aqui há sempre lugar para mais um: segue @erikson_sequeira.",
+  "legenda": "A mesma tecnologia que pode custar 10 mil empregos na SAP está a dar projetos maiores a quem a sabe usar.\n\nRepara num detalhe do estudo da OpenAI com a Upwork: com IA, o preço por hora quase não muda. O que muda é o tamanho do trabalho. Quem ganha mais não é quem \"escreve prompts\". É quem entrega um pacote completo: texto + imagens + vídeo + publicação automática, tudo num só serviço.\n\nAtenção: o estudo mostra uma associação, não prova que a IA cause estes ganhos. E não conta os trabalhos que desapareceram. A escrita simples, por exemplo, está a perder espaço.\n\nO que isto quer dizer para quem está nos PALOP?\n• O trabalho remoto em plataformas como a Upwork não olha para o teu passaporte. Olha para o que entregas.\n• Não te vendas como \"redator\". Vende um resultado: \"giro as redes sociais do teu restaurante, com vídeos e campanhas\".\n• Há clientes à porta: hotéis, guias turísticos, lojas e empresas da diáspora precisam de marketing e não têm equipa para isso.\n• Começa pequeno: uma ferramenta, um serviço, um primeiro cliente. Depois junta mais tarefas.\n\nComo empreendedor cabo-verdiano, vejo a IA mais como uma forma de fazer mais com a mesma equipa do que como uma ameaça. Mas isso só vale para quem aprende a usá-la.\n\nE tu, estás a usar a IA para cobrar mais ou só para trabalhar mais depressa? Conta nos comentários.\n\nGuarda este post e partilha com quem trabalha por conta própria.\n\nFonte: Bloomberg, CNBC, OpenAI/Upwork, PwC",
+  "hashtags": [
+    "inteligenciaartificial",
+    "carreira",
+    "freelancer",
+    "trabalhoremoto",
+    "empreendedorismo"
+  ],
+  "alt_text": "Carrossel sobre IA e carreira: a SAP prepara pelo menos 10 mil cortes, enquanto projetos freelance com IA têm orçamentos 52% maiores e vagas com IA pagam 62% mais.",
+  "story_gancho": "A SAP prepara 10 mil cortes por causa da IA, mas os projetos com IA têm orçamentos 52% maiores. Porquê?",
+  "fontes": [
+    "https://cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+    "https://bloomberg.com/news/articles/2026-11-26/sap-weighs-cutting-at-least-10-000-positions-in-ai-restructuring",
+    "https://www.unite.ai/openai-study-finds-ai-freelance-projects-carry-larger-budgets/",
+    "https://www.techrepublic.com/article/news-openai-upwork-ai-freelance-project-budgets/",
+    "https://exame.com/inteligencia-artificial/habilidade-em-inteligencia-artificial-ja-rende-salario-62-maior-aponta-pesquisa/"
+  ],
+  "id": "20261128-1927",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ]
+}

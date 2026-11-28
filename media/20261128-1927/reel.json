@@ -1,0 +1,104 @@
+{
+  "cenas": [
+    {
+      "fala": "SAP prepara pelo menos 10 mil cortes. Mas há quem ganhe mais com a IA.",
+      "palavra_chave": "SAP",
+      "destaque": "10 mil",
+      "imagem_busca": "SAP headquarters Walldorf"
+    },
+    {
+      "fala": "Segundo a Bloomberg, a gigante alemã quer reorganizar-se para a IA. Ainda sem decisões, diz a SAP.",
+      "palavra_chave": "reorganizar-se",
+      "destaque": null,
+      "imagem_busca": "SAP office building"
+    },
+    {
+      "fala": "Nos EUA, a IA foi apontada como motivo de 121 401 cortes até outubro.",
+      "palavra_chave": "cortes",
+      "destaque": "121 401",
+      "imagem_busca": "empty office desks"
+    },
+    {
+      "fala": "Só que, na Upwork, os projetos com IA têm orçamentos 52% maiores.",
+      "palavra_chave": "orçamentos",
+      "destaque": "52%",
+      "imagem_busca": "freelancer working laptop"
+    },
+    {
+      "fala": "Mas o valor por hora é quase igual. O segredo é fazer mais: 41% mais horas.",
+      "palavra_chave": "segredo",
+      "destaque": "41%",
+      "imagem_busca": "clock laptop desk"
+    },
+    {
+      "fala": "O cliente não paga a ferramenta. Paga quem junta várias tarefas num só serviço.",
+      "palavra_chave": "tarefas",
+      "destaque": null,
+      "imagem_busca": "handshake business meeting"
+    },
+    {
+      "fala": "E o melhor: segundo a PwC, vagas com competências de IA pagam 62% mais.",
+      "palavra_chave": "pagam",
+      "destaque": "62%",
+      "imagem_busca": "PwC office building"
+    },
+    {
+      "fala": "E tu, que tarefas juntarias num só serviço com a IA?",
+      "palavra_chave": "juntarias",
+      "destaque": null,
+      "imagem_busca": "person thinking laptop"
+    }
+  ],
+  "pronuncias": [
+    {
+      "escrito": "SAP",
+      "dito": "ésse-á-pê"
+    },
+    {
+      "escrito": "IA",
+      "dito": "i-á"
+    },
+    {
+      "escrito": "EUA",
+      "dito": "é-u-á"
+    },
+    {
+      "escrito": "Bloomberg",
+      "dito": "blúmbergue"
+    },
+    {
+      "escrito": "Upwork",
+      "dito": "âp-uârk"
+    },
+    {
+      "escrito": "PwC",
+      "dito": "pê-dâbliu-cê"
+    },
+    {
+      "escrito": "121 401",
+      "dito": "cento e vinte e um mil quatrocentos e um"
+    },
+    {
+      "escrito": "52%",
+      "dito": "cinquenta e dois por cento"
+    },
+    {
+      "escrito": "41%",
+      "dito": "quarenta e um por cento"
+    },
+    {
+      "escrito": "62%",
+      "dito": "sessenta e dois por cento"
+    }
+  ],
+  "convite_falado": "Tecnologia, negócios e IA juntos num só serviço. Chama-se seguir a página.",
+  "convite_seguir": "Tecnologia, negócios e IA juntos num só serviço. Chama-se @erikson_sequeira, e é grátis.",
+  "legenda": "A mesma IA que pode custar 10 mil lugares na SAP está a fazer subir o valor de outros projetos.\n\nSegundo a Bloomberg, a SAP quer reorganizar-se para a era da IA. A empresa diz que ainda não há decisões. Nos EUA, as empresas apontaram a IA como motivo de 121 401 cortes anunciados até outubro.\n\nSó que há o outro lado. Na Upwork, os projetos de preço fixo ligados a IA têm orçamentos 52% maiores. O valor por hora quase não muda: o dinheiro vem de projetos maiores. A escrita de conteúdos perdeu peso, enquanto o vídeo com IA, a automação de marketing e a integração de IA ganharam espaço. E, segundo a PwC, as vagas que pedem competências de IA pagam em média 62% mais.\n\nCom trabalho remoto, quem está em Cabo Verde, Angola ou Moçambique pode concorrer a estes projetos.\n\nQue tarefas juntarias num só serviço com a ajuda da IA?\n\nFonte: Bloomberg, CNBC, OpenAI/Upwork, PwC",
+  "hashtags": [
+    "inteligenciaartificial",
+    "freelancer",
+    "trabalhoremoto",
+    "carreira",
+    "palop"
+  ]
+}
