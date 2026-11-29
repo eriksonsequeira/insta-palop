@@ -81,7 +81,14 @@ class Escolhas(BaseModel):
     escolhas: list[Escolha]
 
 
-def pick(cenas: list, work: Path) -> dict[int, dict]:
+ILLUSTRATIVE = ("És editor de vídeo de Reels. Para cada cena, vê as imagens candidatas (usa a ferramenta Read para abrir "
+                "cada ficheiro na pasta atual) e escolhe a que MELHOR ILUSTRA a ideia da fala, como imagem de apoio "
+                "(b-roll) num Reel moderno: nítida, bonita, com pessoas ou objetos reais, que se perceba num relance.\n"
+                "Rejeita só: má qualidade, texto dominante, logótipos de marcas que não são o assunto, conteúdo "
+                "embaraçoso, violento ou sexual, ou imagens que contradigam a fala. Se nenhuma servir, null.\n\n")
+
+
+def pick(cenas: list, work: Path, illustrative: bool = False) -> dict[int, dict]:
     """Descarrega candidatas por cena e pede ao Claude (que vê as imagens) para escolher. Devolve {cena: info}."""
     d = work / "cand"
     d.mkdir(parents=True, exist_ok=True)
@@ -107,7 +114,8 @@ def pick(cenas: list, work: Path) -> dict[int, dict]:
             lines.append(f"Cena {ci}: \"{c.fala}\" (procurei: {q}) → candidatas: {', '.join(files)}")
     if not lines:
         return {}
-    prompt = (
+    prompt = ((ILLUSTRATIVE + "\n".join(lines) + "\n\nResponde com uma escolha por cena listada (ficheiro = nome exato, ou null).")
+              if illustrative else None) or (
         "És editor de vídeo. Para cada cena de um Reel, vê as imagens candidatas (usa a ferramenta Read para abrir "
         f"cada ficheiro na pasta atual) e escolhe a que MOSTRA MESMO aquilo de que a cena fala, com boa qualidade.\n"
         "Regras: rejeita imagens irrelevantes, de má qualidade, com texto ilegível dominante, mapas/diagramas confusos, "

@@ -13,7 +13,7 @@ cenas = json.loads((d / "plano.json").read_text())["cenas"]
 objs = [SimpleNamespace(imagem_busca=c["imagem_busca"] if c["layout"] in ("dividido", "imagem") else "",
                         fala=" ".join(w["text"] for w in words[c["de"]:c["ate"] + 1])) for c in cenas]
 work = d / "_work"
-chosen = refimages.pick(objs, work)
+chosen = refimages.pick(objs, work, illustrative=True)
 out = d / "img"
 out.mkdir(exist_ok=True)
 meta = {}
