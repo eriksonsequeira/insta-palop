@@ -59,6 +59,19 @@ def pixabay(query: str, limit: int = 3) -> list[dict]:
              "titulo": h.get("tags", "")} for h in hits[:limit]]
 
 
+def pexels(query: str, limit: int = 4) -> list[dict]:
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key:
+        return []
+    try:
+        photos = requests.get("https://api.pexels.com/v1/search", headers={"Authorization": key},
+                              params={"query": query, "per_page": 8, "size": "medium"}, timeout=30).json().get("photos", [])
+    except Exception:  # noqa: BLE001
+        return []
+    return [{"url": p["src"]["large2x"], "fonte": "Pexels", "autor": p.get("photographer", ""), "licenca": "pexels",
+             "titulo": p.get("alt") or query} for p in photos[:limit]]
+
+
 class Escolha(BaseModel):
     cena: int
     ficheiro: str | None
@@ -79,7 +92,7 @@ def pick(cenas: list, work: Path) -> dict[int, dict]:
         if not q:
             continue
         files = []
-        for k, cand in enumerate(commons(q) + pixabay(q)):
+        for k, cand in enumerate(pexels(q) + pixabay(q) + commons(q, limit=2)):
             try:
                 raw = requests.get(cand["url"], headers=UA, timeout=60).content
                 im = Image.open(io.BytesIO(raw)).convert("RGB")

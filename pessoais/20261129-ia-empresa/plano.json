@@ -1,0 +1,300 @@
+{
+ "cenas": [
+  {
+   "de": 0,
+   "ate": 3,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 4,
+   "ate": 10,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 11,
+   "ate": 17,
+   "layout": "dividido",
+   "imagem_busca": "modern empty office",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 18,
+   "ate": 23,
+   "layout": "imagem",
+   "imagem_busca": "humanoid robot office",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 24,
+   "ate": 30,
+   "layout": "texto",
+   "imagem_busca": "",
+   "texto": "Sem contratar dezenas de pessoas",
+   "destaque": null
+  },
+  {
+   "de": 31,
+   "ate": 38,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 39,
+   "ate": 45,
+   "layout": "dividido",
+   "imagem_busca": "ai chatbot laptop screen",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 46,
+   "ate": 49,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 50,
+   "ate": 53,
+   "layout": "imagem",
+   "imagem_busca": "data analytics dashboard",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 54,
+   "ate": 61,
+   "layout": "dividido",
+   "imagem_busca": "customer support chat",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 62,
+   "ate": 66,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 67,
+   "ate": 71,
+   "layout": "dividido",
+   "imagem_busca": "social media marketing phone",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 72,
+   "ate": 75,
+   "layout": "imagem",
+   "imagem_busca": "call center agents",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 76,
+   "ate": 81,
+   "layout": "dividido",
+   "imagem_busca": "small business owner laptop",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 82,
+   "ate": 86,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 87,
+   "ate": 90,
+   "layout": "texto",
+   "imagem_busca": "",
+   "texto": "Sem uma empresa enorme",
+   "destaque": null
+  },
+  {
+   "de": 91,
+   "ate": 103,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 104,
+   "ate": 109,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 110,
+   "ate": 113,
+   "layout": "imagem",
+   "imagem_busca": "corporate skyscrapers",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 114,
+   "ate": 117,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 118,
+   "ate": 121,
+   "layout": "texto",
+   "imagem_busca": "",
+   "texto": "Oportunidade para pequenos empreendedores",
+   "destaque": null
+  },
+  {
+   "de": 122,
+   "ate": 127,
+   "layout": "dividido",
+   "imagem_busca": "freelancer working alone laptop",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 128,
+   "ate": 135,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 136,
+   "ate": 139,
+   "layout": "imagem",
+   "imagem_busca": "office team meeting",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 140,
+   "ate": 145,
+   "layout": "texto",
+   "imagem_busca": "",
+   "texto": "O verdadeiro desafio",
+   "destaque": null
+  },
+  {
+   "de": 146,
+   "ate": 156,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 157,
+   "ate": 162,
+   "layout": "dividido",
+   "imagem_busca": "businessman using laptop",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 163,
+   "ate": 168,
+   "layout": "texto",
+   "imagem_busca": "",
+   "texto": "Quem usa IA ultrapassa",
+   "destaque": null
+  },
+  {
+   "de": 169,
+   "ate": 175,
+   "layout": "imagem",
+   "imagem_busca": "paper documents stack desk",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 176,
+   "ate": 184,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 185,
+   "ate": 189,
+   "layout": "dividido",
+   "imagem_busca": "chess pieces board",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 190,
+   "ate": 196,
+   "layout": "texto",
+   "imagem_busca": "",
+   "texto": "2 horas vs 2 dias",
+   "destaque": "2h vs 2 dias"
+  },
+  {
+   "de": 197,
+   "ate": 201,
+   "layout": "dividido",
+   "imagem_busca": "tired worker at desk",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 202,
+   "ate": 208,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 209,
+   "ate": 214,
+   "layout": "texto",
+   "imagem_busca": "",
+   "texto": "O futuro já começou",
+   "destaque": null
+  },
+  {
+   "de": 215,
+   "ate": 220,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  },
+  {
+   "de": 221,
+   "ate": 225,
+   "layout": "cara",
+   "imagem_busca": "",
+   "texto": "",
+   "destaque": null
+  }
+ ]
+}

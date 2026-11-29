@@ -64,3 +64,49 @@ def prepare(src: Path, words_json: Path, out_dir: Path) -> dict:
     dur = cut(src, segs, out_dir / "talk.mp4")
     print(f"[talk] {total:.1f}s → {dur:.1f}s ({len(segs)} blocos, {total - dur:.1f}s de pausas cortadas)")
     return {"duration": round(dur, 3), "words": new_words, "cuts": starts}
+
+
+# ---------------- plano de edição (o Claude como editor) ----------------
+from pydantic import BaseModel, Field  # noqa: E402
+
+from . import brain  # noqa: E402
+
+
+class Cena(BaseModel):
+    de: int = Field(description="índice da 1.ª palavra da cena")
+    ate: int = Field(description="índice da última palavra da cena (inclusive)")
+    layout: str = Field(description="'cara' (pessoa a falar), 'dividido' (imagem em cima, pessoa em baixo), "
+                        "'imagem' (imagem em ecrã inteiro, só voz), 'texto' (frase-chave em letras gigantes)")
+    imagem_busca: str = Field(default="", description="para 'dividido'/'imagem': 2–4 palavras EM INGLÊS de uma FOTO "
+                              "REAL e concreta que ilustre o exemplo (ex.: 'humanoid robot', 'call center agents', "
+                              "'small business owner laptop'); vazio nos outros")
+    texto: str = Field(default="", description="para 'texto': a frase-chave curta (máx. 7 palavras) a mostrar")
+    destaque: str | None = Field(default=None, description="número ou palavra curta para mostrar em grande, ou null")
+
+
+class Plano(BaseModel):
+    cenas: list[Cena]
+
+
+EDIT_RULES = """És um editor de Reels de alta retenção (estilo criadores de tecnologia e negócios).
+Recebes a transcrição de uma pessoa a falar para a câmara, palavra a palavra com índice e tempo (segundos).
+Divide o vídeo em cenas que cobrem TODAS as palavras, por ordem, sem buracos nem sobreposições.
+Regras:
+- Cada cena dura 1,5 a 3,5 s (muda de cena a cada frase ou meia frase). Corta sempre em fim de palavra.
+- Primeiras 3 s: 'cara' (a pessoa a dizer o gancho). Última cena: 'cara'.
+- Mistura: cerca de 40% 'cara', 30% 'dividido', 15% 'imagem', 15% 'texto'. Nunca dois 'texto' seguidos.
+- 'dividido' e 'imagem' quando a fala dá um EXEMPLO concreto (algo que se pode mostrar numa foto real).
+- 'texto' nas frases-chave, viragens e números (com 'destaque' para números: ex. '2h vs 2 dias').
+- As imagens têm de ser coisas reais e reconhecíveis (sem conceitos abstratos que não se fotografam)."""
+
+
+def plan(words: list[dict]) -> Plano:
+    listing = "\n".join(f"{i}: {w['text']} ({w['start']:.1f}s)" for i, w in enumerate(words))
+    res = brain._parse_cli(f"{EDIT_RULES}\n\nTRANSCRIÇÃO:\n{listing}", Plano, tools="", system=False)
+    # garantir cobertura contínua
+    cen = sorted(res.cenas, key=lambda c: c.de)
+    for i, c in enumerate(cen):
+        c.de = 0 if i == 0 else cen[i - 1].ate + 1
+        if i == len(cen) - 1:
+            c.ate = len(words) - 1
+    return Plano(cenas=[c for c in cen if c.de <= c.ate])
