@@ -1,0 +1,88 @@
+{
+  "cenas": [
+    {
+      "fala": "Drones do Walmart? Nasceram em África. Em 2016, a Zipline já levava sangue no Ruanda.",
+      "palavra_chave": "Drones",
+      "destaque": "2016",
+      "imagem_busca": "Zipline drone Rwanda"
+    },
+    {
+      "fala": "Antes, a equipa do hospital conduzia horas por estradas de terra.",
+      "palavra_chave": "estradas",
+      "destaque": null,
+      "imagem_busca": "dirt road Rwanda"
+    },
+    {
+      "fala": "Mas com o drone, a entrega demora entre 15 minutos e uma hora.",
+      "palavra_chave": "minutos",
+      "destaque": "15 minutos",
+      "imagem_busca": "Zipline drone delivery"
+    },
+    {
+      "fala": "Segundo um estudo da Wharton, as mortes de mães por hemorragia pós-parto caíram 51%.",
+      "palavra_chave": "mortes",
+      "destaque": "51%",
+      "imagem_busca": "Rwanda hospital"
+    },
+    {
+      "fala": "Agora, a Zipline vale 21,5 mil milhões de dólares. E o Walmart acordou mais 300 locais.",
+      "palavra_chave": "Walmart",
+      "destaque": "300 locais",
+      "imagem_busca": "Walmart store"
+    },
+    {
+      "fala": "E África continua no mapa. A Costa do Marfim vai ter uma rede de 10 centros.",
+      "palavra_chave": "África",
+      "destaque": "10 centros",
+      "imagem_busca": "Abidjan Ivory Coast"
+    },
+    {
+      "fala": "A lição? Não começou onde era fácil. Começou onde o problema era urgente.",
+      "palavra_chave": "urgente",
+      "destaque": null,
+      "imagem_busca": "Zipline drone launch"
+    },
+    {
+      "fala": "Que problema do teu país merecia uma solução destas?",
+      "palavra_chave": "problema",
+      "destaque": null,
+      "imagem_busca": "Cape Verde island"
+    }
+  ],
+  "pronuncias": [
+    {
+      "escrito": "Walmart",
+      "dito": "uól-márt"
+    },
+    {
+      "escrito": "Zipline",
+      "dito": "zip-láin"
+    },
+    {
+      "escrito": "Wharton",
+      "dito": "uórton"
+    },
+    {
+      "escrito": "51%",
+      "dito": "cinquenta e um por cento"
+    },
+    {
+      "escrito": "21,5 mil milhões",
+      "dito": "vinte e um vírgula cinco mil milhões"
+    },
+    {
+      "escrito": "2016",
+      "dito": "dois mil e dezasseis"
+    }
+  ],
+  "convite_falado": "A Zipline entrega em 15 minutos. Nós entregamos tecnologia no teu feed: segue a página.",
+  "convite_seguir": "A Zipline entrega em 15 minutos. Nós entregamos tecnologia no teu feed: segue @erikson_sequeira.",
+  "legenda": "Drones de entrega: os do Walmart começaram a voar em África, não nos EUA.\n\nEm 2016, a Zipline lançou no Ruanda o seu serviço de entregas autónomas por drone. Foi o primeiro país a fazê-lo. A primeira missão foi levar sangue de urgência a clínicas rurais. Antes, a viagem de carro demorava horas. Com o drone, passou a demorar entre 15 minutos e uma hora.\n\nSegundo um estudo da Wharton com o Ministério da Saúde do Ruanda, as mortes de mães por hemorragia pós-parto caíram 51% nos hospitais servidos por drone.\n\nHoje a Zipline vale 21,5 mil milhões de dólares, tem acordo com o Walmart e quer abrir mais centros em África a partir de 2027.\n\nComo empreendedor cabo-verdiano, vejo aqui uma lição para quem cria startups em África: começa pelo problema mais urgente, não pelo mercado mais fácil.\n\nQue problema do teu país merecia uma solução com drones? Partilha com quem precisa.\n\nFonte: Zipline, Wharton, The Next Web, DroneXL",
+  "hashtags": [
+    "dronesdeentrega",
+    "zipline",
+    "startupsafricanas",
+    "inovacaoemsaude",
+    "empreendedorismo"
+  ]
+}

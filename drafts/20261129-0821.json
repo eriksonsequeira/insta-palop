@@ -1,0 +1,70 @@
+{
+  "pilar": "tecnologia",
+  "formato": "curiosidade — \"Sabias que…?\"",
+  "tema": "Zipline: drones que começaram a levar sangue no Ruanda (2016) e hoje valem 21,5 mil milhões e chegam ao Walmart",
+  "capa_titulo": "Sabias? Os drones do Walmart começaram a voar em África",
+  "capa_subtitulo": "A Zipline começou a levar sangue no Ruanda. Hoje vale 21,5 mil milhões de dólares.",
+  "slides": [
+    {
+      "titulo": "Tudo começou no Ruanda, em 2016",
+      "texto": "A Zipline lançou o seu serviço de entregas autónomas por drone no Ruanda em 2016, o primeiro país a fazê-lo. A primeira missão: levar sangue de urgência a clínicas rurais.",
+      "destaque": "2016"
+    },
+    {
+      "titulo": "Horas de estrada contra minutos de voo",
+      "texto": "Antes, a equipa do hospital conduzia várias horas, muitas vezes por estradas de terra, até ao banco de sangue regional. Com o drone, a entrega demora entre 15 minutos e uma hora.",
+      "destaque": "15 min a 1 h"
+    },
+    {
+      "titulo": "O impacto medido pela ciência",
+      "texto": "Um estudo da Wharton com o Ministério da Saúde do Ruanda concluiu que, nos hospitais servidos por drone, as mortes de mães por hemorragia pós-parto caíram 51%. As de doentes de trauma caíram 30%.",
+      "destaque": "-51%"
+    },
+    {
+      "titulo": "Do Ruanda para o Walmart",
+      "texto": "Em novembro de 2026, a Zipline angariou 1,5 mil milhões de dólares e passou a valer 21,5 mil milhões. No mesmo dia, o Walmart acordou mais 300 locais de entrega por drone nos EUA.",
+      "destaque": "21,5 mil M$"
+    },
+    {
+      "titulo": "África continua no mapa",
+      "texto": "A Zipline quer abrir pelo menos 20 novos centros em África a partir de 2027. Para já, só a Costa do Marfim assinou: 9 novos centros que, com o de Daloa, formam uma rede de 10 para mais de 12 milhões de pessoas.",
+      "destaque": "12 milhões"
+    },
+    {
+      "titulo": "A lição para quem empreende",
+      "texto": "A Zipline não começou onde era fácil. Começou onde o problema era urgente: estradas más, longas distâncias, vidas em risco. Resolveu isso primeiro e hoje tem acordo com o Walmart nos EUA.",
+      "destaque": null
+    }
+  ],
+  "cta_titulo": "Que problema do teu país merecia uma solução destas?",
+  "convite_seguir": "Este post não chegou de drone, mas aterra no teu feed sempre que seguires @erikson_sequeira.",
+  "legenda": "Drones de entrega: a tecnologia que os EUA estão a comprar foi testada primeiro em África.\n\nA Zipline começou no Ruanda, em 2016, a levar sangue a hospitais rurais. Não era um teste de marketing com hambúrgueres. Era a hemorragia pós-parto, uma urgência em que cada hora conta.\n\nO resultado foi medido. Investigadores da Wharton, com o Ministério da Saúde ruandês, publicaram que as mortes de mães por hemorragia pós-parto caíram 51% nos hospitais servidos por drone. E houve outro ganho que poucos referem: o stock de glóbulos vermelhos nesses hospitais caiu 63% e o desperdício de produtos fora de prazo caiu 40%. Menos stock parado, menos dinheiro perdido.\n\nAgora a empresa vale 21,5 mil milhões de dólares, tem a Uber como investidora e parceira (a Uber quer chegar a 1 milhão de entregas por dia com a Zipline até 2029) e um acordo com o Walmart.\n\nNem tudo é simples. No Gana, o Estado acumulou dívidas à empresa e três dos seis centros estão parados desde o final de 2025. A inovação em África também depende de quem paga a conta.\n\nComo empreendedor cabo-verdiano, vejo aqui uma lição clara: as ilhas, o interior e as estradas difíceis não são só obstáculos. Podem ser o laboratório onde nasce uma solução que o mundo inteiro vai querer comprar.\n\nQue problema do teu país merecia uma startup a sério? Diz nos comentários.\n\nPartilha com quem precisa de ver que a inovação também nasce em África.\n\nFonte: Wharton (Universidade da Pensilvânia), Zipline, DroneXL, The Next Web",
+  "hashtags": [
+    "dronesdeentrega",
+    "zipline",
+    "startupsafricanas",
+    "inovacaoafricana",
+    "tecnologianasaude"
+  ],
+  "alt_text": "Carrossel sobre a Zipline: começou a entregar sangue por drone no Ruanda em 2016, reduziu em 51% as mortes maternas por hemorragia, vale 21,5 mil milhões de dólares e planeia 20 novos centros em África.",
+  "story_gancho": "Os drones que vão entregar compras do Walmart começaram a levar sangue no Ruanda, em 2016.",
+  "fontes": [
+    "https://www.zipline.com/newsroom/rwanda-expands-with-zipline-to-become-first-country-in-the-world-with-nationwide-autonomous-delivery-including-africa-s-first-urban-drone-delivery-network",
+    "https://knowledge.wharton.upenn.edu/article/how-rwanda-is-using-drones-to-improve-health-care/",
+    "https://dronexl.co/2026/11/18/zipline-uber-veteran-anthony-le-roux-20-africa-hubs-ghana-debt/",
+    "https://dronexl.co/2026/09/22/zipline-ivory-coast-10-hubs-300-percent-return/",
+    "https://thenextweb.com/news/zipline-1-5bn-raise-21-5bn-valuation-walmart-300-drone-sites",
+    "https://www.unite.ai/?p=504500"
+  ],
+  "id": "20261129-0821",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ]
+}
