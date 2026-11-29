@@ -2,6 +2,7 @@ import React from "react";
 import {
   AbsoluteFill,
   Audio,
+  Img,
   Easing,
   OffthreadVideo,
   Sequence,
@@ -24,6 +25,8 @@ export type Overlay =
   | { type: "vs"; start: number; end: number; left: string; right: string; leftAt: number; rightAt: number }
   | { type: "quote"; start: number; end: number; text: string };
 
+export type TScene = { start: number; end: number; layout: "cara" | "dividido" | "imagem" | "texto"; image?: string; texto?: string; destaque?: string | null };
+
 export type TalkProps = {
   fps: number;
   duration: number;
@@ -36,10 +39,100 @@ export type TalkProps = {
   zooms: number[]; // instantes de corte/zoom
   overlays: Overlay[];
   cta: string;
+  scenes?: TScene[];
 };
 
 const INK = "#FFFFFF";
 const BG = "#07090F";
+
+function sceneAt(scenes: TScene[] | undefined, t: number): { s: TScene | null; i: number } {
+  if (!scenes || !scenes.length) return { s: null, i: -1 };
+  let i = 0;
+  for (let k = 0; k < scenes.length; k++) if (t >= scenes[k].start) i = k;
+  return { s: scenes[i], i };
+}
+
+/* ---------- vídeo contínuo: ecrã inteiro, dividido (em baixo) ou escondido (só voz) ---------- */
+const SceneCamera: React.FC<{ src: string; scenes: TScene[]; speechEnd: number }> = ({ src, scenes, speechEnd }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / fps;
+  const { s, i } = sceneAt(scenes, t);
+  const layout = s?.layout ?? "cara";
+  const since = s ? (t - s.start) * fps : 99;
+  const punch = interpolate(since, [0, 5], [1.08, 1], { extrapolateRight: "clamp", easing: Easing.out(Easing.cubic) });
+  const base = i % 2 === 0 ? 1.0 : 1.13;
+  const drift = 1 + 0.02 * (since / fps / 3);
+  const hidden = layout === "imagem" || layout === "texto";
+  const split = layout === "dividido";
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 0,
+        right: 0,
+        top: split ? 900 : 0,
+        height: split ? 1020 : 1920,
+        overflow: "hidden",
+        opacity: hidden ? 0 : 1,
+        borderTop: split ? "6px solid rgba(255,255,255,.9)" : "none",
+      }}
+    >
+      <div style={{ width: 1080, height: 1920, transform: `translateY(${split ? -330 : 0}px) scale(${(split ? 1.05 : base) * punch * drift})`, transformOrigin: "50% 38%" }}>
+        <OffthreadVideo src={staticFile(src)} endAt={Math.round(speechEnd * fps)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+      </div>
+    </div>
+  );
+};
+
+const SceneArt: React.FC<{ s: TScene; accent: string }> = ({ s, accent }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const dur = Math.max(1, (s.end - s.start) * fps);
+  const kb = interpolate(f, [0, dur], [1.04, 1.14]);
+  const enter = spring({ frame: f, fps, config: { damping: 15, stiffness: 180 } });
+  if (s.layout === "imagem" && s.image) {
+    return (
+      <AbsoluteFill>
+        <Img src={staticFile(s.image)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${kb})`, filter: "brightness(.62) saturate(1.05)" }} />
+        <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,.35) 0%, transparent 30%, rgba(0,0,0,.55) 100%)" }} />
+      </AbsoluteFill>
+    );
+  }
+  if (s.layout === "dividido" && s.image) {
+    return (
+      <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 900, overflow: "hidden", background: BG }}>
+        <Img src={staticFile(s.image)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${kb}) translateY(${(1 - enter) * -60}px)` }} />
+        <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, transparent 70%, rgba(0,0,0,.45) 100%)" }} />
+      </div>
+    );
+  }
+  if (s.layout === "texto") {
+    const words = (s.texto || "").split(" ");
+    const per = Math.max(2, Math.floor((dur * 0.55) / Math.max(1, words.length)));
+    return (
+      <AbsoluteFill style={{ background: BG, justifyContent: "center", padding: "0 170px 200px 80px" }}>
+        <AbsoluteFill style={{ background: `radial-gradient(circle at 75% 20%, ${accent}55 0%, transparent 50%)`, filter: "blur(30px)" }} />
+        {s.destaque && (
+          <div style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: s.destaque.length > 8 ? 120 : 180, lineHeight: 1, color: accent, letterSpacing: "-0.04em", transform: `scale(${0.7 + 0.3 * enter})`, transformOrigin: "left center", marginBottom: 30, position: "relative" }}>
+            {s.destaque}
+          </div>
+        )}
+        <div style={{ fontFamily: DISPLAY, fontWeight: 700, fontSize: words.length <= 3 ? 120 : 96, lineHeight: 1.05, color: INK, letterSpacing: "-0.03em", position: "relative" }}>
+          {words.map((w, i) => {
+            const p = spring({ frame: f - i * per, fps, config: { damping: 14, stiffness: 240 } });
+            return (
+              <span key={i} style={{ display: "inline-block", marginRight: "0.22em", opacity: p, transform: `translateY(${(1 - p) * 40}px)`, color: i === words.length - 1 ? accent : INK }}>
+                {w}
+              </span>
+            );
+          })}
+        </div>
+      </AbsoluteFill>
+    );
+  }
+  return null;
+};
 
 /* ---------- vídeo com zoom que alterna a cada frase (punch-in) ---------- */
 const Camera: React.FC<{ src: string; zooms: number[]; speechEnd: number }> = ({ src, zooms, speechEnd }) => {
@@ -78,13 +171,15 @@ function chunks(words: TWord[]): Chunk[] {
   return out;
 }
 
-const Captions: React.FC<{ words: TWord[]; accent: string }> = ({ words, accent }) => {
+const Captions: React.FC<{ words: TWord[]; accent: string; scenes?: TScene[] }> = ({ words, accent, scenes }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = f / fps;
   const cs = React.useMemo(() => chunks(words), [words]);
+  const lay = sceneAt(scenes, t).s?.layout ?? "cara";
+  const top = lay === "dividido" ? 800 : lay === "imagem" ? 1120 : 1210;
   const c = cs.find((x) => t >= x.start - 0.04 && t < x.end);
-  if (!c) return null;
+  if (!c || lay === "texto") return null;
   const pop = spring({ frame: (t - c.start) * fps, fps, config: { damping: 13, stiffness: 240 } });
   return (
     <div
@@ -92,7 +187,7 @@ const Captions: React.FC<{ words: TWord[]; accent: string }> = ({ words, accent 
         position: "absolute",
         left: 70,
         right: 170,
-        top: 1210,
+        top,
         textAlign: "center",
         fontFamily: BODY,
         fontWeight: 900,
@@ -267,7 +362,26 @@ export const Talk: React.FC<TalkProps> = (p) => {
   const f = useCurrentFrame();
   return (
     <AbsoluteFill style={{ background: BG }}>
-      <Camera src={p.video} zooms={p.zooms} speechEnd={p.speechEnd} />
+      {p.scenes && p.scenes.length ? (
+        <>
+          {p.scenes.map((s, i) => (
+            <Sequence key={`a${i}`} from={Math.round(s.start * fps)} durationInFrames={Math.max(1, Math.round((s.end - s.start) * fps))}>
+              <SceneArt s={s} accent={p.accent} />
+            </Sequence>
+          ))}
+          <SceneCamera src={p.video} scenes={p.scenes} speechEnd={p.speechEnd} />
+          {p.scenes.slice(1).map((s, i) => (
+            <Sequence key={`c${i}`} from={Math.max(0, Math.round(s.start * fps) - 2)} durationInFrames={20}>
+              <Audio src={staticFile(s.layout === "texto" ? "pop.wav" : "whoosh.wav")} volume={s.layout === "texto" ? 0.45 : 0.28} />
+            </Sequence>
+          ))}
+          <Sequence from={0} durationInFrames={20}>
+            <Audio src={staticFile("impacto.wav")} volume={0.7} />
+          </Sequence>
+        </>
+      ) : (
+        <Camera src={p.video} zooms={p.zooms} speechEnd={p.speechEnd} />
+      )}
       {/* escurecer levemente o fundo da zona das legendas para ler melhor */}
       <AbsoluteFill style={{ background: "linear-gradient(180deg, transparent 55%, rgba(0,0,0,.35) 75%, transparent 92%)" }} />
       {p.overlays.map((o, i) => (
@@ -275,7 +389,7 @@ export const Talk: React.FC<TalkProps> = (p) => {
           <OverlayView o={o} accent={p.accent} />
         </Sequence>
       ))}
-      <Captions words={p.words} accent={p.accent} />
+      <Captions words={p.words} accent={p.accent} scenes={p.scenes} />
       <div style={{ position: "absolute", top: 0, left: 0, height: 10, width: `${(f / durationInFrames) * 100}%`, background: p.accent }} />
       <Sequence from={endFrom}>
         <EndCard accent={p.accent} handle={p.handle} cta={p.cta} />
