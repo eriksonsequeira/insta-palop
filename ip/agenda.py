@@ -35,10 +35,24 @@ def tick() -> None:
     today = now.strftime("%Y-%m-%d")
     data = json.loads(FILE.read_text()) if FILE.exists() else {}
     done = data.setdefault(today, [])
-    for k in [k for k in data if k < (now - timedelta(days=7)).strftime("%Y-%m-%d")]:
+    for k in [k for k in data if not k.startswith("_") and k < (now - timedelta(days=7)).strftime("%Y-%m-%d")]:
         data.pop(k)
+    # publicações marcadas à mão: {"nome", "quando": "AAAA-MM-DDTHH:MM" (Lisboa), "wf", "inputs", "substitui"}
+    extras = [e for e in data.get("_extras", []) if e["quando"][:10] == today]
+    replaced = {e.get("substitui") for e in extras if e.get("substitui")}
     due = []
+    for e in extras:
+        at = datetime.fromisoformat(e["quando"]).replace(tzinfo=TZ)
+        if e["nome"] in done or now < at:
+            continue
+        if now - at > timedelta(hours=6):
+            print(f"[agenda] {e['nome']} passou da janela — saltado")
+            done.append(e["nome"])
+            continue
+        due.append((e["nome"], e["quando"][11:], e["wf"], e.get("inputs", {})))
     for name, hhmm, wf, max_late in SLOTS:
+        if name in replaced:
+            continue
         h, m = map(int, hhmm.split(":"))
         at = now.replace(hour=h, minute=m, second=0, microsecond=0)
         if name in done or now < at:
@@ -47,13 +61,16 @@ def tick() -> None:
             print(f"[agenda] {name} ({hhmm}) passou da janela — saltado")
             done.append(name)
             continue
-        due.append((name, hhmm, wf))
+        due.append((name, hhmm, wf, {}))
     if due:
         if _busy():
             print(f"[agenda] pendentes {[d[0] for d in due]}, mas há uma tarefa a correr — fica para a próxima verificação")
         else:
-            name, hhmm, wf = due[0]
-            subprocess.run(["gh", "workflow", "run", wf], check=True)
+            name, hhmm, wf, inputs = due[0]
+            cmd = ["gh", "workflow", "run", wf]
+            for k, v in inputs.items():
+                cmd += ["-f", f"{k}={v}"]
+            subprocess.run(cmd, check=True)
             done.append(name)
             print(f"[agenda] lançado {name} ({hhmm} Lisboa) → {wf}")
     else:

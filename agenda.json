@@ -16,5 +16,17 @@
  ],
  "2026-11-29": [
   "estatisticas"
+ ],
+ "_extras": [
+  {
+   "nome": "reel_pessoal_ia_empresa",
+   "quando": "2026-11-29T19:15",
+   "wf": "reels.yml",
+   "inputs": {
+    "post_id": "pessoal-20261129",
+    "only_publish": "1"
+   },
+   "substitui": "reel_noite"
+  }
  ]
 }
