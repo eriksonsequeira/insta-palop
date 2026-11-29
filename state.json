@@ -175,6 +175,14 @@
       "pilar": "negocios",
       "tema": "Cabo Verde: estadia média dos turistas cai para 4,8 noites no 3.º trimestre de 2026 (INE)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261129-2158",
+      "created": "2026-11-29T21:58+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Desligar o uso das tuas conversas para treinar o ChatGPT (Controlos de dados) e usar o Chat Temporário",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -189,6 +197,7 @@
     "Este post não chegou de drone, mas aterra no teu feed sempre que seguires @erikson_sequeira.",
     "A Zipline entrega em 15 minutos. Nós entregamos tecnologia no teu feed: segue @erikson_sequeira.",
     "Não precisas de esperar até 18 de dezembro pela próxima reviravolta: segue @erikson_sequeira.",
-    "Os turistas ficam 4,8 noites. Tu podes ficar o ano todo: segue @erikson_sequeira."
+    "Os turistas ficam 4,8 noites. Tu podes ficar o ano todo: segue @erikson_sequeira.",
+    "Os teus dados ficam fora do treino. As dicas ficam aqui: segue @erikson_sequeira."
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Desligar o uso das tuas conversas para treinar o ChatGPT (Controlos de dados) e usar o Chat Temporário",
+  "titulo": "ChatGPT: impede que as tuas conversas treinem a IA",
+  "texto": "Definições > Controlos de dados > desliga «Melhorar o modelo para todos». Dados sensíveis? Usa o Chat Temporário: não fica no histórico e não treina modelos.",
+  "destaque": "1 minuto",
+  "fonte_nome": "OpenAI",
+  "convite_seguir": "Os teus dados ficam fora do treino. As dicas ficam aqui: segue @erikson_sequeira.",
+  "fontes": [
+    "https://help.openai.com/en/articles/7730893-data-controls-faq"
+  ]
+}
