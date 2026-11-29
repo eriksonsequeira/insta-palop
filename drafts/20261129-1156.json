@@ -1,0 +1,73 @@
+{
+  "pilar": "ia",
+  "formato": "hype",
+  "tema": "Avengers: Doomsday (trailer final) e a história do acordo Disney–OpenAI para pôr personagens Marvel no Sora, que caiu, e a nova aposta da Disney com a Adobe",
+  "capa_titulo": "Os Vingadores quase foram parar à IA da OpenAI",
+  "capa_subtitulo": "O acordo de mil milhões que caiu antes da estreia de Avengers: Doomsday",
+  "slides": [
+    {
+      "titulo": "O hype: o trailer final saiu a 23/11",
+      "texto": "A Marvel lançou o último trailer de Avengers: Doomsday. Realização dos irmãos Russo, Robert Downey Jr. como Doutor Destino e estreia a 18 de dezembro. Há previsões de mais de 270 milhões de dólares só na estreia nos EUA.",
+      "destaque": "18 de dezembro"
+    },
+    {
+      "titulo": "Dez. 2025: a Disney aposta na OpenAI",
+      "texto": "A Disney anunciou um investimento de mil milhões de dólares na OpenAI e uma licença de 3 anos: mais de 200 personagens da Disney, Marvel, Pixar e Star Wars, como o Homem de Ferro, iam poder aparecer em vídeos do Sora.",
+      "destaque": "200+ personagens"
+    },
+    {
+      "titulo": "Personagens sim, atores não",
+      "texto": "O acordo cobria as personagens, não os atores: ficavam de fora caras e vozes reais. A ideia era pôr os fãs a criar vídeos curtos com IA e mostrar uma seleção desses vídeos no Disney+.",
+      "destaque": null
+    },
+    {
+      "titulo": "Março de 2026: a OpenAI desliga o Sora",
+      "texto": "A 24 de março, a OpenAI anunciou o fim do Sora para se focar noutras áreas, como agentes de IA e robótica. A parceria com a Disney foi desfeita. Segundo relatos, ainda nenhum dinheiro tinha mudado de mãos.",
+      "destaque": "24/03/2026"
+    },
+    {
+      "titulo": "Novembro de 2026: a Disney muda de plano",
+      "texto": "A 9 de novembro, a Disney nomeou a Adobe parceira oficial de inovação em IA. Os modelos Firefly Foundry são privados, treinados com personagens e estilos da Disney, e servem as equipas internas, não o público.",
+      "destaque": null
+    },
+    {
+      "titulo": "A lição para o teu negócio",
+      "texto": "Não construas tudo em cima de uma única ferramenta de IA: ela pode desaparecer de um mês para o outro. O teu ativo é o que é teu: marca, clientes, dados e conteúdo. A Disney protegeu as personagens. Protege os teus.",
+      "destaque": null
+    }
+  ],
+  "cta_titulo": "Deixavas uma IA criar conteúdo com a tua marca? Diz-me nos comentários",
+  "convite_seguir": "Não precisas de esperar até 18 de dezembro pela próxima reviravolta: segue @erikson_sequeira.",
+  "legenda": "Avengers: Doomsday e inteligência artificial: o Homem de Ferro esteve a um passo de aparecer em vídeos feitos por IA.\n\nEnquanto toda a gente revê o trailer final, há uma história de negócio por trás da Marvel que pouca gente está a ligar ao filme.\n\nEm dezembro de 2025, a Disney e a OpenAI anunciaram um acordo de mil milhões de dólares. Os fãs iam poder criar vídeos no Sora com mais de 200 personagens. Cerca de três meses depois, a OpenAI fechou o Sora para se concentrar noutras apostas, e a parceria acabou.\n\nA resposta da Disney diz muito. Em vez de entregar as personagens a uma app pública, escolheu a Adobe para criar modelos de IA privados, treinados com material próprio e licenciado, para uso das equipas internas. A Imagineering já os usa para desenhar conceitos de parques temáticos.\n\nO que isto ensina a empreendedores e pequenas empresas:\n• As ferramentas de IA aparecem e desaparecem. Tem sempre um plano B.\n• O teu ativo é o que é teu: marca, clientes, dados, conteúdo.\n• Antes de automatizar, lê o que a ferramenta faz com aquilo que lhe dás.\n\nComo empreendedor cabo-verdiano, vejo muita gente a construir o negócio inteiro em cima de uma única app. Este caso mostra que até um gigante como a Disney pode ser apanhado de surpresa.\n\nDeixavas uma ferramenta de inteligência artificial criar conteúdo com a tua marca? Conta-me nos comentários.\n\nGuarda este post para a próxima vez que escolheres uma ferramenta de IA.\n\nFonte: ABC News, CNBC, Bloomberg, TheWrap, Fantasyland News",
+  "hashtags": [
+    "avengersdoomsday",
+    "inteligenciaartificial",
+    "marvel",
+    "openai",
+    "iaparanegocios"
+  ],
+  "alt_text": "Carrossel sobre Avengers: Doomsday e o acordo de mil milhões entre a Disney e a OpenAI para levar personagens Marvel ao Sora, que caiu em 2026, a nova aposta da Disney com a Adobe e a lição para negócios.",
+  "story_gancho": "O Homem de Ferro esteve quase a entrar no Sora num acordo de mil milhões. Sabes porque é que caiu?",
+  "fontes": [
+    "https://abcnews.com/GMA/Culture/avengers-doomsday-final-trailer-released/story?id=138375955",
+    "https://variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-1236893948/",
+    "https://www.cnbc.com/2025/12/11/disney-openai-sora-characters-video.html",
+    "https://www.engadget.com/ai/openai-signs-deal-to-bring-disney-characters-to-sora-and-chatgpt-144344820.html",
+    "https://www.bloomberg.com/news/articles/2026-03-24/openai-plans-to-discontinue-support-for-sora-ai-video-generator",
+    "https://www.thewrap.com/industry-news/business/openai-sora-video-app-shutting-down/",
+    "https://www.digitalmusicnews.com/2026/03/24/openai-shuts-down-sora-disney-investment-kaput/",
+    "https://www.fantasylandnews.com/2026/11/09/adobe-named-disneys-official-ai-innovation-partner-in-new-multi-year-alliance/",
+    "https://variety.com/2026/digital/news/disney-adobe-official-ai-innovation-partner-1236943275/"
+  ],
+  "id": "20261129-1156",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ]
+}
