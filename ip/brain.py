@@ -75,6 +75,13 @@ termina com uma pergunta para gerar comentários e um "Guarda este post" ou "Par
 O convite_seguir é acrescentado automaticamente à legenda (não o repitas lá).
 Inclui "Fonte: <nome do meio>" no fim (sem URLs). NÃO incluas hashtags na legenda.
 hashtags: exatamente 5, sem '#', em minúsculas, misturando gerais e de nicho/PALOP (o país só se o post for sobre ele).
+SEO NO INSTAGRAM (a pesquisa do Instagram lê a legenda, o texto no ecrã e o que é dito):
+- A PRIMEIRA LINHA da legenda começa pela palavra-chave que as pessoas pesquisam (ex.: "Agentes de IA:", "Como usar
+  IA no teu negócio:", "Robôs humanoides:"), seguida do gancho. Nada de primeiras linhas só poéticas.
+- Repete naturalmente 2–3 termos de pesquisa no corpo (ex.: inteligência artificial, pequenas empresas, empreendedores,
+  automatizar, ferramentas grátis), sem encher de palavras-chave.
+- hashtags: 5 pesquisáveis e específicas do tema (ex.: agentesdeia, iaparanegocios, pequenasempresas), no máximo 1
+  local (caboverde/angola/mocambique/palop) e só se fizer sentido; evita hashtags genéricas gigantes (#love, #tech).
 """
 
 

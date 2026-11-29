@@ -72,7 +72,9 @@ Estrutura (método de reels de alta retenção):
 - pronuncias: lista TODAS as siglas, numerais romanos (VI → seis), símbolos e nomes estrangeiros da fala, com a leitura
   correta em português de Portugal (ex.: "GTA VI" → "GTA seis", "IA" → "i-á", "CEO" → "cê-é-ó", "Take-Two" → "teik-tu").
 - imagem_busca: pensa no que o espectador deve VER em cada cena (pessoa, lugar, objeto, empresa, produto real).
-- hashtags: exatamente 5, sem '#', minúsculas."""
+- legenda: a 1.ª linha começa pela palavra-chave pesquisável do tema (ex.: "Agentes de IA:") e depois o gancho;
+  repete 2–3 termos de pesquisa no corpo de forma natural.
+- hashtags: exatamente 5, sem '#', minúsculas, pesquisáveis e específicas do tema; no máximo 1 local."""
 
 
 def write_script(post: dict, fix: str = "") -> ReelScript:
