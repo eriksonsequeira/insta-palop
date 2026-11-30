@@ -6,39 +6,57 @@
   "slides": [
     {
       "tipo": "ferramenta",
-      "titulo": "Base44: da ideia à app numa conversa",
+      "titulo": "Base44",
       "texto": "Descreves a ideia em linguagem simples e a IA gera a app: design, base de dados e login. Ex.: reservas para a tua guesthouse, com lista de quartos livres.",
-      "extra": "Grátis: 25 mensagens/mês e até 5 apps · pago desde 16 $/mês (anual)"
+      "extra": "Grátis · Pro desde 16 $/mês",
+      "url": "https://base44.com",
+      "chip": "Melhor para: app a partir de ideia",
+      "icone": "🧠"
     },
     {
       "tipo": "ferramenta",
-      "titulo": "Google AppSheet: a tua folha vira app",
+      "titulo": "Google AppSheet",
       "texto": "Liga-se ao Google Sheets e transforma-o numa app. Também podes descrevê-la ao Gemini. Ex.: o stock da loja atualizado no telemóvel por toda a equipa.",
-      "extra": "Grátis para testar com até 10 utilizadores · pago desde 5 $/utilizador/mês"
+      "extra": "Grátis até 10 pessoas",
+      "url": "https://about.appsheet.com",
+      "chip": "Melhor para: dados em folhas",
+      "icone": "📊"
     },
     {
       "tipo": "ferramenta",
-      "titulo": "Glide: apps internas para a tua equipa",
+      "titulo": "Glide",
       "texto": "Cria apps de trabalho a partir de uma folha de cálculo, ficheiro ou prompt. Ex.: os estafetas marcam cada entrega como feita e tu vês tudo em tempo real.",
-      "extra": "Grátis para construir (publicar exige plano pago) · desde 25 $/mês"
+      "extra": "Grátis p/ criar · desde 25 $",
+      "url": "https://www.glideapps.com",
+      "chip": "Melhor para: apps da equipa",
+      "icone": "👥"
     },
     {
       "tipo": "ferramenta",
-      "titulo": "Softr: um portal com login para clientes",
+      "titulo": "Softr",
       "texto": "Cria portais e apps com IA sobre os teus dados. Ex.: os clientes do teu gabinete de contabilidade entram com login e veem faturas e o estado dos processos.",
-      "extra": "Grátis: até 5 utilizadores e 5 créditos IA/mês · desde 19 $/mês (anual)"
+      "extra": "Grátis até 5 utilizadores",
+      "url": "https://www.softr.io",
+      "chip": "Melhor para: portal de clientes",
+      "icone": "🔐"
     },
     {
       "tipo": "ferramenta",
-      "titulo": "Bubble: quando queres ir às lojas de apps",
+      "titulo": "Bubble",
       "texto": "Para ires mais longe: apps web e apps nativas para App Store e Google Play. Ex.: um marketplace de explicadores com perfis, marcações e mensagens.",
-      "extra": "Grátis para construir e testar · publicar desde 32 $/mês (anual)"
+      "extra": "Grátis p/ testar · desde 32 $",
+      "url": "https://bubble.io",
+      "chip": "Melhor para: App Store e Play",
+      "icone": "🚀"
     },
     {
       "tipo": "dica",
       "titulo": "Qual escolher? Começa pelos teus dados",
       "texto": "Já tens tudo numa folha? AppSheet ou Glide. Só tens a ideia? Base44. Clientes com login? Softr. Testa no plano grátis com 3 clientes reais antes de pagar.",
-      "extra": ""
+      "extra": "",
+      "icone": "🧭",
+      "chip": "5 min",
+      "resultado": "Sabes qual testar primeiro"
     }
   ],
   "cta_titulo": "Guarda para quando criares a tua app",

@@ -17,6 +17,11 @@ class Slide2(BaseModel):
     texto: str = Field(description="máx. 170 caracteres")
     extra: str = Field(default="", description="ferramenta: plano grátis e preço confirmados, curto (máx. 50 car., ex.: 'Grátis · Pro 16 $/mês'); prompt: o prompt completo a copiar (máx. 260 car.); "
                        "comparacao: 'antes|depois' separados por |; outros: vazio")
+    url: str = Field(default="", description="ferramenta: URL do site oficial (ex.: https://www.glideapps.com); outros: vazio")
+    chip: str = Field(default="", description="ferramenta: 'Melhor para: …' (máx. 32 car.); dica/passo: tempo, ex.: '15 min'; outros: vazio")
+    resultado: str = Field(default="", description="prompt: exemplo CURTO e realista do que a IA responde (máx. 150 car.); "
+                           "dica/erro/passo: o resultado que a pessoa ganha (máx. 60 car.); outros: vazio")
+    icone: str = Field(default="", description="um emoji que represente o slide")
 
 
 class Carousel2(BaseModel):
@@ -35,6 +40,7 @@ class Carousel2(BaseModel):
 RULES = """Cria um CARROSSEL de Instagram do Erikson que ensina algo prático que a pessoa quer GUARDAR e PARTILHAR.
 - Português de Portugal, tu, frases curtas. Público: empreendedores PALOP + Portugal, sem conhecimentos técnicos.
 - Ferramentas, preços e factos REAIS e CONFIRMADOS na internet. Nada inventado: pesquisa antes.
+- ferramenta: titulo = SÓ o nome da ferramenta; url = site oficial. Preenche chip, resultado e icone conforme a descrição dos campos.
 - capa_titulo com a palavra-chave que as pessoas pesquisam no início (ex.: "Criar uma app com IA:").
 - legenda: 1.ª linha com a palavra-chave + gancho; corpo com valor extra; termina a pedir para guardar e a comentar
   a palavra do cta_comentario. Sem hashtags na legenda. hashtags: 5 específicas e pesquisáveis.
@@ -126,113 +132,240 @@ def write(hint: str = "", formato: str = "") -> Carousel2:
 CSS = """<style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { background: #000; }
-  .s { width: 1080px; height: 1350px; position: relative; overflow: hidden; font-family: Inter, sans-serif; color: #fff; }
-  .num { position: absolute; right: 70px; top: 64px; font: 700 28px/1 Inter; opacity: .6; }
-  .hd { position: absolute; left: 70px; bottom: 56px; font: 600 26px/1 Inter; opacity: .7; }
-  h1, h2 { font-family: "Space Grotesk", Inter, sans-serif; letter-spacing: -.03em; }
-  /* capa com a cara */
-  .cover { background: #0A0A0F; }
-  .cover .face { position: absolute; inset: 0; background-size: cover; background-position: center 25%; filter: brightness(.55) contrast(1.05); }
-  .cover .grad { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,10,15,.0) 25%, rgba(10,10,15,.92) 72%); }
-  .cover .chip { position: absolute; left: 70px; top: 70px; background: #C8FF4D; color: #0A1020; font: 900 30px/1 Inter; padding: 14px 24px; border-radius: 12px; letter-spacing: .04em; }
-  .cover h1 { position: absolute; left: 70px; right: 70px; bottom: 300px; font-size: 104px; line-height: 1.02; font-weight: 800; }
-  .cover h1 em { font-style: normal; color: #C8FF4D; }
-  .cover .sub { position: absolute; left: 70px; right: 70px; bottom: 190px; font: 500 40px/1.3 Inter; color: #E5E7EB; }
-  .cover .swipe { position: absolute; right: 70px; bottom: 60px; font: 800 32px/1 Inter; color: #C8FF4D; }
-  /* ferramenta: cartão de loja de apps */
-  .tool { background: linear-gradient(180deg, #EEF2FF, #E0E7FF); color: #111827; }
-  .tool .card { position: absolute; left: 70px; right: 70px; top: 50%; transform: translateY(-46%); background: #fff; border-radius: 48px; padding: 56px; box-shadow: 0 30px 80px rgba(79,70,229,.18); }
-  .tool .row { display: flex; gap: 36px; align-items: center; }
-  .tool .ico { flex-shrink: 0; width: 180px; height: 180px; border-radius: 44px; display: flex; align-items: center; justify-content: center; font: 800 90px/1 "Space Grotesk"; color: #fff; }
-  .tool h2 { font-size: 72px; font-weight: 800; }
-  .tool .tag { display: inline-block; margin-top: 16px; font: 700 28px/1.3 Inter; padding: 12px 22px; border-radius: 18px; background: #DCFCE7; color: #166534; }
-  .tool .x { margin-top: 48px; font: 500 46px/1.42 Inter; color: #374151; }
-  .tool .lbl { position: absolute; left: 70px; top: 150px; font: 800 30px/1 Inter; color: #4F46E5; letter-spacing: .08em; }
-  .tool .num, .tool .hd { color: #4F46E5; }
-  /* passo: planta */
-  .step { background: #0A1020; }
-  .step .grid { position: absolute; inset: 0; background-image: radial-gradient(rgba(140,180,255,.2) 1.6px, transparent 1.6px); background-size: 36px 36px; }
-  .step .n { position: absolute; left: 70px; top: 190px; font: 900 230px/1 "Space Grotesk"; color: transparent; -webkit-text-stroke: 4px #C8FF4D; }
-  .step .lbl2 { position: absolute; left: 76px; top: 140px; font: 900 34px/1 Inter; color: #C8FF4D; letter-spacing: .12em; }
-  .step h2 { position: absolute; left: 70px; right: 70px; top: 470px; font-size: 82px; font-weight: 800; }
-  .step .x { position: absolute; left: 70px; right: 70px; top: 760px; padding: 40px; border: 3px dashed rgba(92,225,255,.6); border-radius: 28px; font: 500 42px/1.4 Inter; color: #DDE6FF; }
-  /* prompt: ecrã de chat */
-  .prompt { background: #F7F7F8; color: #111; }
-  .prompt .lbl { position: absolute; left: 70px; top: 120px; font: 800 30px/1 Inter; color: #10A37F; letter-spacing: .08em; }
-  .prompt h2 { position: absolute; left: 70px; right: 70px; top: 180px; font-size: 64px; font-weight: 800; }
-  .prompt .bub { position: absolute; right: 70px; left: 170px; top: 400px; background: #2F2F2F; color: #fff; border-radius: 40px 40px 8px 40px; padding: 44px; font: 500 38px/1.45 Inter; }
-  .prompt .copy { position: absolute; right: 70px; top: 1060px; background: #10A37F; color: #fff; font: 800 32px/1 Inter; padding: 20px 30px; border-radius: 999px; }
-  .prompt .x { position: absolute; left: 70px; right: 330px; top: 1050px; font: 500 32px/1.35 Inter; color: #4B5563; }
-  .prompt .num, .prompt .hd { color: #111; }
-  /* dica: caderno */
-  .tip { background: #FFF7CC; color: #2B2410; background-image: repeating-linear-gradient(180deg, transparent 0 70px, rgba(59,130,246,.22) 70px 72px); }
-  .tip .mg { position: absolute; left: 140px; top: 0; bottom: 0; width: 4px; background: rgba(239,68,68,.45); }
-  .tip .lbl { position: absolute; left: 180px; top: 160px; font: 700 64px/1 Caveat, cursive; color: #DC2626; }
-  .tip h2 { position: absolute; left: 180px; right: 70px; top: 260px; font-size: 78px; font-weight: 800; color: #1F2937; }
-  .tip .x { position: absolute; left: 180px; right: 70px; top: 620px; font: 700 58px/1.22 Caveat, cursive; color: #1E3A8A; }
-  /* erro */
-  .err { background: linear-gradient(160deg, #450A0A, #7F1D1D); }
-  .err .lbl { position: absolute; left: 70px; top: 170px; font: 900 36px/1 Inter; background: #EF4444; padding: 14px 24px; border-radius: 12px; }
-  .err h2 { position: absolute; left: 70px; right: 70px; top: 300px; font-size: 84px; font-weight: 800; }
-  .err .x { position: absolute; left: 70px; right: 70px; top: 560px; font: 500 44px/1.4 Inter; color: #FECACA; }
-  .err .ok { position: absolute; left: 70px; right: 70px; top: 1020px; font: 800 40px/1.3 Inter; color: #BBF7D0; }
-  /* comparação */
-  .cmp { background: #111827; }
-  .cmp h2 { position: absolute; left: 70px; right: 70px; top: 150px; font-size: 72px; font-weight: 800; }
-  .cmp .col { position: absolute; top: 400px; width: 450px; height: 640px; border-radius: 32px; padding: 40px; font: 500 40px/1.4 Inter; }
-  .cmp .a { left: 70px; background: #1F2937; color: #9CA3AF; } .cmp .b { right: 70px; background: #C8FF4D; color: #0A1020; font-weight: 700; }
-  .cmp .col b { display: block; font: 900 34px/1 Inter; margin-bottom: 26px; letter-spacing: .06em; }
-  /* CTA */
-  .cta { background: radial-gradient(120% 80% at 50% 0%, #4C1D95, #0A0A0F 70%); text-align: center; }
-  .cta .av { width: 220px; height: 220px; border-radius: 50%; margin: 170px auto 0; background-size: cover; background-position: center; border: 6px solid #C8FF4D; }
-  .cta h2 { margin: 60px 90px 0; font-size: 76px; font-weight: 800; }
-  .cta .btns { margin-top: 70px; display: grid; gap: 26px; padding: 0 140px; }
-  .cta .btn { padding: 34px; border-radius: 26px; font: 800 40px/1 Inter; background: rgba(255,255,255,.1); border: 2px solid rgba(255,255,255,.25); }
-  .cta .btn.hi { background: #C8FF4D; color: #0A1020; border: none; }
+  :root { --bg: #0A0E1A; --ink: #F4F6FB; --mut: #9AA4BF; --lime: #C8FF4D; --vio: #8B7CFF; --card: #121829; --line: rgba(255,255,255,.08); }
+  .s { width: 1080px; height: 1350px; position: relative; overflow: hidden; font-family: Inter, sans-serif; color: var(--ink); background: var(--bg); }
+  .s::before { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: radial-gradient(700px 500px at 100% 0%, rgba(139,124,255,.22), transparent 70%),
+                radial-gradient(600px 500px at 0% 100%, rgba(200,255,77,.10), transparent 70%); }
+  .s::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .5;
+    background-image: radial-gradient(rgba(255,255,255,.07) 1.4px, transparent 1.4px); background-size: 34px 34px;
+    -webkit-mask-image: linear-gradient(180deg, #000, transparent 60%); }
+  .s > * { z-index: 1; }
+  h1, h2, .disp { font-family: "Space Grotesk", Inter, sans-serif; letter-spacing: -.035em; }
+  hl { color: var(--lime); }
+  /* topo e fundo comuns */
+  .top { position: absolute; left: 70px; right: 70px; top: 60px; display: flex; align-items: center; gap: 18px; }
+  .top .av { width: 64px; height: 64px; border-radius: 50%; background-size: cover; background-position: center; border: 3px solid var(--lime); }
+  .top .nm { font: 800 28px/1.1 Inter; } .top .nm small { display: block; font: 600 22px/1.2 Inter; color: var(--mut); }
+  .top .pg { margin-left: auto; font: 800 26px/1 "Space Grotesk"; color: var(--mut); }
+  .top .pg b { color: var(--lime); }
+  .track { position: absolute; left: 70px; right: 70px; bottom: 60px; display: flex; gap: 10px; align-items: center; }
+  .track i { height: 8px; flex: 1; border-radius: 9px; background: rgba(255,255,255,.12); }
+  .track i.on { background: var(--lime); flex: 2.2; box-shadow: 0 0 24px rgba(200,255,77,.6); }
+  .tag { display: inline-flex; align-items: center; gap: 12px; font: 900 26px/1 Inter; letter-spacing: .12em; color: var(--lime);
+    padding: 14px 22px; border: 2px solid rgba(200,255,77,.45); border-radius: 999px; background: rgba(200,255,77,.06); }
+  .pill { display: inline-flex; align-items: center; gap: 12px; padding: 18px 26px; border-radius: 22px; font: 700 32px/1.2 Inter;
+    background: rgba(255,255,255,.06); border: 1.5px solid var(--line); }
+  .pill.lime { background: var(--lime); color: #0A0E1A; border: none; }
+
+  /* ---------- capa ---------- */
+  .cover .ph { position: absolute; right: -60px; top: 0; bottom: 0; width: 720px; background-size: cover; background-position: center 20%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 45%); filter: saturate(1.05) contrast(1.05); }
+  .cover .shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10,14,26,0) 35%, rgba(10,14,26,.95) 75%); }
+  .cover .big { position: absolute; left: 40px; top: 150px; font: 800 560px/0.8 "Space Grotesk"; letter-spacing: -.06em;
+    color: transparent; -webkit-text-stroke: 5px rgba(200,255,77,.9); text-shadow: 0 0 80px rgba(200,255,77,.25); }
+  .cover .tag { position: absolute; left: 70px; top: 70px; }
+  .cover h1 { position: absolute; left: 70px; right: 70px; bottom: 330px; font-size: 104px; line-height: .98; font-weight: 800; }
+  .cover h1 hl { background: var(--lime); color: #0A0E1A; padding: 0 14px; border-radius: 12px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  .cover .sub { position: absolute; left: 70px; right: 140px; bottom: 210px; font: 500 38px/1.3 Inter; color: #D5DBEA; }
+  .cover .logos { position: absolute; left: 70px; bottom: 100px; display: flex; gap: 16px; }
+  .cover .logos div { width: 84px; height: 84px; border-radius: 22px; background: #fff center/62% no-repeat; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+  .cover .swipe { position: absolute; right: 70px; bottom: 120px; font: 800 32px/1 Inter; color: var(--lime); }
+
+  /* ---------- ferramenta ---------- */
+  .tool .head { position: absolute; left: 70px; right: 70px; top: 170px; display: flex; align-items: center; gap: 30px; }
+  .tool .logo { width: 150px; height: 150px; border-radius: 38px; background: #fff center/64% no-repeat; flex-shrink: 0;
+    box-shadow: 0 20px 50px rgba(0,0,0,.45), 0 0 0 6px rgba(255,255,255,.06); display: flex; align-items: center; justify-content: center;
+    font: 800 80px/1 "Space Grotesk"; color: #0A0E1A; }
+  .tool .rk { font: 800 30px/1 "Space Grotesk"; color: var(--lime); letter-spacing: .06em; }
+  .tool h2 { font-size: 92px; line-height: 1; font-weight: 800; margin-top: 10px; }
+  .tool .web { position: absolute; left: 70px; right: 70px; top: 380px; height: 520px; border-radius: 30px; overflow: hidden; background: #1A2033;
+    box-shadow: 0 40px 90px rgba(0,0,0,.55), 0 0 0 1.5px rgba(255,255,255,.1); transform: perspective(1800px) rotateX(6deg); transform-origin: top; }
+  .tool .bar { height: 58px; background: #20273C; display: flex; align-items: center; gap: 10px; padding: 0 22px; }
+  .tool .bar i { width: 16px; height: 16px; border-radius: 50%; background: #FF5F57; } .tool .bar i:nth-child(2) { background: #FEBC2E; } .tool .bar i:nth-child(3) { background: #28C840; }
+  .tool .bar span { margin-left: 18px; flex: 1; background: #12172A; border-radius: 12px; padding: 10px 18px; font: 600 22px/1 Inter; color: var(--mut); }
+  .tool .shot { height: 462px; background-size: cover; background-position: center top; }
+  .tool .noshot { height: 462px; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle, #2A3150, #141A2C); }
+  .tool .noshot div { width: 220px; height: 220px; border-radius: 56px; background: #fff center/64% no-repeat; }
+  .tool .info { position: absolute; left: 70px; right: 70px; top: 945px; display: flex; flex-direction: column; gap: 26px; }
+  .tool .pills { display: flex; flex-wrap: wrap; gap: 14px; }
+  .tool .pill { font-size: 29px; padding: 14px 22px; }
+  .tool .x { font: 500 36px/1.38 Inter; color: #D5DBEA; }
+
+  /* ---------- prompt ---------- */
+  .prompt .tag { position: absolute; left: 70px; top: 165px; }
+  .prompt h2 { position: absolute; left: 70px; right: 70px; top: 245px; font-size: 76px; line-height: 1.02; font-weight: 800; }
+  .prompt .chat { position: absolute; left: 70px; right: 70px; top: 450px; bottom: 210px; border-radius: 36px; background: var(--card);
+    border: 1.5px solid var(--line); box-shadow: 0 40px 90px rgba(0,0,0,.45); padding: 34px; overflow: hidden; }
+  .prompt .me { margin-left: 70px; background: #232B44; border-radius: 30px 30px 8px 30px; padding: 30px 32px; font: 500 33px/1.42 Inter; }
+  .prompt .me b { color: var(--lime); font-weight: 700; }
+  .prompt .ai { display: flex; gap: 20px; margin-top: 30px; }
+  .prompt .ai .dot { width: 58px; height: 58px; border-radius: 50%; flex-shrink: 0; background: conic-gradient(from 0deg, var(--lime), var(--vio), var(--lime)); }
+  .prompt .ai p { font: 500 31px/1.45 Inter; color: #C9D1E6; -webkit-mask-image: linear-gradient(180deg, #000 55%, transparent); }
+  .prompt .foot { position: absolute; left: 70px; right: 70px; bottom: 105px; display: flex; align-items: center; gap: 20px; }
+  .prompt .foot .x { flex: 1; font: 500 28px/1.3 Inter; color: var(--mut); }
+
+  /* ---------- dica / passo / erro ---------- */
+  .tip .n { position: absolute; right: 40px; top: 120px; font: 800 440px/0.8 "Space Grotesk"; letter-spacing: -.06em;
+    color: transparent; -webkit-text-stroke: 4px rgba(200,255,77,.35); }
+  .tip .ico { position: absolute; left: 70px; top: 200px; width: 170px; height: 170px; border-radius: 44px; display: flex; align-items: center; justify-content: center;
+    font-size: 96px; background: linear-gradient(145deg, #232B44, #141A2C); box-shadow: 0 30px 60px rgba(0,0,0,.45), inset 0 0 0 2px rgba(200,255,77,.35); }
+  .tip .tag { position: absolute; left: 70px; top: 430px; }
+  .tip h2 { position: absolute; left: 70px; right: 70px; top: 520px; font-size: 90px; line-height: 1.0; font-weight: 800; }
+  .tip .x { position: absolute; left: 70px; right: 90px; top: 830px; font: 500 40px/1.42 Inter; color: #D5DBEA; }
+  .tip .pills { position: absolute; left: 70px; right: 70px; bottom: 120px; display: flex; flex-wrap: wrap; gap: 16px; }
+  .tip.err { --lime: #FF5A5F; }
+  .tip.err .pill.ok { background: rgba(200,255,77,.12); border-color: rgba(200,255,77,.4); color: #C8FF4D; }
+  .tip.err h2 { text-decoration: none; }
+
+  /* ---------- comparação ---------- */
+  .cmp h2 { position: absolute; left: 70px; right: 70px; top: 170px; font-size: 80px; font-weight: 800; line-height: 1.02; }
+  .cmp .col { position: absolute; top: 440px; width: 455px; height: 700px; border-radius: 34px; padding: 40px; font: 500 38px/1.42 Inter; }
+  .cmp .a { left: 70px; background: var(--card); color: var(--mut); border: 1.5px solid var(--line); }
+  .cmp .b { right: 70px; background: var(--lime); color: #0A0E1A; font-weight: 700; }
+  .cmp .col b { display: block; font: 900 30px/1 Inter; margin-bottom: 26px; letter-spacing: .1em; }
+
+  /* ---------- CTA ---------- */
+  .cta { text-align: center; }
+  .cta .av { width: 230px; height: 230px; border-radius: 50%; margin: 190px auto 0; background-size: cover; background-position: center;
+    border: 6px solid var(--lime); box-shadow: 0 0 0 14px rgba(200,255,77,.12), 0 0 80px rgba(200,255,77,.35); }
+  .cta .nm { margin-top: 30px; font: 800 34px/1 Inter; } .cta .nm small { display: block; margin-top: 10px; font: 600 26px/1 Inter; color: var(--mut); }
+  .cta h2 { margin: 60px 90px 0; font-size: 76px; line-height: 1.04; font-weight: 800; }
+  .cta .btns { margin-top: 60px; display: grid; gap: 22px; padding: 0 130px; }
+  .cta .btn { padding: 32px; border-radius: 26px; font: 800 38px/1 Inter; background: rgba(255,255,255,.06); border: 1.5px solid var(--line); }
+  .cta .btn.hi { background: var(--lime); color: #0A0E1A; border: none; box-shadow: 0 20px 50px rgba(200,255,77,.3); }
 </style>"""
 
-ICO_COLORS = ["#6366F1", "#EC4899", "#F59E0B", "#10B981", "#0EA5E9", "#8B5CF6"]
+
+def _hl_fields(t: str) -> str:
+    """Realça os [campos] dos prompts."""
+    import re
+    return re.sub(r"\[([^\]]+)\]", r"<b>[\1]</b>", escape(t))
 
 
-def _slide_html(s: Slide2, i: int, n: int, passo: int = 1) -> str:
-    T, X, E = escape(s.titulo), escape(s.texto), escape(s.extra)
-    num = f'<div class="num">{i:02d}/{n:02d}</div><div class="hd">{escape(IG_HANDLE)}</div>'
+def _hl_last(t: str, n: int = 2) -> str:
+    w = escape(t).split(" ")
+    if len(w) <= n + 1:
+        return " ".join(w)
+    return " ".join(w[:-n]) + " <hl>" + " ".join(w[-n:]) + "</hl>"
+
+
+def _top(avatar: str, label: str, i: int, n: int) -> str:
+    return (f'<div class="top"><div class="av" style="background-image:url({avatar})"></div>'
+            f'<div class="nm">Erikson Sequeira<small>{escape(label)}</small></div><div class="pg"><b>{i:02d}</b> / {n:02d}</div></div>')
+
+
+def _track(i: int, total: int) -> str:
+    return '<div class="track">' + "".join(f'<i class="{"on" if k == i else ""}"></i>' for k in range(total)) + "</div>"
+
+
+def _domain(url: str) -> str:
+    from urllib.parse import urlparse
+    return urlparse(url).netloc.removeprefix("www.")
+
+
+def site_assets(url: str) -> dict:
+    """Logótipo (favicon grande) e imagem de apresentação (og:image) do site oficial, como data URI."""
+    import base64
+    import re
+    import requests
+    out = {"logo": "", "shot": ""}
+    ua = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/537.36 Chrome/126 Safari/537.36"}
+
+    def uri(u: str) -> str:
+        r = requests.get(u, headers=ua, timeout=20)
+        r.raise_for_status()
+        ct = r.headers.get("content-type", "image/png").split(";")[0]
+        return f"data:{ct};base64,{base64.b64encode(r.content).decode()}" if ct.startswith("image/") and len(r.content) > 400 else ""
+    try:
+        out["logo"] = uri(f"https://www.google.com/s2/favicons?domain={_domain(url)}&sz=256")
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        html = requests.get(url, headers=ua, timeout=20).text
+        m = (re.search(r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)', html)
+             or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image', html))
+        if m:
+            from urllib.parse import urljoin
+            out["shot"] = uri(urljoin(url, m.group(1).replace("&amp;", "&")))
+    except Exception:  # noqa: BLE001
+        pass
+    print(f"[carrossel] {_domain(url)}: logo={'sim' if out['logo'] else 'não'} imagem={'sim' if out['shot'] else 'não'}")
+    return out
+
+
+LABELS = {"ferramenta": "Ferramenta", "prompt": "Prompt pronto a copiar", "dica": "Dica prática", "passo": "Passo a passo",
+          "erro": "Erro a evitar", "comparacao": "Antes e depois"}
+
+
+def _slide_html(s: Slide2, i: int, n: int, k: int, avatar: str, assets: dict) -> str:
+    T, X = escape(s.titulo), escape(s.texto)
+    total = n + 2
+    head = _top(avatar, LABELS.get(s.tipo, ""), i, n)
+    foot = _track(i, total)
     if s.tipo == "ferramenta":
-        col = ICO_COLORS[i % len(ICO_COLORS)]
-        tag = f'<div class="tag">{E}</div>' if E else ""
-        return (f'<section class="s tool"><div class="lbl">🛠️ FERRAMENTA</div><div class="card"><div class="row">'
-                f'<div class="ico" style="background:linear-gradient(135deg,{col},#111827)">{T[:1]}</div><div><h2>{T}</h2>{tag}</div></div>'
-                f'<div class="x">{X}</div></div>{num}</section>')
-    if s.tipo == "passo":
-        return f'<section class="s step"><div class="grid"></div><div class="lbl2">PASSO</div><div class="n">{passo}</div><h2>{T}</h2><div class="x">{X}</div>{num}</section>'
+        a = assets.get(s.url, {})
+        logo = a.get("logo", "")
+        logo_div = (f'<div class="logo" style="background-image:url({logo})"></div>' if logo else f'<div class="logo">{T[:1]}</div>')
+        if a.get("shot"):
+            web = f'<div class="shot" style="background-image:url({a["shot"]})"></div>'
+        else:
+            web = f'<div class="noshot"><div style="background-image:url({logo})"></div></div>'
+        pills = "".join(p for p in [f'<div class="pill lime">💸 {escape(s.extra)}</div>' if s.extra else "",
+                                    f'<div class="pill">🎯 {escape(s.chip)}</div>' if s.chip else ""])
+        return (f'<section class="s tool">{head}<div class="head">{logo_div}<div><div class="rk">#{k} · FERRAMENTA</div><h2>{T}</h2></div></div>'
+                f'<div class="web"><div class="bar"><i></i><i></i><i></i><span>🔒 {escape(_domain(s.url)) if s.url else T}</span></div>{web}</div>'
+                f'<div class="info"><div class="pills">{pills}</div><div class="x">{X}</div></div>{foot}</section>')
     if s.tipo == "prompt":
-        return (f'<section class="s prompt"><div class="lbl">💬 PROMPT PRONTO A COPIAR</div><h2>{T}</h2><div class="bub">{E or X}</div>'
-                f'<div class="x">{X if E else ""}</div><div class="copy">📋 Copia</div>{num}</section>')
-    if s.tipo == "erro":
-        return f'<section class="s err"><div class="lbl">⚠️ ERRO A EVITAR</div><h2>❌ {T}</h2><div class="x">{X}</div>{num}</section>'
+        res = f'<div class="ai"><div class="dot"></div><p>{escape(s.resultado)}</p></div>' if s.resultado else ""
+        return (f'<section class="s prompt">{head}<div class="tag">💬 PROMPT {k:02d}</div><h2>{_hl_last(s.titulo)}</h2>'
+                f'<div class="chat"><div class="me">{_hl_fields(s.extra or s.texto)}</div>{res}</div>'
+                f'<div class="foot"><div class="pill lime">📋 Copia</div><div class="x">{X if s.extra else "Troca o que está a verde."}</div></div>{foot}</section>')
     if s.tipo == "comparacao":
         a, _, b = (s.extra or "Antes|Depois").partition("|")
-        return (f'<section class="s cmp"><h2>{T}</h2><div class="col a"><b>ANTES</b>{escape(a)}</div><div class="col b"><b>COM IA</b>{escape(b)}</div>{num}</section>')
-    return f'<section class="s tip"><div class="mg"></div><div class="lbl">dica ✓</div><h2>{T}</h2><div class="x">{X}</div>{num}</section>'
+        return (f'<section class="s cmp">{head}<h2>{_hl_last(s.titulo)}</h2><div class="col a"><b>ANTES</b>{escape(a)}</div>'
+                f'<div class="col b"><b>COM IA</b>{escape(b)}</div>{foot}</section>')
+    err = s.tipo == "erro"
+    ico = escape(s.icone or ("⚠️" if err else "💡"))
+    lbl = "ERRO A EVITAR" if err else ("PASSO " + str(k) if s.tipo == "passo" else f"DICA {k:02d}")
+    pills = ""
+    if s.chip:
+        pills += f'<div class="pill">⏱ {escape(s.chip)}</div>'
+    if s.resultado:
+        pills += f'<div class="pill {"ok" if err else "lime"}">{"✓ Faz antes:" if err else "✓"} {escape(s.resultado)}</div>'
+    return (f'<section class="s tip{" err" if err else ""}">{head}<div class="n">{"!" if err else k}</div><div class="ico">{ico}</div>'
+            f'<div class="tag">{lbl}</div><h2>{_hl_last(s.titulo)}</h2><div class="x">{X}</div><div class="pills">{pills}</div>{foot}</section>')
 
 
-def build_html(c: Carousel2, face_uri: str, avatar_uri: str) -> str:
-    words = escape(c.capa_titulo).split(" ")
-    if len(words) > 2:
-        words[-1] = f"<em>{words[-1]}</em>"
+def build_html(c: Carousel2, face_uri: str, avatar_uri: str, assets: dict | None = None) -> str:
+    assets = assets or {}
     n = len(c.slides)
-    parts = [f'<section class="s cover"><div class="face" style="background-image:url({face_uri})"></div><div class="grad"></div>'
-             f'<div class="chip">{escape(FORMATOS.get(c.formato, FORMATOS["aprofundar"])["chip"])}</div><h1>{" ".join(words)}</h1><div class="sub">{escape(c.capa_sub)}</div>'
-             f'<div class="swipe">Desliza →</div></section>']
-    pc = 0
+    fmt = FORMATOS.get(c.formato, FORMATOS["aprofundar"])
+    import re
+    from collections import Counter
+    m = re.search(r"\b(\d{1,2})\b", c.capa_titulo)
+    count = int(m.group(1)) if m else Counter(s.tipo for s in c.slides).most_common(1)[0][1]
+    title = escape(c.capa_titulo)
+    if ":" in title:  # parte depois dos dois pontos em destaque
+        a_, _, b_ = title.partition(":")
+        title = f"{a_}: <hl>{b_.strip()}</hl>"
+    logos = "".join(f'<div style="background-image:url({assets[s.url]["logo"]})"></div>'
+                    for s in c.slides if s.url and assets.get(s.url, {}).get("logo"))
+    parts = [f'<section class="s cover"><div class="ph" style="background-image:url({face_uri})"></div><div class="shade"></div>'
+             f'<div class="big">{count}</div><div class="tag">{escape(fmt["chip"])}</div><h1>{title}</h1>'
+             f'<div class="sub">{escape(c.capa_sub)}</div>' + (f'<div class="logos">{logos}</div>' if logos else "")
+             + f'<div class="swipe">Desliza →</div>{_track(0, n + 2)}</section>']
+    counters: dict[str, int] = {}
     for i, s in enumerate(c.slides, start=1):
-        pc += s.tipo == "passo"
-        parts.append(_slide_html(s, i, n, pc))
-    parts.append(f'<section class="s cta"><div class="av" style="background-image:url({avatar_uri})"></div><h2>{escape(c.cta_titulo)}</h2>'
+        key = "dica" if s.tipo in ("dica",) else s.tipo
+        counters[key] = counters.get(key, 0) + 1
+        parts.append(_slide_html(s, i, n, counters[key], avatar_uri, assets))
+    parts.append(f'<section class="s cta"><div class="av" style="background-image:url({avatar_uri})"></div>'
+                 f'<div class="nm">Erikson Sequeira<small>{escape(IG_HANDLE)}</small></div><h2>{_hl_last(c.cta_titulo)}</h2>'
                  f'<div class="btns"><div class="btn hi">🔖 Guarda este post</div><div class="btn">💬 Comenta “{escape(c.cta_comentario)}”</div>'
-                 f'<div class="btn">↗ Partilha com quem precisa</div></div></section>')
-    fonts = ('<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&family=Inter:wght@500;600;700;800;900'
-             '&family=Caveat:wght@700&display=block" rel="stylesheet">')
+                 f'<div class="btn">↗ Envia a quem precisa</div></div>{_track(n + 1, n + 2)}</section>')
+    fonts = ('<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@500;600;700;800;900'
+             '&display=block" rel="stylesheet">')
     return f"<!doctype html><html><head><meta charset='utf-8'>{fonts}{CSS}</head><body>{''.join(parts)}</body></html>"
 
 
@@ -249,7 +382,8 @@ def render(c: Carousel2, out_dir: Path) -> list[Path]:
             else avatar or _reel_frame(0.08))
     out_dir.mkdir(parents=True, exist_ok=True)
     html = out_dir / "_c.html"
-    html.write_text(build_html(c, face, avatar))
+    assets = {sl.url: site_assets(sl.url) for sl in c.slides if sl.url}
+    html.write_text(build_html(c, face, avatar, assets))
     files = []
     with sync_playwright() as p:
         b = p.chromium.launch()
