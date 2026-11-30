@@ -15,7 +15,7 @@ class Slide2(BaseModel):
     tipo: Literal["ferramenta", "passo", "prompt", "dica", "erro", "comparacao"]
     titulo: str = Field(description="máx. 45 caracteres")
     texto: str = Field(description="máx. 170 caracteres")
-    extra: str = Field(default="", description="ferramenta: 'Grátis' / 'Grátis + pago' / preço confirmado; prompt: o prompt completo a copiar (máx. 260 car.); "
+    extra: str = Field(default="", description="ferramenta: plano grátis e preço confirmados, curto (máx. 50 car., ex.: 'Grátis · Pro 16 $/mês'); prompt: o prompt completo a copiar (máx. 260 car.); "
                        "comparacao: 'antes|depois' separados por |; outros: vazio")
 
 
@@ -97,8 +97,14 @@ def pick_format() -> str:
 def write(hint: str = "", formato: str = "") -> Carousel2:
     formato = formato or pick_format()
     tema = latest_theme()
-    ctx = (f"TEMA DO ÚLTIMO VÍDEO DO ERIKSON (liga o carrossel a este tema):\n{tema}" if tema else
-           "Não há vídeo recente: escolhe um tema útil de IA, negócios ou tecnologia para empreendedores PALOP/Portugal.")
+    livre = "Escolhe um tema útil e pesquisado de IA, negócios ou tecnologia para empreendedores PALOP/Portugal."
+    if tema and formato == "aprofundar":
+        ctx = f"TEMA DO ÚLTIMO VÍDEO DO ERIKSON (aprofunda este tema):\n{tema}"
+    elif tema:
+        ctx = (f"{livre}\nO último vídeo do Erikson foi sobre o tema abaixo: podes ligar-te a ele com um ÂNGULO DIFERENTE, "
+               f"mas NÃO repitas um tema/título que já esteja em JÁ PUBLICADOS.\n{tema[:400]}")
+    else:
+        ctx = livre
     prompt = (f"{RULES}\n\n{FORMATOS[formato]['regra']}\nformato = '{formato}'.\n\n{ctx}\n\n"
               f"JÁ PUBLICADOS (não repitas temas, ferramentas nem prompts):\n{history() or '-'}"
               + (f"\n\nIndicação: {hint}" if hint else ""))
@@ -139,7 +145,7 @@ CSS = """<style>
   .tool .row { display: flex; gap: 36px; align-items: center; }
   .tool .ico { width: 180px; height: 180px; border-radius: 44px; display: flex; align-items: center; justify-content: center; font: 800 90px/1 "Space Grotesk"; color: #fff; }
   .tool h2 { font-size: 72px; font-weight: 800; }
-  .tool .tag { display: inline-block; margin-top: 14px; font: 800 30px/1 Inter; padding: 12px 22px; border-radius: 999px; background: #DCFCE7; color: #166534; }
+  .tool .tag { display: inline-block; margin-top: 16px; font: 700 28px/1.3 Inter; padding: 12px 22px; border-radius: 18px; background: #DCFCE7; color: #166534; }
   .tool .x { margin-top: 48px; font: 500 46px/1.42 Inter; color: #374151; }
   .tool .lbl { position: absolute; left: 70px; top: 150px; font: 800 30px/1 Inter; color: #4F46E5; letter-spacing: .08em; }
   .tool .num, .tool .hd { color: #4F46E5; }
@@ -234,8 +240,13 @@ def render(c: Carousel2, out_dir: Path) -> list[Path]:
     from playwright.sync_api import sync_playwright
 
     from .render import _avatar_uri, _reel_frame
+    import base64
+    import random
+    from .config import ROOT
     avatar = _avatar_uri()
-    face = avatar or _reel_frame(0.08)
+    capas = sorted((ROOT / "assets" / "capas").glob("*.jpg"))  # fotos do Erikson para as capas
+    face = (f"data:image/jpeg;base64,{base64.b64encode(random.choice(capas).read_bytes()).decode()}" if capas
+            else avatar or _reel_frame(0.08))
     out_dir.mkdir(parents=True, exist_ok=True)
     html = out_dir / "_c.html"
     html.write_text(build_html(c, face, avatar))

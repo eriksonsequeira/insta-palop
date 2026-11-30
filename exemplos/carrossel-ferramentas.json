@@ -1,0 +1,64 @@
+{
+  "formato": "ferramentas",
+  "tema": "Criar uma app com IA: 5 ferramentas no-code novas (Base44, AppSheet, Glide, Softr, Bubble) para pequenos negócios, com plano grátis confirmado",
+  "capa_titulo": "Criar uma app com IA: 5 ferramentas grátis para testar",
+  "capa_sub": "Da folha de Excel à app no telemóvel, sem saber programar",
+  "slides": [
+    {
+      "tipo": "ferramenta",
+      "titulo": "Base44: da ideia à app numa conversa",
+      "texto": "Descreves a ideia em linguagem simples e a IA gera a app: design, base de dados e login. Ex.: reservas para a tua guesthouse, com lista de quartos livres.",
+      "extra": "Grátis: 25 mensagens/mês e até 5 apps · pago desde 16 $/mês (anual)"
+    },
+    {
+      "tipo": "ferramenta",
+      "titulo": "Google AppSheet: a tua folha vira app",
+      "texto": "Liga-se ao Google Sheets e transforma-o numa app. Também podes descrevê-la ao Gemini. Ex.: o stock da loja atualizado no telemóvel por toda a equipa.",
+      "extra": "Grátis para testar com até 10 utilizadores · pago desde 5 $/utilizador/mês"
+    },
+    {
+      "tipo": "ferramenta",
+      "titulo": "Glide: apps internas para a tua equipa",
+      "texto": "Cria apps de trabalho a partir de uma folha de cálculo, ficheiro ou prompt. Ex.: os estafetas marcam cada entrega como feita e tu vês tudo em tempo real.",
+      "extra": "Grátis para construir (publicar exige plano pago) · desde 25 $/mês"
+    },
+    {
+      "tipo": "ferramenta",
+      "titulo": "Softr: um portal com login para clientes",
+      "texto": "Cria portais e apps com IA sobre os teus dados. Ex.: os clientes do teu gabinete de contabilidade entram com login e veem faturas e o estado dos processos.",
+      "extra": "Grátis: até 5 utilizadores e 5 créditos IA/mês · desde 19 $/mês (anual)"
+    },
+    {
+      "tipo": "ferramenta",
+      "titulo": "Bubble: quando queres ir às lojas de apps",
+      "texto": "Para ires mais longe: apps web e apps nativas para App Store e Google Play. Ex.: um marketplace de explicadores com perfis, marcações e mensagens.",
+      "extra": "Grátis para construir e testar · publicar desde 32 $/mês (anual)"
+    },
+    {
+      "tipo": "dica",
+      "titulo": "Qual escolher? Começa pelos teus dados",
+      "texto": "Já tens tudo numa folha? AppSheet ou Glide. Só tens a ideia? Base44. Clientes com login? Softr. Testa no plano grátis com 3 clientes reais antes de pagar.",
+      "extra": ""
+    }
+  ],
+  "cta_titulo": "Guarda para quando criares a tua app",
+  "cta_comentario": "APP",
+  "legenda": "Criar uma app com IA: 5 ferramentas no-code que podes testar hoje, de graça, sem saber programar.\n\nNo último vídeo falei de Lovable, Bolt.new e Google AI Studio. Hoje trago outras cinco, cada uma para um caso diferente.\n\nO truque é escolher pelo ponto de partida, não pela moda:\n→ Tens os dados numa folha de cálculo (stock, clientes, encomendas)? Começa pelo Google AppSheet ou pelo Glide. A app nasce da folha que já usas.\n→ Só tens a ideia? O Base44 constrói a partir de uma descrição em linguagem simples.\n→ Queres que os clientes entrem com login e vejam os seus dados? O Softr foi feito para isso.\n→ Precisas de estar na App Store e no Google Play? O Bubble cria apps nativas.\n\nDois avisos antes de pagares:\n1. \"Grátis\" quase sempre quer dizer \"grátis para construir e testar\". Para publicar, a maioria destas ferramentas pede um plano pago.\n2. Para ires às lojas de apps, há custos à parte: a conta de programador da Apple custa 99 $ por ano e a do Google Play 25 $, pagos uma vez.\n\nComo empreendedor, a minha regra é simples: testa a ferramenta de inteligência artificial com 3 clientes reais antes de gastares um cêntimo. Se eles usarem, então vale a pena investir.\n\nQue tipo de app farias primeiro para o teu negócio?\n\nGuarda este post para quando fores criar a tua app e comenta APP para eu te ajudar a escolher a ferramenta certa.\n\nFonte: sites oficiais de Base44, Google AppSheet, Glide, Softr, Bubble e Adalo",
+  "hashtags": [
+    "criarapp",
+    "nocode",
+    "iaparanegocios",
+    "ferramentasdeia",
+    "pequenasempresas"
+  ],
+  "fontes": [
+    "https://base44.com/pricing",
+    "https://base44.com/",
+    "https://about.appsheet.com/pricing/",
+    "https://about.appsheet.com/home/",
+    "https://www.glideapps.com/pricing",
+    "https://www.softr.io/pricing",
+    "https://bubble.io/pricing",
+    "https://www.adalo.com/pricing"
+  ]
+}
