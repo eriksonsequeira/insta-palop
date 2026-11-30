@@ -243,7 +243,8 @@ def publish_reel(post_id: str) -> str:
     cred = f"\n\nImagens: {'; '.join(cred.splitlines())}" if cred else ""
     draft = DRAFTS / f"{post_id}.json"
     inv = script.get("convite_seguir") or (json.loads(draft.read_text()).get("convite_seguir", "") if draft.exists() else "")
-    link = instagram.publish_reel(url, f"{convite.with_invite(script['legenda'], inv)}{cred}\n\n{tags}"[:2200])
+    cover = f"{MEDIA_BASE_URL}/{post_id}/capa.jpg" if (MEDIA / post_id / "capa.jpg").exists() else ""
+    link = instagram.publish_reel(url, f"{convite.with_invite(script['legenda'], inv)}{cred}\n\n{tags}"[:2200], cover)
     st = state.load()
     for p in st["posts"]:
         if p["id"] == post_id:

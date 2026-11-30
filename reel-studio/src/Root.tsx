@@ -4,6 +4,7 @@ import { Reel, ReelProps } from "./Reel";
 import { Talk, TalkProps } from "./Talk";
 import { StoryInfo, StoryInfoProps } from "./StoryInfo";
 import { StoryProx, StoryProxProps } from "./StoryProx";
+import { SerieCapa, SerieCapaProps } from "./SerieCapa";
 
 const defaults: ReelProps = {
   fps: 30,
@@ -28,6 +29,8 @@ const storyDefaults: StoryInfoProps = {
 
 export const Root: React.FC = () => (
   <>
+  <Composition id="SerieCapa" component={SerieCapa} width={1080} height={1920} fps={30} durationInFrames={1}
+    defaultProps={{ep: 1, titulo: "Assistente virtual", destaque: "para restaurantes", emoji: "🍽️", carimbo: "SEM EMPRESA", foto: ""} as SerieCapaProps} />
   <Composition id="StoryProx" component={StoryProx} width={1080} height={1920} fps={30} durationInFrames={210}
     defaultProps={{tipo: "pergunta", titulo: "Exemplo?", texto: "Exemplo", avatar: "", frame: "", nome: "Erikson Sequeira"} as StoryProxProps} />
   <Composition id="StoryInfo" component={StoryInfo} width={1080} height={1920} fps={30} durationInFrames={210} defaultProps={storyDefaults} />

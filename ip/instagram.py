@@ -62,11 +62,12 @@ def publish_story(image_url: str) -> str:
     return _req("POST", f"{uid}/media_publish", creation_id=c)["id"]
 
 
-def publish_reel(video_url: str, caption: str) -> str:
-    """Publica um Reel (também aparece no feed) e devolve o permalink."""
+def publish_reel(video_url: str, caption: str, cover_url: str = "") -> str:
+    """Publica um Reel (também aparece no feed) e devolve o permalink. cover_url = capa própria (opcional)."""
     uid = me()["user_id"]
+    extra = {"cover_url": cover_url} if cover_url else {}
     c = _req("POST", f"{uid}/media", media_type="REELS", video_url=video_url, caption=caption,
-             share_to_feed="true")["id"]
+             share_to_feed="true", **extra)["id"]
     _wait(c, timeout=900)
     media_id = _req("POST", f"{uid}/media_publish", creation_id=c)["id"]
     return _req("GET", media_id, fields="permalink").get("permalink", "")
