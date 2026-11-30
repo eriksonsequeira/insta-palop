@@ -9,6 +9,9 @@ on:
       hint:
         description: "Indicação opcional de tema"
         default: ""
+      mode:
+        description: "prox = proximidade (1.ª pessoa, temas dos Reels) · info = notícias/curiosidades"
+        default: "prox"
 
 concurrency:
   group: ip-state
@@ -44,6 +47,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           HINT: ${{ inputs.hint }}
+          STORY_MODE: ${{ inputs.mode || 'prox' }}
         run: |
           python -m ip.main pill
           git config user.name "insta-bot"

@@ -16,9 +16,12 @@ SLOTS = [
     ("estatisticas", "05:05", "stats.yml", 18),
     # ("reel_manha", "08:15", "reels.yml", 4),  # desligado: só Reels com vídeos do Erikson (agendados em _extras)
     ("carrossel", "11:45", "post.yml", 4),
-    ("story_tarde", "15:15", "stories.yml", 3),
+    ("story_manha_info", "09:30", "stories.yml", 2, {"mode": "info"}),
+    ("story_almoco_info", "13:00", "stories.yml", 2, {"mode": "info"}),
+    ("story_tarde", "15:15", "stories.yml", 3, {"mode": "prox"}),
+    ("story_fim_tarde_info", "18:00", "stories.yml", 2, {"mode": "info"}),
     # ("reel_noite", "19:15", "reels.yml", 3),  # desligado: idem
-    ("story_noite", "21:50", "stories.yml", 1.5),
+    ("story_noite", "21:50", "stories.yml", 1.5, {"mode": "prox"}),
 ]
 
 
@@ -50,7 +53,8 @@ def tick() -> None:
             done.append(e["nome"])
             continue
         due.append((e["nome"], e["quando"][11:], e["wf"], e.get("inputs", {})))
-    for name, hhmm, wf, max_late in SLOTS:
+    for name, hhmm, wf, max_late, *rest in SLOTS:
+        inputs = rest[0] if rest else {}
         if name in replaced:
             continue
         h, m = map(int, hhmm.split(":"))
@@ -61,7 +65,7 @@ def tick() -> None:
             print(f"[agenda] {name} ({hhmm}) passou da janela — saltado")
             done.append(name)
             continue
-        due.append((name, hhmm, wf, {}))
+        due.append((name, hhmm, wf, inputs))
     if due:
         if _busy():
             print(f"[agenda] pendentes {[d[0] for d in due]}, mas há uma tarefa a correr — fica para a próxima verificação")

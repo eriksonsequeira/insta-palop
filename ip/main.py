@@ -116,7 +116,7 @@ def create_pill(hint: str = "") -> str:
         tipo, pilar = brain.PROX_CICLO[n_prox % len(brain.PROX_CICLO)], "ia"
         contexto = "\n\n".join(json.loads(p.read_text())["legenda"][:600] for p in pessoais[-2:])
     else:
-        tipo, pilar = brain.choose_pill(stories)
+        tipo, pilar = brain.choose_pill([x for x in stories if x.get("tipo") not in brain.PROX_TIPOS])
     print(f"[story] tipo={tipo} pilar={pilar} proximidade={prox}")
     history = stories + st["posts"]
     pill = None
