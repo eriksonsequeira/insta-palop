@@ -363,3 +363,39 @@ def write_pill(tipo: str, pilar: str, history: list[dict], hint: str = "", avoid
                 raise
             print(f"[claude] CLI falhou ({e}); a usar API")
     return _parse_api(prompt, StoryPill)
+
+
+# ---------------- Stories de PROXIMIDADE (sobre os temas dos Reels pessoais) ----------------
+
+PROX_TIPOS = {
+    "pergunta": ("Pergunta para ti", "Uma pergunta pessoal e concreta sobre o tema, para as pessoas responderem por mensagem."),
+    "dica": ("Dica extra", "Uma dica prática que complementa o tema do último vídeo (algo que não ficou dito no vídeo)."),
+    "bastidores": ("Bastidores", "Partilha honesta do porquê de estar a falar deste tema / o que está a preparar, sem inventar factos."),
+    "reflexao": ("O que penso", "Uma opinião curta e sincera do Erikson sobre o tema, que convide a concordar ou discordar."),
+    "lembrete": ("Vídeo novo", "Lembra o último vídeo e diz numa frase o que a pessoa vai ganhar ao vê-lo no perfil."),
+}
+PROX_CICLO = ["pergunta", "dica", "bastidores", "pergunta", "reflexao", "lembrete"]
+
+
+def write_prox(tipo: str, contexto: str, history: list[dict], hint: str = "") -> StoryPill:
+    temas = "\n".join(f"- {p['tema']}" for p in history[-30:]) or "(nenhum)"
+    prompt = (
+        "Cria UM Story de Instagram de PROXIMIDADE, escrito na PRIMEIRA PESSOA pelo Erikson (empreendedor "
+        "cabo-verdiano, fala de IA, tecnologia e negócios). Objetivo: criar ligação e conversa com quem o segue, "
+        "não informar. Tom caloroso, próximo, simples, como uma mensagem a um amigo. Português de Portugal, tu.\n\n"
+        f"TIPO: {tipo} — {PROX_TIPOS[tipo][1]}\n\n"
+        f"TEMA DOS ÚLTIMOS VÍDEOS DO ERIKSON (o Story tem de falar disto):\n{contexto}\n\n"
+        "Regras: titulo máx. 60 caracteres (no tipo 'pergunta' o titulo É a pergunta); texto máx. 150 caracteres; "
+        "termina com uma pergunta ou convite curto à conversa, mas NÃO escrevas 'responde a este story' (já há um botão com isso); NÃO inventes experiências, "
+        "números, clientes ou factos pessoais; sem hashtags; destaque = null (ou um emoji); fonte_nome = ''; fontes = []; "
+        "convite_seguir = '' . Não repitas estes Stories recentes:\n" + temas
+        + (f"\n\nIndicação extra: {hint}" if hint else "") + f'\n\nUsa tipo = "{tipo}".'
+    )
+    if os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") or os.environ.get("USE_CLAUDE_CLI") == "1":
+        try:
+            return _parse_cli(prompt, StoryPill, tools="", system=False)
+        except Exception as e:  # noqa: BLE001
+            if not os.environ.get("ANTHROPIC_API_KEY"):
+                raise
+            print(f"[claude] CLI falhou ({e}); a usar API")
+    return _parse_api(prompt, StoryPill)

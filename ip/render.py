@@ -2,7 +2,7 @@
 from html import escape
 from pathlib import Path
 
-from .brain import PILL_TIPOS, Post, StoryPill
+from .brain import PILL_TIPOS, PROX_TIPOS, Post, StoryPill
 from .config import IG_HANDLE, TEMPLATES
 
 ACCENTS = {"ia": "#A78BFA", "tecnologia": "#2DD4BF", "negocios": "#F5B83D"}
@@ -109,7 +109,54 @@ STORY_CSS = """<style>
 </style>"""
 
 
+def _avatar_uri() -> str:
+    """Foto de perfil do Instagram (escolhida pelo Erikson), em cache; vazio se não houver token."""
+    import base64
+    import requests
+    cache = TEMPLATES.parent / "assets" / "perfil.jpg"
+    if not cache.exists():
+        try:
+            from . import instagram
+            from .config import IG_USER_ID
+            url = instagram._req("GET", IG_USER_ID, fields="profile_picture_url").get("profile_picture_url")
+            if url:
+                cache.parent.mkdir(exist_ok=True)
+                cache.write_bytes(requests.get(url, timeout=30).content)
+        except Exception as e:  # noqa: BLE001
+            print(f"[story] sem foto de perfil: {e}")
+    return "data:image/jpeg;base64," + base64.b64encode(cache.read_bytes()).decode() if cache.exists() else ""
+
+
+PROX_CSS = """<style>
+  .prox { justify-content: center; }
+  .prox .who { display: flex; align-items: center; gap: 26px; margin-bottom: 70px; }
+  .prox .who img, .prox .who .ini { width: 130px; height: 130px; border-radius: 50%; object-fit: cover; border: 5px solid var(--accent); }
+  .prox .who .ini { display: flex; align-items: center; justify-content: center; background: #1B1F2E; font: 800 54px/1 Inter; color: var(--ink); }
+  .prox .who .nm { font: 800 44px/1.1 Inter, sans-serif; color: var(--ink); }
+  .prox .who .tp { font: 600 30px/1.2 Inter, sans-serif; color: var(--accent); margin-top: 6px; }
+  .prox h2 { font-size: 96px; line-height: 1.05; }
+  .prox .body { margin-top: 48px; font-size: 52px; line-height: 1.35; color: #DDE1EA; }
+  .prox .reply { margin-top: 80px; display: inline-flex; align-items: center; gap: 18px; padding: 30px 44px; border-radius: 999px;
+    background: rgba(255,255,255,.08); border: 2px solid rgba(255,255,255,.25); font: 700 40px/1 Inter; color: var(--ink); }
+</style>"""
+
+
+def build_prox_html(p: StoryPill) -> str:
+    av = _avatar_uri()
+    face = f'<img src="{av}"/>' if av else '<div class="ini">E</div>'
+    section = (
+        f'<section class="slide story prox"><div class="who">{face}<div><div class="nm">Erikson Sequeira</div>'
+        f'<div class="tp">{escape(PROX_TIPOS.get(p.tipo, ("",))[0])}</div></div></div>'
+        f"<h2>{escape(p.titulo)}</h2><p class=\"body\">{escape(p.texto)}</p>"
+        f'<div class="reply">💬 Responde a este story</div></section>'
+    )
+    tpl = (TEMPLATES / "carousel.html").read_text()
+    return tpl.replace("__ACCENT__", ACCENTS.get(p.pilar, "#A78BFA")).replace("</head>", STORY_CSS + PROX_CSS + "</head>").replace("__SLIDES__", section)
+
+
 def build_pill_html(p: StoryPill) -> str:
+    if p.tipo in PROX_TIPOS:
+        return build_prox_html(p)
     big = ""
     if p.destaque:
         cls = "big small" if len(p.destaque) > 6 else "big"

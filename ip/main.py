@@ -108,12 +108,21 @@ def create_pill(hint: str = "") -> str:
 
     st = state.load()
     stories = st.setdefault("stories", [])
-    tipo, pilar = brain.choose_pill(stories)
-    print(f"[story] tipo={tipo} pilar={pilar}")
+    # proximidade: se há Reels pessoais, os Stories falam desses temas, na 1.ª pessoa
+    pessoais = sorted(MEDIA.glob("pessoal-*/reel.json"))
+    prox = bool(pessoais) and os.environ.get("STORY_MODE", "prox") == "prox"
+    if prox:
+        n_prox = sum(1 for x in stories if x.get("tipo") in brain.PROX_TIPOS)
+        tipo, pilar = brain.PROX_CICLO[n_prox % len(brain.PROX_CICLO)], "ia"
+        contexto = "\n\n".join(json.loads(p.read_text())["legenda"][:600] for p in pessoais[-2:])
+    else:
+        tipo, pilar = brain.choose_pill(stories)
+    print(f"[story] tipo={tipo} pilar={pilar} proximidade={prox}")
     history = stories + st["posts"]
     pill = None
     for _ in range(2):
-        cand = brain.write_pill(tipo, pilar, history, hint, convite.avoid_block(st))
+        cand = (brain.write_prox(tipo, contexto, stories, hint) if prox
+                else brain.write_pill(tipo, pilar, history, hint, convite.avoid_block(st)))
         cand.tipo = tipo
         v = brain.verify(cand)
         if v.aprovado:
