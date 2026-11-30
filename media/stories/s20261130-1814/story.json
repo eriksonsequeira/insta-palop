@@ -1,0 +1,14 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Verificar no Gemini se uma imagem ou vídeo foi criado com IA da Google (marca SynthID)",
+  "titulo": "Vídeo suspeito? Antes de partilhar, pergunta ao Gemini",
+  "texto": "Carrega a imagem ou vídeo (até 90 s) no Gemini e pergunta: «Isto foi gerado por IA?» Deteta a marca invisível da IA da Google. Se não houver marca, não prova que é real.",
+  "destaque": "90 s",
+  "fonte_nome": "Google (Ajuda das Apps Gemini)",
+  "convite_seguir": "O Gemini procura marcas invisíveis. A nossa vê-se bem: segue @erikson_sequeira.",
+  "fontes": [
+    "https://support.google.com/gemini/answer/16722517?hl=en-gb&ref_topic=13278591",
+    "https://www.androidcentral.com/apps-software/ai/gemini-can-now-tell-you-whether-a-video-was-generated-with-google-ai"
+  ]
+}

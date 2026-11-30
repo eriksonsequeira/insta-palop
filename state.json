@@ -216,6 +216,14 @@
       "pilar": "ia",
       "tema": "Que tarefa do negócio entregarias a um agente de IA",
       "status": "publicado"
+    },
+    {
+      "id": "s20261130-1814",
+      "created": "2026-11-30T18:15+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Verificar no Gemini se uma imagem ou vídeo foi criado com IA da Google (marca SynthID)",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -233,6 +241,7 @@
     "Os turistas ficam 4,8 noites. Tu podes ficar o ano todo: segue @erikson_sequeira.",
     "Os teus dados ficam fora do treino. As dicas ficam aqui: segue @erikson_sequeira.",
     "Ditar já não tem limite de tempo. Seguir @erikson_sequeira leva um segundo.",
-    "A palavra secreta fica na família. As dicas anti-burla ficam em @erikson_sequeira."
+    "A palavra secreta fica na família. As dicas anti-burla ficam em @erikson_sequeira.",
+    "O Gemini procura marcas invisíveis. A nossa vê-se bem: segue @erikson_sequeira."
   ]
 }
