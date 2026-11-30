@@ -192,6 +192,14 @@
       "pilar": "ia",
       "tema": "Desligar o uso das tuas conversas para treinar o ChatGPT (Controlos de dados) e usar o Chat Temporário",
       "status": "publicado"
+    },
+    {
+      "id": "s20261130-0933",
+      "created": "2026-11-30T09:33+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Ditado ao vivo do ChatGPT (Live Dictation): falar em vez de escrever, sem o limite de 10 minutos, em todos os planos",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -207,6 +215,7 @@
     "A Zipline entrega em 15 minutos. Nós entregamos tecnologia no teu feed: segue @erikson_sequeira.",
     "Não precisas de esperar até 18 de dezembro pela próxima reviravolta: segue @erikson_sequeira.",
     "Os turistas ficam 4,8 noites. Tu podes ficar o ano todo: segue @erikson_sequeira.",
-    "Os teus dados ficam fora do treino. As dicas ficam aqui: segue @erikson_sequeira."
+    "Os teus dados ficam fora do treino. As dicas ficam aqui: segue @erikson_sequeira.",
+    "Ditar já não tem limite de tempo. Seguir @erikson_sequeira leva um segundo."
   ]
 }

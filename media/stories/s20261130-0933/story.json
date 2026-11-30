@@ -1,0 +1,13 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Ditado ao vivo do ChatGPT (Live Dictation): falar em vez de escrever, sem o limite de 10 minutos, em todos os planos",
+  "titulo": "ChatGPT: dita em vez de escrever, já sem limite de 10 minutos",
+  "texto": "Toca no microfone e fala: o texto aparece enquanto falas. Despeja a ideia do teu negócio e pede \"Organiza isto em 5 pontos\". A chegar a todos os planos, incluindo o grátis.",
+  "destaque": "Sem limite",
+  "fonte_nome": "OpenAI (notas de versão do ChatGPT)",
+  "convite_seguir": "Ditar já não tem limite de tempo. Seguir @erikson_sequeira leva um segundo.",
+  "fontes": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  ]
+}
