@@ -224,6 +224,14 @@
       "pilar": "ia",
       "tema": "Verificar no Gemini se uma imagem ou vídeo foi criado com IA da Google (marca SynthID)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261130-2202",
+      "created": "2026-11-30T22:02+00:00",
+      "tipo": "lembrete",
+      "pilar": "ia",
+      "tema": "Lembrete do vídeo sobre a ideia de negócio de assistentes de IA para restaurantes",
+      "status": "rascunho"
     }
   ],
   "convites": [
