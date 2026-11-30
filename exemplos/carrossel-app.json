@@ -1,5 +1,5 @@
 {
-  "formato": "ferramentas + passo-a-passo + prompt",
+  "formato": "aprofundar",
   "tema": "Criar uma app com IA sem saber programar: ferramentas reais, primeiro passo, prompt pronto e erros a evitar",
   "capa_titulo": "Criar uma app com IA sem programar: 3 ferramentas",
   "capa_sub": "Ferramentas reais, um prompt pronto a copiar e os erros a evitar",
@@ -8,37 +8,53 @@
       "tipo": "ferramenta",
       "titulo": "Lovable",
       "texto": "Descreves a app por escrito e o Lovable cria-a. Plano grátis: 5 créditos por dia (até 30 por mês). O Pro custa a partir de 25 dólares/mês.",
-      "extra": "Grátis + pago"
+      "extra": "Grátis 5 créditos/dia · Pro 25 $",
+      "url": "https://lovable.dev",
+      "chip": "Melhor para: apps web completas",
+      "icone": "💜"
     },
     {
       "tipo": "ferramenta",
       "titulo": "Bolt.new",
       "texto": "Cria e põe a app online, tudo no navegador. Grátis: 1 milhão de tokens/mês (300 mil por dia), com a marca Bolt no site. O Pro custa 25 dólares/mês.",
-      "extra": "Grátis + pago"
+      "extra": "Grátis 1M tokens/mês · Pro 25 $",
+      "url": "https://bolt.new",
+      "chip": "Melhor para: testar no navegador",
+      "icone": "⚡"
     },
     {
       "tipo": "ferramenta",
-      "titulo": "Google AI Studio (modo Build)",
+      "titulo": "Google AI Studio",
       "texto": "Escreves a ideia e o Gemini gera uma app web ou Android. Tem uma quota grátis. Se a esgotares, podes usar a tua própria chave API.",
-      "extra": "Grátis + pago"
+      "extra": "Quota grátis renovável",
+      "url": "https://aistudio.google.com",
+      "chip": "Melhor para: começar sem pagar",
+      "icone": "✨"
     },
     {
       "tipo": "passo",
       "titulo": "Antes de abrires a ferramenta",
       "texto": "Escreve 3 coisas: para quem é, que problema resolve e as 3 funções essenciais. Por exemplo: reservas de mesa para o teu restaurante. Começa pequeno.",
-      "extra": ""
+      "extra": "",
+      "icone": "📝",
+      "chip": "10 min",
+      "resultado": "Um pedido claro para a IA"
     },
     {
       "tipo": "prompt",
-      "titulo": "Prompt pronto a copiar",
+      "titulo": "App de reservas para o teu restaurante",
       "texto": "Cola isto no Lovable, no Bolt ou no AI Studio. Troca o que está entre [ ] pelo teu negócio.",
-      "extra": "Cria uma app web simples, em português de Portugal, para [o meu restaurante]. Os clientes devem: 1) ver o menu com preços; 2) reservar mesa com data e hora; 3) deixar o contacto. Design limpo, pensado para telemóvel."
+      "extra": "Cria uma app web simples, em português de Portugal, para [o meu restaurante]. Os clientes devem: 1) ver o menu com preços; 2) reservar mesa com data e hora; 3) deixar o contacto. Design limpo, pensado para telemóvel.",
+      "icone": "💬",
+      "resultado": "Feito! Criei a app com 3 ecrãs: Menu com preços, Reservas (data e hora) e Contacto. Queres mudar as cores?"
     },
     {
       "tipo": "erro",
-      "titulo": "Erros a evitar",
-      "texto": "Pedir tudo de uma vez gasta créditos. Melhora uma função de cada vez. Se a app guardar dados de clientes ou pagamentos, pede a um programador para a rever.",
-      "extra": ""
+      "titulo": "Pedir tudo de uma vez",
+      "texto": "Gasta créditos e a app fica confusa. Melhora uma função de cada vez. Se a app guardar dados de clientes ou pagamentos, pede a um programador para a rever.",
+      "extra": "",
+      "icone": "⚠️",
+      "resultado": "1 função de cada vez"
     }
   ],
   "cta_titulo": "Guarda para quando criares a tua app",
