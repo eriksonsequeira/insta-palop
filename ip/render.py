@@ -195,7 +195,7 @@ PROX_VARIANTS = """<style>
   .px.r .qm { position: absolute; left: 60px; top: 340px; font: 900 420px/1 Georgia, serif; opacity: .25; }
   .px.r h2 { position: absolute; left: 90px; right: 90px; top: 580px; font: 800 92px/1.08 "Space Grotesk", Inter; letter-spacing: -.03em; }
   .px.r .sub { position: absolute; left: 90px; right: 90px; top: 1000px; font: 500 44px/1.35 Inter; color: #fff; opacity: .97; }
-  .px.r .sig { position: absolute; left: 90px; top: 1290px; font: 700 52px/1 Caveat, cursive; }
+  .px.r .sig2 { margin-top: 28px; font: 700 54px/1 Caveat, cursive; opacity: 1; }
   /* vídeo novo: capa do Reel num telemóvel */
   .px.v { background: radial-gradient(120% 80% at 80% 0%, #DB2777 0%, #7E22CE 45%, #120826 100%); }
   .px.v .ph { position: absolute; left: 280px; top: 600px; width: 520px; height: 900px; border-radius: 70px; background: #000; padding: 16px; box-shadow: 0 40px 100px rgba(0,0,0,.5); }
@@ -226,7 +226,7 @@ def build_prox_html(p: StoryPill) -> str:
         body = f'<div class="pol">{img}<div class="cap">bastidores ✍️</div></div><div class="note">{T} — {X}</div>'
         cls = "b"
     elif p.tipo == "reflexao":
-        body = f'<div class="qm">“</div><h2>{T}</h2><div class="sub">{X}</div><div class="sig">— Erikson</div>'
+        body = f'<div class="qm">“</div><h2>{T}</h2><div class="sub">{X}<div class="sig2">— Erikson</div></div>'
         cls = "r"
     else:  # lembrete / vídeo novo
         fr = _reel_frame(0.45) or av
