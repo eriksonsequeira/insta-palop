@@ -82,18 +82,19 @@ CSS = """<style>
   .cover .swipe { position: absolute; right: 70px; bottom: 60px; font: 800 32px/1 Inter; color: #C8FF4D; }
   /* ferramenta: cartão de loja de apps */
   .tool { background: linear-gradient(180deg, #EEF2FF, #E0E7FF); color: #111827; }
-  .tool .card { position: absolute; left: 70px; right: 70px; top: 250px; background: #fff; border-radius: 48px; padding: 56px; box-shadow: 0 30px 80px rgba(79,70,229,.18); }
+  .tool .card { position: absolute; left: 70px; right: 70px; top: 50%; transform: translateY(-46%); background: #fff; border-radius: 48px; padding: 56px; box-shadow: 0 30px 80px rgba(79,70,229,.18); }
   .tool .row { display: flex; gap: 36px; align-items: center; }
   .tool .ico { width: 180px; height: 180px; border-radius: 44px; display: flex; align-items: center; justify-content: center; font: 800 90px/1 "Space Grotesk"; color: #fff; }
   .tool h2 { font-size: 72px; font-weight: 800; }
   .tool .tag { display: inline-block; margin-top: 14px; font: 800 30px/1 Inter; padding: 12px 22px; border-radius: 999px; background: #DCFCE7; color: #166534; }
-  .tool .x { margin-top: 44px; font: 500 42px/1.4 Inter; color: #374151; }
+  .tool .x { margin-top: 48px; font: 500 46px/1.42 Inter; color: #374151; }
   .tool .lbl { position: absolute; left: 70px; top: 150px; font: 800 30px/1 Inter; color: #4F46E5; letter-spacing: .08em; }
   .tool .num, .tool .hd { color: #4F46E5; }
   /* passo: planta */
   .step { background: #0A1020; }
   .step .grid { position: absolute; inset: 0; background-image: radial-gradient(rgba(140,180,255,.2) 1.6px, transparent 1.6px); background-size: 36px 36px; }
-  .step .n { position: absolute; left: 70px; top: 170px; font: 900 230px/1 "Space Grotesk"; color: transparent; -webkit-text-stroke: 4px #C8FF4D; }
+  .step .n { position: absolute; left: 70px; top: 190px; font: 900 230px/1 "Space Grotesk"; color: transparent; -webkit-text-stroke: 4px #C8FF4D; }
+  .step .lbl2 { position: absolute; left: 76px; top: 140px; font: 900 34px/1 Inter; color: #C8FF4D; letter-spacing: .12em; }
   .step h2 { position: absolute; left: 70px; right: 70px; top: 470px; font-size: 82px; font-weight: 800; }
   .step .x { position: absolute; left: 70px; right: 70px; top: 760px; padding: 40px; border: 3px dashed rgba(92,225,255,.6); border-radius: 28px; font: 500 42px/1.4 Inter; color: #DDE6FF; }
   /* prompt: ecrã de chat */
@@ -113,8 +114,8 @@ CSS = """<style>
   /* erro */
   .err { background: linear-gradient(160deg, #450A0A, #7F1D1D); }
   .err .lbl { position: absolute; left: 70px; top: 170px; font: 900 36px/1 Inter; background: #EF4444; padding: 14px 24px; border-radius: 12px; }
-  .err h2 { position: absolute; left: 70px; right: 70px; top: 280px; font-size: 84px; font-weight: 800; text-decoration: line-through; text-decoration-color: #EF4444; text-decoration-thickness: 8px; }
-  .err .x { position: absolute; left: 70px; right: 70px; top: 720px; font: 500 44px/1.4 Inter; color: #FECACA; }
+  .err h2 { position: absolute; left: 70px; right: 70px; top: 300px; font-size: 84px; font-weight: 800; }
+  .err .x { position: absolute; left: 70px; right: 70px; top: 560px; font: 500 44px/1.4 Inter; color: #FECACA; }
   .err .ok { position: absolute; left: 70px; right: 70px; top: 1020px; font: 800 40px/1.3 Inter; color: #BBF7D0; }
   /* comparação */
   .cmp { background: #111827; }
@@ -134,7 +135,7 @@ CSS = """<style>
 ICO_COLORS = ["#6366F1", "#EC4899", "#F59E0B", "#10B981", "#0EA5E9", "#8B5CF6"]
 
 
-def _slide_html(s: Slide2, i: int, n: int) -> str:
+def _slide_html(s: Slide2, i: int, n: int, passo: int = 1) -> str:
     T, X, E = escape(s.titulo), escape(s.texto), escape(s.extra)
     num = f'<div class="num">{i:02d}/{n:02d}</div><div class="hd">{escape(IG_HANDLE)}</div>'
     if s.tipo == "ferramenta":
@@ -144,12 +145,12 @@ def _slide_html(s: Slide2, i: int, n: int) -> str:
                 f'<div class="ico" style="background:linear-gradient(135deg,{col},#111827)">{T[:1]}</div><div><h2>{T}</h2>{tag}</div></div>'
                 f'<div class="x">{X}</div></div>{num}</section>')
     if s.tipo == "passo":
-        return f'<section class="s step"><div class="grid"></div><div class="n">{i:02d}</div><h2>{T}</h2><div class="x">{X}</div>{num}</section>'
+        return f'<section class="s step"><div class="grid"></div><div class="lbl2">PASSO</div><div class="n">{passo}</div><h2>{T}</h2><div class="x">{X}</div>{num}</section>'
     if s.tipo == "prompt":
         return (f'<section class="s prompt"><div class="lbl">💬 PROMPT PRONTO A COPIAR</div><h2>{T}</h2><div class="bub">{E or X}</div>'
                 f'<div class="x">{X if E else ""}</div><div class="copy">📋 Copia</div>{num}</section>')
     if s.tipo == "erro":
-        return f'<section class="s err"><div class="lbl">⚠️ ERRO A EVITAR</div><h2>{T}</h2><div class="x">{X}</div>{num}</section>'
+        return f'<section class="s err"><div class="lbl">⚠️ ERRO A EVITAR</div><h2>❌ {T}</h2><div class="x">{X}</div>{num}</section>'
     if s.tipo == "comparacao":
         a, _, b = (s.extra or "Antes|Depois").partition("|")
         return (f'<section class="s cmp"><h2>{T}</h2><div class="col a"><b>ANTES</b>{escape(a)}</div><div class="col b"><b>COM IA</b>{escape(b)}</div>{num}</section>')
@@ -164,7 +165,10 @@ def build_html(c: Carousel2, face_uri: str, avatar_uri: str) -> str:
     parts = [f'<section class="s cover"><div class="face" style="background-image:url({face_uri})"></div><div class="grad"></div>'
              f'<div class="chip">GUARDA ESTE POST</div><h1>{" ".join(words)}</h1><div class="sub">{escape(c.capa_sub)}</div>'
              f'<div class="swipe">Desliza →</div></section>']
-    parts += [_slide_html(s, i, n) for i, s in enumerate(c.slides, start=1)]
+    pc = 0
+    for i, s in enumerate(c.slides, start=1):
+        pc += s.tipo == "passo"
+        parts.append(_slide_html(s, i, n, pc))
     parts.append(f'<section class="s cta"><div class="av" style="background-image:url({avatar_uri})"></div><h2>{escape(c.cta_titulo)}</h2>'
                  f'<div class="btns"><div class="btn hi">🔖 Guarda este post</div><div class="btn">💬 Comenta “{escape(c.cta_comentario)}”</div>'
                  f'<div class="btn">↗ Partilha com quem precisa</div></div></section>')
@@ -178,7 +182,7 @@ def render(c: Carousel2, out_dir: Path) -> list[Path]:
 
     from .render import _avatar_uri, _reel_frame
     avatar = _avatar_uri()
-    face = _reel_frame(0.08) or avatar
+    face = avatar or _reel_frame(0.08)
     out_dir.mkdir(parents=True, exist_ok=True)
     html = out_dir / "_c.html"
     html.write_text(build_html(c, face, avatar))
@@ -198,8 +202,10 @@ def render(c: Carousel2, out_dir: Path) -> list[Path]:
 
 
 if __name__ == "__main__":
+    import os
     import sys
-    c = write(sys.argv[1] if len(sys.argv) > 1 else "")
+    src = os.environ.get("CAROUSEL_JSON")
+    c = Carousel2.model_validate_json(Path(src).read_text()) if src else write(sys.argv[1] if len(sys.argv) > 1 else "")
     out = Path("preview_carrossel")
     (out).mkdir(exist_ok=True)
     (out / "carrossel.json").write_text(c.model_dump_json(indent=2))
