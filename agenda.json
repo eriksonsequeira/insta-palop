@@ -32,6 +32,16 @@
     "only_publish": "1"
    },
    "substitui": "reel_noite"
+  },
+  {
+   "nome": "reel_pessoal_app_ia",
+   "quando": "2026-11-30T07:00",
+   "wf": "reels.yml",
+   "inputs": {
+    "post_id": "pessoal-20261130",
+    "only_publish": "1"
+   },
+   "substitui": "reel_manha"
   }
  ],
  "2026-11-30": []
