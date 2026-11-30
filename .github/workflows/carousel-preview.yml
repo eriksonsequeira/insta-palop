@@ -6,6 +6,9 @@ on:
       hint:
         description: "Indicação opcional"
         default: ""
+      formato:
+        description: "ferramentas / prompts / dicas / aprofundar (vazio = o do dia)"
+        default: ""
       json:
         description: "Só voltar a desenhar a partir deste JSON (ex.: exemplos/carrossel-app.json)"
         default: ""
@@ -29,8 +32,9 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           HINT: ${{ inputs.hint }}
           CAROUSEL_JSON: ${{ inputs.json }}
+          CAROUSEL_FORMAT: ${{ inputs.formato }}
         run: python -m ip.carousel2 "$HINT"
       - uses: actions/upload-artifact@v4
         with:
-          name: carrossel-preview
+          name: carrossel-${{ inputs.formato || 'preview' }}
           path: preview_carrossel/

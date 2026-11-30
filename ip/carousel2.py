@@ -32,30 +32,83 @@ class Carousel2(BaseModel):
     fontes: list[str]
 
 
-RULES = """Cria um CARROSSEL de Instagram que APROFUNDA o tema do último vídeo do Erikson (abaixo).
-O vídeo atrai; o carrossel ensina algo prático que a pessoa quer GUARDAR e PARTILHAR.
+RULES = """Cria um CARROSSEL de Instagram do Erikson que ensina algo prático que a pessoa quer GUARDAR e PARTILHAR.
 - Português de Portugal, tu, frases curtas. Público: empreendedores PALOP + Portugal, sem conhecimentos técnicos.
-- Mistura tipos de slide: ferramentas REAIS (nome exato, o que faz, se é grátis — CONFIRMA na internet),
-  passos concretos, UM prompt pronto a copiar, dicas ou erros a evitar. Nada inventado: pesquisa antes.
+- Ferramentas, preços e factos REAIS e CONFIRMADOS na internet. Nada inventado: pesquisa antes.
 - capa_titulo com a palavra-chave que as pessoas pesquisam no início (ex.: "Criar uma app com IA:").
 - legenda: 1.ª linha com a palavra-chave + gancho; corpo com valor extra; termina a pedir para guardar e a comentar
   a palavra do cta_comentario. Sem hashtags na legenda. hashtags: 5 específicas e pesquisáveis.
 - fontes: URLs onde confirmaste as ferramentas/factos."""
 
 
-def latest_theme() -> str:
+FORMATOS = {
+    "ferramentas": dict(chip="🛠️ FERRAMENTAS GRÁTIS", regra=
+        "FORMATO FERRAMENTAS: 5 slides 'ferramenta' com ferramentas REAIS e úteis para um pequeno negócio "
+        "(nome exato; o que faz em 1 frase; um exemplo de uso concreto; preço/plano grátis CONFIRMADO no site oficial em extra), "
+        "+ 1 slide 'dica' sobre como escolher/começar. Prefere ferramentas com plano grátis e que funcionem em português."),
+    "prompts": dict(chip="💬 PROMPTS PRONTOS", regra=
+        "FORMATO PROMPTS: 5 slides 'prompt', cada um com um prompt completo pronto a copiar em extra (máx. 260 car., "
+        "com [campos] a trocar), titulo = para que serve (ex.: 'Responder a um cliente zangado'), texto = onde usar e o que trocar. "
+        "Situações reais de um pequeno negócio (vendas, clientes, redes sociais, finanças, organização). "
+        "+ 1 slide 'dica' sobre como escrever bons prompts."),
+    "dicas": dict(chip="💡 DICAS PRÁTICAS", regra=
+        "FORMATO DICAS: 5 slides 'dica' (ou 4 dicas + 1 'erro'), cada uma uma ação concreta que se faz HOJE em menos de 30 min, "
+        "com exemplo real. Nada genérico ('sê consistente' é proibido)."),
+    "aprofundar": dict(chip="GUARDA ESTE POST", regra=
+        "FORMATO LIVRE: mistura ferramentas reais, um passo, UM prompt pronto a copiar e um erro a evitar."),
+}
+DIA_FORMATO = {1: "ferramentas", 3: "prompts", 5: "dicas"}  # terça, quinta, sábado
+
+
+def latest_theme(max_dias: int = 5) -> str:
+    """Legenda do último Reel pessoal, se for recente."""
+    from datetime import date
     ps = sorted(MEDIA.glob("pessoal-*/reel.json"))
-    return json.loads(ps[-1].read_text())["legenda"] if ps else ""
+    if not ps:
+        return ""
+    n = ps[-1].parent.name.removeprefix("pessoal-")[:8]
+    try:
+        if (date.today() - date(int(n[:4]), int(n[4:6]), int(n[6:8]))).days > max_dias:
+            return ""
+    except ValueError:
+        pass
+    return json.loads(ps[-1].read_text())["legenda"]
 
 
-def write(hint: str = "") -> Carousel2:
-    prompt = f"{RULES}\n\nTEMA DO ÚLTIMO VÍDEO:\n{latest_theme()}" + (f"\n\nIndicação: {hint}" if hint else "")
+def history() -> str:
+    """Temas, ferramentas e prompts já usados, para não repetir."""
+    from .config import ROOT
+    out = []
+    for f in sorted((ROOT / "drafts").glob("*.json"))[-15:]:
+        v2 = json.loads(f.read_text()).get("v2")
+        if v2:
+            out.append(f"- {v2['formato']}: {v2['tema']} ({', '.join(s['titulo'] for s in v2['slides'])})")
+    return "\n".join(out)
+
+
+def pick_format() -> str:
+    import os
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    f = os.environ.get("CAROUSEL_FORMAT", "").strip()
+    return f if f in FORMATOS else DIA_FORMATO.get(datetime.now(ZoneInfo("Europe/Lisbon")).weekday(), "ferramentas")
+
+
+def write(hint: str = "", formato: str = "") -> Carousel2:
+    formato = formato or pick_format()
+    tema = latest_theme()
+    ctx = (f"TEMA DO ÚLTIMO VÍDEO DO ERIKSON (liga o carrossel a este tema):\n{tema}" if tema else
+           "Não há vídeo recente: escolhe um tema útil de IA, negócios ou tecnologia para empreendedores PALOP/Portugal.")
+    prompt = (f"{RULES}\n\n{FORMATOS[formato]['regra']}\nformato = '{formato}'.\n\n{ctx}\n\n"
+              f"JÁ PUBLICADOS (não repitas temas, ferramentas nem prompts):\n{history() or '-'}"
+              + (f"\n\nIndicação: {hint}" if hint else ""))
     fix = ""
     for _ in range(2):
         c = brain._parse_cli(prompt + (f"\n\nCorrige: {fix}" if fix else ""), Carousel2)
+        c.formato = formato
         v = brain.verify(c)
         if v.aprovado:
-            print("[carrossel] verificação aprovada")
+            print(f"[carrossel] verificação aprovada ({formato})")
             return c
         fix = "; ".join(v.problemas)
         print(f"[carrossel] reprovado: {fix}")
@@ -163,7 +216,7 @@ def build_html(c: Carousel2, face_uri: str, avatar_uri: str) -> str:
         words[-1] = f"<em>{words[-1]}</em>"
     n = len(c.slides)
     parts = [f'<section class="s cover"><div class="face" style="background-image:url({face_uri})"></div><div class="grad"></div>'
-             f'<div class="chip">GUARDA ESTE POST</div><h1>{" ".join(words)}</h1><div class="sub">{escape(c.capa_sub)}</div>'
+             f'<div class="chip">{escape(FORMATOS.get(c.formato, FORMATOS["aprofundar"])["chip"])}</div><h1>{" ".join(words)}</h1><div class="sub">{escape(c.capa_sub)}</div>'
              f'<div class="swipe">Desliza →</div></section>']
     pc = 0
     for i, s in enumerate(c.slides, start=1):
@@ -206,6 +259,7 @@ if __name__ == "__main__":
     import sys
     src = os.environ.get("CAROUSEL_JSON")
     c = Carousel2.model_validate_json(Path(src).read_text()) if src else write(sys.argv[1] if len(sys.argv) > 1 else "")
+    print(f"[formato] {c.formato}")
     out = Path("preview_carrossel")
     (out).mkdir(exist_ok=True)
     (out / "carrossel.json").write_text(c.model_dump_json(indent=2))
