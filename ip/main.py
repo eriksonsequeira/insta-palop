@@ -135,6 +135,9 @@ def create_pill(hint: str = "") -> str:
         raise SystemExit("Story reprovado duas vezes — nada publicado nesta ronda.")
     sid = "s" + datetime.now(timezone.utc).strftime("%Y%m%d-%H%M")
     render_pill(pill, MEDIA / "stories" / sid)
+    if os.environ.get("STORY_VIDEO", "1") == "1":
+        from .storyvideo import render_video
+        render_video(pill, MEDIA / "stories" / sid)
     (MEDIA / "stories" / sid / "story.json").write_text(pill.model_dump_json(indent=2))
     stories.append({"id": sid, "created": datetime.now(timezone.utc).isoformat(timespec="minutes"),
                     "tipo": tipo, "pilar": pilar, "tema": pill.tema, "status": "rascunho"})
@@ -152,12 +155,16 @@ def publish_pill(sid: str) -> None:
 
     from . import instagram
 
-    url = f"{MEDIA_BASE_URL}/stories/{sid}/story.jpg"
+    video = (MEDIA / "stories" / sid / "story.mp4").exists()
+    url = f"{MEDIA_BASE_URL}/stories/{sid}/story.{'mp4' if video else 'jpg'}"
     for _ in range(30):
         if requests.head(url, timeout=20).status_code == 200:
             break
         time.sleep(10)
-    instagram.publish_story(url)
+    if video:
+        instagram.publish_story_video(url)
+    else:
+        instagram.publish_story(url)
     st = state.load()
     for s_ in st.get("stories", []):
         if s_["id"] == sid:

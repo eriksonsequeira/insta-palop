@@ -13,10 +13,16 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: reel-studio/package-lock.json
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -r requirements.txt && python -m playwright install --with-deps chromium
           npm install -g @anthropic-ai/claude-code
+          cd reel-studio && npm ci && npx remotion browser ensure
       - env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
@@ -24,4 +30,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: stories-preview
-          path: preview/*/story.jpg
+          path: |
+            preview/*/story.jpg
+            preview/*/story.mp4

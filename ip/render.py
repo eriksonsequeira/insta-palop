@@ -239,6 +239,95 @@ def build_prox_html(p: StoryPill) -> str:
     return tpl.replace("__ACCENT__", "#A78BFA").replace("</head>", fonts + STORY_CSS + PROX_VARIANTS + "</head>").replace("__SLIDES__", section)
 
 
+INFO_VARIANTS = """<style>
+  .ix { width: 1080px; height: 1920px; position: relative; overflow: hidden; font-family: Inter, sans-serif; color: #fff; box-sizing: border-box; }
+  .ix .h { position: absolute; left: 80px; right: 80px; font: 800 86px/1.06 "Space Grotesk", Inter; letter-spacing: -.03em; }
+  .ix .x { position: absolute; left: 80px; right: 80px; font: 500 44px/1.38 Inter; }
+  .ix .src { position: absolute; left: 80px; font: 600 28px/1 Inter; opacity: .75; }
+  .ix .foot { position: absolute; left: 80px; right: 80px; bottom: 300px; text-align: center; padding: 28px; border-radius: 999px; font: 700 36px/1.2 Inter;
+    background: rgba(255,255,255,.12); border: 2px solid rgba(255,255,255,.3); }
+  /* Última hora: noticiário */
+  .ix.n { background: linear-gradient(180deg, #0B1220 0%, #111A2E 100%); }
+  .ix.n .nbar { position: absolute; left: 0; right: 0; top: 330px; height: 120px; background: #E11D2E; display: flex; align-items: center; padding: 0 80px; gap: 26px; font: 900 56px/1 Inter; letter-spacing: .04em; }
+  .ix.n .nbar .live { margin-left: auto; font: 800 32px/1 Inter; display: flex; align-items: center; gap: 12px; } .ix.n .nbar .live i { width: 22px; height: 22px; border-radius: 50%; background: #fff; display: inline-block; }
+  .ix.n .h { top: 520px; } .ix.n .x { top: 960px; color: #C9D3E6; }
+  .ix.n .tick { position: absolute; left: 0; right: 0; top: 1310px; height: 76px; background: #fff; color: #0B1220; display: flex; align-items: center; padding: 0 80px; font: 700 30px/1 Inter; gap: 20px; }
+  .ix.n .tick b { background: #E11D2E; color: #fff; padding: 10px 16px; border-radius: 8px; }
+  /* Em alta */
+  .ix.t { background: linear-gradient(160deg, #DB2777 0%, #F97316 70%, #FDBA74 100%); }
+  .ix.t .pill { position: absolute; left: 80px; top: 330px; background: #fff; color: #DB2777; font: 900 40px/1 Inter; padding: 20px 30px; border-radius: 999px; }
+  .ix.t svg { position: absolute; left: 60px; top: 430px; }
+  .ix.t .h { top: 820px; } .ix.t .x { top: 1150px; } .ix.t .src { top: 1430px; }
+  /* Sabias que? */
+  .ix.c { background: radial-gradient(120% 80% at 70% 10%, #0E7490 0%, #083344 55%, #021820 100%); }
+  .ix.c .qm { position: absolute; right: -40px; top: 180px; font: 900 900px/1 "Space Grotesk"; color: transparent; -webkit-text-stroke: 6px rgba(103,232,249,.35); }
+  .ix.c .tag { position: absolute; left: 80px; top: 350px; font: 900 46px/1 Inter; color: #67E8F9; letter-spacing: .02em; }
+  .ix.c .h { top: 450px; right: 200px; } .ix.c .x { top: 900px; color: #CFFAFE; } .ix.c .src { top: 1250px; }
+  /* Ferramenta do dia: cartão tipo loja de apps */
+  .ix.f { background: linear-gradient(180deg, #EEF2FF 0%, #E0E7FF 100%); color: #111827; }
+  .ix.f .lbl { position: absolute; left: 80px; top: 320px; font: 800 36px/1 Inter; color: #4F46E5; letter-spacing: .06em; }
+  .ix.f .card { position: absolute; left: 80px; right: 80px; top: 400px; background: #fff; border-radius: 48px; padding: 50px; box-shadow: 0 30px 80px rgba(79,70,229,.18); }
+  .ix.f .row { display: flex; align-items: center; gap: 34px; }
+  .ix.f .ico { width: 190px; height: 190px; border-radius: 46px; background: linear-gradient(135deg, #6366F1, #EC4899); display: flex; align-items: center; justify-content: center; font-size: 110px; }
+  .ix.f .nm { font: 800 64px/1.05 "Space Grotesk", Inter; letter-spacing: -.02em; }
+  .ix.f .st { margin-top: 12px; font: 700 34px/1 Inter; color: #F59E0B; } .ix.f .st span { color: #6B7280; font-weight: 500; margin-left: 10px; }
+  .ix.f .get { margin-top: 18px; display: inline-block; background: #4F46E5; color: #fff; font: 800 32px/1 Inter; padding: 16px 34px; border-radius: 999px; }
+  .ix.f .x { position: static; margin-top: 44px; color: #374151; font-size: 42px; } .ix.f .src { top: 1250px; color: #4B5563; }
+  .ix.f .foot { background: #4F46E5; color: #fff; border: none; }
+  /* Dado do dia */
+  .ix.d { background: #050505; }
+  .ix.d .lbl { position: absolute; left: 80px; top: 330px; font: 800 36px/1 Inter; color: #A3E635; letter-spacing: .08em; }
+  .ix.d .big { position: absolute; left: 70px; right: 60px; top: 400px; font: 900 260px/1 "Space Grotesk"; letter-spacing: -.05em; color: #A3E635; text-shadow: 0 0 60px rgba(163,230,53,.45); }
+  .ix.d .big.s { font-size: 180px; }
+  .ix.d .meter { position: absolute; left: 80px; right: 80px; top: 720px; height: 26px; border-radius: 13px; background: #1F1F1F; overflow: hidden; }
+  .ix.d .meter i { display: block; height: 100%; background: #A3E635; }
+  .ix.d .h { top: 800px; font-size: 70px; } .ix.d .x { top: 1080px; color: #D4D4D4; } .ix.d .src { top: 1350px; }
+  /* Dica rápida: página de caderno */
+  .ix.k { background: #FFF7CC; color: #2B2410;
+    background-image: linear-gradient(#FFF7CC 0, #FFF7CC 0), repeating-linear-gradient(180deg, transparent 0 68px, rgba(59,130,246,.25) 68px 70px); }
+  .ix.k .mg { position: absolute; left: 150px; top: 0; bottom: 0; width: 4px; background: rgba(239,68,68,.45); }
+  .ix.k .lbl { position: absolute; left: 190px; top: 320px; font: 700 64px/1 Caveat, cursive; color: #DC2626; }
+  .ix.k .h { left: 190px; top: 420px; color: #1F2937; font-size: 80px; }
+  .ix.k .x { left: 190px; top: 840px; font: 700 58px/1.2 Caveat, cursive; color: #1E3A8A; }
+  .ix.k .src { left: 190px; top: 1280px; color: #6B7280; }
+  .ix.k .foot { background: #2B2410; color: #FFF7CC; border: none; }
+</style>"""
+
+
+def build_info_html(p: StoryPill) -> str:
+    T, X = escape(p.titulo), escape(p.texto)
+    D = escape(p.destaque or "")
+    src = f'<div class="src">Fonte: {escape(p.fonte_nome)}</div>' if p.fonte_nome else ""
+    foot = f'<div class="foot">{escape(p.convite_seguir) if p.convite_seguir else "Segue " + escape(IG_HANDLE) + " para mais"}</div>'
+    if p.tipo == "noticia":
+        body = (f'<div class="nbar">ÚLTIMA HORA<div class="live"><i></i>AGORA</div></div><div class="h">{T}</div><div class="x">{X}</div>'
+                f'<div class="tick"><b>FONTE</b>{escape(p.fonte_nome)}</div>')
+        cls = "n"
+    elif p.tipo == "hype":
+        graph = ('<svg width="960" height="360" viewBox="0 0 960 360"><polyline points="0,320 140,290 260,300 380,240 500,250 620,170 740,120 880,40" '
+                 'fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><circle cx="880" cy="40" r="22" fill="#fff"/></svg>')
+        body = f'<div class="pill">🔥 EM ALTA{(" · " + D) if D else ""}</div>{graph}<div class="h">{T}</div><div class="x">{X}</div>{src}'
+        cls = "t"
+    elif p.tipo == "curiosidade":
+        body = f'<div class="qm">?</div><div class="tag">🤯 SABIAS QUE…</div><div class="h">{T}</div><div class="x">{X}</div>{src}'
+        cls = "c"
+    elif p.tipo == "ferramenta":
+        body = (f'<div class="lbl">🛠️ FERRAMENTA DO DIA</div><div class="card"><div class="row"><div class="ico">✨</div><div><div class="nm">{D or T}</div>'
+                f'<div class="st">★★★★★<span>Recomendada</span></div><div class="get">Experimenta</div></div></div><div class="x">{X}</div></div>{src}')
+        cls = "f"
+    elif p.tipo == "dado":
+        size = "big s" if len(p.destaque or "") > 6 else "big"
+        body = f'<div class="lbl">📊 DADO DO DIA</div><div class="{size}">{D}</div><div class="meter"><i style="width:72%"></i></div><div class="h">{T}</div><div class="x">{X}</div>{src}'
+        cls = "d"
+    else:  # dica
+        body = f'<div class="mg"></div><div class="lbl">dica rápida ✓</div><div class="h">{T}</div><div class="x">{X}</div>{src}'
+        cls = "k"
+    section = f'<section class="slide ix {cls}">{body}{foot}</section>'
+    tpl = (TEMPLATES / "carousel.html").read_text()
+    fonts = '<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=block" rel="stylesheet">'
+    return tpl.replace("__ACCENT__", "#A78BFA").replace("</head>", fonts + STORY_CSS + INFO_VARIANTS + "</head>").replace("__SLIDES__", section)
+
+
 def build_pill_html(p: StoryPill) -> str:
     if p.tipo in PROX_TIPOS:
         return build_prox_html(p)

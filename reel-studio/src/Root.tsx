@@ -2,6 +2,8 @@ import React from "react";
 import { Composition } from "remotion";
 import { Reel, ReelProps } from "./Reel";
 import { Talk, TalkProps } from "./Talk";
+import { StoryInfo, StoryInfoProps } from "./StoryInfo";
+import { StoryProx, StoryProxProps } from "./StoryProx";
 
 const defaults: ReelProps = {
   fps: 30,
@@ -19,8 +21,16 @@ const talkDefaults: TalkProps = {
   handle: "@erikson_sequeira", words: [], zooms: [0], overlays: [], cta: "",
 };
 
+const storyDefaults: StoryInfoProps = {
+  tipo: "dado", titulo: "das pequenas empresas já usam IA", texto: "Exemplo", destaque: "66%", fonte: "Exemplo",
+  handle: "@erikson_sequeira", cta: "Segue @erikson_sequeira para mais",
+};
+
 export const Root: React.FC = () => (
   <>
+  <Composition id="StoryProx" component={StoryProx} width={1080} height={1920} fps={30} durationInFrames={210}
+    defaultProps={{tipo: "pergunta", titulo: "Exemplo?", texto: "Exemplo", avatar: "", frame: "", nome: "Erikson Sequeira"} as StoryProxProps} />
+  <Composition id="StoryInfo" component={StoryInfo} width={1080} height={1920} fps={30} durationInFrames={210} defaultProps={storyDefaults} />
   <Composition
     id="Talk"
     component={Talk}

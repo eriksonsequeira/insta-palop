@@ -33,12 +33,19 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+      - uses: actions/setup-node@v4
+        if: inputs.story_id == ''
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: reel-studio/package-lock.json
       - name: Instalar dependências
         if: inputs.story_id == ''
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -r requirements.txt && python -m playwright install --with-deps chromium
           npm install -g @anthropic-ai/claude-code
+          cd reel-studio && npm ci && npx remotion browser ensure
       - name: Pesquisar e criar Story
         id: create
         if: inputs.story_id == ''

@@ -4,3 +4,5 @@ __pycache__/
 *.html.tmp
 reel-studio/node_modules/
 reel-studio/out/
+reel-studio/public/story_assets/
+reel-studio/public/_story_props.json

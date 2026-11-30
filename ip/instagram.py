@@ -72,6 +72,14 @@ def publish_reel(video_url: str, caption: str) -> str:
     return _req("GET", media_id, fields="permalink").get("permalink", "")
 
 
+def publish_story_video(video_url: str) -> str:
+    """Publica um Story em vídeo e devolve o id."""
+    uid = me()["user_id"]
+    c = _req("POST", f"{uid}/media", video_url=video_url, media_type="STORIES")["id"]
+    _wait(c, timeout=600)
+    return _req("POST", f"{uid}/media_publish", creation_id=c)["id"]
+
+
 def recent_captions(limit: int = 30) -> list[str]:
     uid = me()["user_id"]
     data = _req("GET", f"{uid}/media", fields="caption,media_type,timestamp,like_count,comments_count", limit=limit)
