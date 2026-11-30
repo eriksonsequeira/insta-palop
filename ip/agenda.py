@@ -14,10 +14,10 @@ BUSY_NAMES = {"Reel diário", "Criar post", "Stories avulsos", "Estatísticas"}
 # (nome, hora Lisboa, workflow, janela máxima de atraso em horas)
 SLOTS = [
     ("estatisticas", "05:05", "stats.yml", 18),
-    ("reel_manha", "08:15", "reels.yml", 4),
+    # ("reel_manha", "08:15", "reels.yml", 4),  # desligado: só Reels com vídeos do Erikson (agendados em _extras)
     ("carrossel", "11:45", "post.yml", 4),
     ("story_tarde", "15:15", "stories.yml", 3),
-    ("reel_noite", "19:15", "reels.yml", 3),
+    # ("reel_noite", "19:15", "reels.yml", 3),  # desligado: idem
     ("story_noite", "21:50", "stories.yml", 1.5),
 ]
 
