@@ -141,17 +141,102 @@ PROX_CSS = """<style>
 </style>"""
 
 
+def _reel_frame(at: float = 0.35) -> str:
+    """Imagem do último Reel pessoal (para Bastidores / Vídeo novo), como data URI; vazio se não houver."""
+    import base64
+    import subprocess
+    vids = sorted((TEMPLATES.parent / "media").glob("pessoal-*/reel.mp4"))
+    if not vids:
+        return ""
+    v = vids[-1]
+    out = v.parent / f"frame{int(at * 100)}.jpg"
+    if not out.exists():
+        try:
+            dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(v)],
+                                       capture_output=True, text=True, check=True).stdout)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{dur * at:.2f}", "-i", str(v), "-frames:v", "1", "-vf", "scale=540:-1", str(out)], check=True)
+        except Exception as e:  # noqa: BLE001
+            print(f"[story] sem imagem do Reel: {e}")
+            return ""
+    return "data:image/jpeg;base64," + base64.b64encode(out.read_bytes()).decode()
+
+
+PROX_VARIANTS = """<style>
+  .px { width: 1080px; height: 1920px; position: relative; overflow: hidden; font-family: Inter, sans-serif; color: #fff; box-sizing: border-box; }
+  .px .who { position: absolute; left: 80px; top: 250px; display: flex; align-items: center; gap: 22px; }
+  .px .who img, .px .who .ini { width: 110px; height: 110px; border-radius: 50%; object-fit: cover; border: 4px solid rgba(255,255,255,.9); }
+  .px .who .ini { display: flex; align-items: center; justify-content: center; background: #222; font: 800 48px/1 Inter; }
+  .px .who .nm { font: 800 40px/1.1 Inter; } .px .who .tp { font: 600 28px/1.2 Inter; opacity: .85; margin-top: 4px; }
+  .px .reply { position: absolute; left: 80px; right: 80px; bottom: 300px; text-align: center; padding: 30px; border-radius: 999px;
+    background: rgba(255,255,255,.14); border: 2px solid rgba(255,255,255,.35); font: 700 38px/1 Inter; }
+  /* pergunta: sticker de pergunta do Instagram */
+  .px.q { background: radial-gradient(120% 80% at 20% 10%, #8B5CF6 0%, #6D28D9 40%, #1E0B4B 100%); }
+  .px.q .stk { position: absolute; left: 110px; right: 110px; top: 560px; background: #fff; border-radius: 44px; overflow: hidden; box-shadow: 0 40px 90px rgba(0,0,0,.45); transform: rotate(-2deg); }
+  .px.q .stk .hd { background: linear-gradient(90deg, #F58529, #DD2A7B, #8134AF); padding: 26px 40px; font: 800 34px/1 Inter; letter-spacing: .06em; }
+  .px.q .stk .qq { color: #111; padding: 40px 44px 20px; font: 800 66px/1.12 "Space Grotesk", Inter; letter-spacing: -.02em; }
+  .px.q .stk .in { margin: 10px 44px 44px; padding: 28px 30px; border-radius: 22px; background: #F1F1F4; color: #8E8E93; font: 500 34px/1 Inter; }
+  .px.q .sub { position: absolute; left: 110px; right: 110px; top: 1150px; font: 500 40px/1.35 Inter; color: #fff; opacity: .95; }
+  /* dica: ficha verde-lima em planta */
+  .px.d { background: #0A1020; }
+  .px.d .grid { position: absolute; inset: 0; background-image: radial-gradient(rgba(140,180,255,.22) 1.6px, transparent 1.6px); background-size: 36px 36px; }
+  .px.d .tag { position: absolute; left: 80px; top: 470px; background: #C8FF4D; color: #0A1020; font: 900 44px/1 Inter; padding: 18px 30px; border-radius: 16px; letter-spacing: .04em; }
+  .px.d h2 { position: absolute; left: 80px; right: 80px; top: 580px; font: 800 88px/1.05 "Space Grotesk", Inter; letter-spacing: -.03em; }
+  .px.d .card { position: absolute; left: 80px; right: 80px; top: 920px; padding: 40px 44px; border-radius: 30px; border: 3px solid #C8FF4D; background: rgba(200,255,77,.06); font: 500 44px/1.4 Inter; }
+  /* bastidores: polaroid + nota manuscrita */
+  .px.b { background: #EFE7DA; color: #2A2418; }
+  .px.b .who .nm, .px.b .who .tp { color: #2A2418; } .px.b .who img { border-color: #2A2418; }
+  .px.b .pol { position: absolute; left: 190px; top: 410px; width: 740px; padding: 30px 30px 120px; background: #fff; box-shadow: 0 30px 70px rgba(0,0,0,.25); transform: rotate(-4deg); }
+  .px.b .pol img { width: 100%; height: 600px; object-fit: cover; display: block; }
+  .px.b .pol .cap { position: absolute; left: 40px; right: 40px; bottom: 30px; font: 700 54px/1 Caveat, cursive; color: #2A2418; }
+  .px.b .note { position: absolute; left: 110px; right: 110px; top: 1190px; font: 700 50px/1.15 Caveat, cursive; color: #2A2418; }
+  .px.b .reply { background: rgba(0,0,0,.08); border-color: rgba(0,0,0,.25); color: #2A2418; }
+  /* reflexão: citação gigante */
+  .px.r { background: linear-gradient(160deg, #F59E0B 0%, #EA580C 55%, #7C2D12 100%); }
+  .px.r .qm { position: absolute; left: 60px; top: 340px; font: 900 420px/1 Georgia, serif; opacity: .25; }
+  .px.r h2 { position: absolute; left: 90px; right: 90px; top: 580px; font: 800 92px/1.08 "Space Grotesk", Inter; letter-spacing: -.03em; }
+  .px.r .sub { position: absolute; left: 90px; right: 90px; top: 1000px; font: 500 44px/1.35 Inter; color: #fff; opacity: .97; }
+  .px.r .sig { position: absolute; left: 90px; top: 1290px; font: 700 52px/1 Caveat, cursive; }
+  /* vídeo novo: capa do Reel num telemóvel */
+  .px.v { background: radial-gradient(120% 80% at 80% 0%, #DB2777 0%, #7E22CE 45%, #120826 100%); }
+  .px.v .ph { position: absolute; left: 280px; top: 600px; width: 520px; height: 900px; border-radius: 70px; background: #000; padding: 16px; box-shadow: 0 40px 100px rgba(0,0,0,.5); }
+  .px.v .ph img { width: 100%; height: 100%; object-fit: cover; border-radius: 56px; filter: brightness(.85); }
+  .px.v .play { position: absolute; left: 470px; top: 980px; width: 140px; height: 140px; border-radius: 50%; background: rgba(255,255,255,.92); display: flex; align-items: center; justify-content: center; }
+  .px.v .play:after { content: ""; border-left: 52px solid #111; border-top: 32px solid transparent; border-bottom: 32px solid transparent; margin-left: 14px; }
+  .px.v .ttl { position: absolute; left: 80px; right: 80px; top: 410px; text-align: left; font: 800 54px/1.15 "Space Grotesk", Inter; }
+  .px.v .badge { position: absolute; left: 320px; top: 640px; background: #fff; color: #111; font: 800 34px/1 Inter; padding: 16px 28px; border-radius: 999px; }
+</style>"""
+
+
 def build_prox_html(p: StoryPill) -> str:
     av = _avatar_uri()
     face = f'<img src="{av}"/>' if av else '<div class="ini">E</div>'
-    section = (
-        f'<section class="slide story prox"><div class="who">{face}<div><div class="nm">Erikson Sequeira</div>'
-        f'<div class="tp">{escape(PROX_TIPOS.get(p.tipo, ("",))[0])}</div></div></div>'
-        f"<h2>{escape(p.titulo)}</h2><p class=\"body\">{escape(p.texto)}</p>"
-        f'<div class="reply">💬 Responde a este story</div></section>'
-    )
+    label = escape(PROX_TIPOS.get(p.tipo, ("",))[0])
+    who = f'<div class="who">{face}<div><div class="nm">Erikson Sequeira</div><div class="tp">{label}</div></div></div>'
+    reply = '<div class="reply">💬 Responde a este story</div>'
+    T, X = escape(p.titulo), escape(p.texto)
+    if p.tipo == "pergunta":
+        body = f'<div class="stk"><div class="hd">UMA PERGUNTA PARA TI</div><div class="qq">{T}</div><div class="in">Escreve a tua resposta…</div></div><div class="sub">{X}</div>'
+        cls = "q"
+    elif p.tipo == "dica":
+        body = f'<div class="grid"></div><div class="tag">💡 DICA</div><h2>{T}</h2><div class="card">{X}</div>'
+        cls = "d"
+    elif p.tipo == "bastidores":
+        fr = _reel_frame(0.15)
+        img = f'<img src="{fr}"/>' if fr else ""
+        body = f'<div class="pol">{img}<div class="cap">bastidores ✍️</div></div><div class="note">{T} — {X}</div>'
+        cls = "b"
+    elif p.tipo == "reflexao":
+        body = f'<div class="qm">“</div><h2>{T}</h2><div class="sub">{X}</div><div class="sig">— Erikson</div>'
+        cls = "r"
+    else:  # lembrete / vídeo novo
+        fr = _reel_frame(0.45)
+        img = f'<img src="{fr}"/>' if fr else ""
+        body = f'<div class="badge">● NOVO REEL</div><div class="ph">{img}</div><div class="play"></div><div class="ttl">{T}</div>'
+        cls = "v"
+    section = f'<section class="slide px {cls}">{body}{who}{reply}</section>'
     tpl = (TEMPLATES / "carousel.html").read_text()
-    return tpl.replace("__ACCENT__", ACCENTS.get(p.pilar, "#A78BFA")).replace("</head>", STORY_CSS + PROX_CSS + "</head>").replace("__SLIDES__", section)
+    fonts = '<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&display=block" rel="stylesheet">'
+    return tpl.replace("__ACCENT__", "#A78BFA").replace("</head>", fonts + STORY_CSS + PROX_VARIANTS + "</head>").replace("__SLIDES__", section)
 
 
 def build_pill_html(p: StoryPill) -> str:
