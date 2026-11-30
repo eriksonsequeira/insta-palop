@@ -143,7 +143,7 @@ CSS = """<style>
   .tool { background: linear-gradient(180deg, #EEF2FF, #E0E7FF); color: #111827; }
   .tool .card { position: absolute; left: 70px; right: 70px; top: 50%; transform: translateY(-46%); background: #fff; border-radius: 48px; padding: 56px; box-shadow: 0 30px 80px rgba(79,70,229,.18); }
   .tool .row { display: flex; gap: 36px; align-items: center; }
-  .tool .ico { width: 180px; height: 180px; border-radius: 44px; display: flex; align-items: center; justify-content: center; font: 800 90px/1 "Space Grotesk"; color: #fff; }
+  .tool .ico { flex-shrink: 0; width: 180px; height: 180px; border-radius: 44px; display: flex; align-items: center; justify-content: center; font: 800 90px/1 "Space Grotesk"; color: #fff; }
   .tool h2 { font-size: 72px; font-weight: 800; }
   .tool .tag { display: inline-block; margin-top: 16px; font: 700 28px/1.3 Inter; padding: 12px 22px; border-radius: 18px; background: #DCFCE7; color: #166534; }
   .tool .x { margin-top: 48px; font: 500 46px/1.42 Inter; color: #374151; }
