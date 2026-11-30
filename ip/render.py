@@ -221,7 +221,7 @@ def build_prox_html(p: StoryPill) -> str:
         body = f'<div class="grid"></div><div class="tag">💡 DICA</div><h2>{T}</h2><div class="card">{X}</div>'
         cls = "d"
     elif p.tipo == "bastidores":
-        fr = _reel_frame(0.15)
+        fr = _reel_frame(0.15) or av
         img = f'<img src="{fr}"/>' if fr else ""
         body = f'<div class="pol">{img}<div class="cap">bastidores ✍️</div></div><div class="note">{T} — {X}</div>'
         cls = "b"
@@ -229,7 +229,7 @@ def build_prox_html(p: StoryPill) -> str:
         body = f'<div class="qm">“</div><h2>{T}</h2><div class="sub">{X}</div><div class="sig">— Erikson</div>'
         cls = "r"
     else:  # lembrete / vídeo novo
-        fr = _reel_frame(0.45)
+        fr = _reel_frame(0.45) or av
         img = f'<img src="{fr}"/>' if fr else ""
         body = f'<div class="badge">● NOVO REEL</div><div class="ph">{img}</div><div class="play"></div><div class="ttl">{T}</div>'
         cls = "v"
