@@ -1,73 +1,63 @@
 {
- "2026-11-27": [
-  "reel_manha",
-  "carrossel",
-  "estatisticas",
-  "story_tarde",
-  "reel_noite"
- ],
- "2026-11-28": [
-  "estatisticas",
-  "reel_manha",
-  "carrossel",
-  "story_tarde",
-  "reel_noite",
-  "story_noite"
- ],
- "2026-11-29": [
-  "estatisticas",
-  "reel_manha",
-  "carrossel",
-  "story_tarde",
-  "reel_pessoal_ia_empresa",
-  "story_noite"
- ],
- "_extras": [
-  {
-   "nome": "reel_pessoal_ia_empresa",
-   "quando": "2026-11-29T19:15",
-   "wf": "reels.yml",
-   "inputs": {
-    "post_id": "pessoal-20261129",
-    "only_publish": "1"
-   },
-   "substitui": "reel_noite"
-  },
-  {
-   "nome": "reel_pessoal_app_ia",
-   "quando": "2026-11-30T07:00",
-   "wf": "reels.yml",
-   "inputs": {
-    "post_id": "pessoal-20261130",
-    "only_publish": "1"
-   },
-   "substitui": "reel_manha"
-  },
-  {
-   "nome": "carrossel_v2_app",
-   "quando": "2026-12-01T11:45",
-   "wf": "publish.yml",
-   "inputs": {
-    "post_id": "20261201-1145"
-   },
-   "substitui": "carrossel"
-  },
-  {
-   "nome": "reel_serie_ideia01",
-   "quando": "2026-12-01T19:15",
-   "wf": "reels.yml",
-   "inputs": {
-    "post_id": "pessoal-20261201",
-    "only_publish": "1"
-   },
-   "substitui": "reel_noite"
-  }
- ],
- "2026-11-30": [
-  "estatisticas",
-  "reel_pessoal_app_ia",
-  "story_manha_info",
-  "story_almoco_info",
-  "story_tarde"
- ]
+  "2026-11-27": [
+    "reel_manha",
+    "carrossel",
+    "estatisticas",
+    "story_tarde",
+    "reel_noite"
+  ],
+  "2026-11-28": [
+    "estatisticas",
+    "reel_manha",
+    "carrossel",
+    "story_tarde",
+    "reel_noite",
+    "story_noite"
+  ],
+  "2026-11-29": [
+    "estatisticas",
+    "reel_manha",
+    "carrossel",
+    "story_tarde",
+    "reel_pessoal_ia_empresa",
+    "story_noite"
+  ],
+  "_extras": [
+    {
+      "nome": "reel_pessoal_ia_empresa",
+      "quando": "2026-11-29T19:15",
+      "wf": "reels.yml",
+      "inputs": {
+        "post_id": "pessoal-20261129",
+        "only_publish": "1"
+      },
+      "substitui": "reel_noite"
+    },
+    {
+      "nome": "reel_pessoal_app_ia",
+      "quando": "2026-11-30T07:00",
+      "wf": "reels.yml",
+      "inputs": {
+        "post_id": "pessoal-20261130",
+        "only_publish": "1"
+      },
+      "substitui": "reel_manha"
+    },
+    {
+      "nome": "carrossel_v2_app",
+      "quando": "2026-12-01T11:45",
+      "wf": "publish.yml",
+      "inputs": {
+        "post_id": "20261201-1145"
+      },
+      "substitui": "carrossel"
+    }
+  ],
+  "2026-11-30": [
+    "estatisticas",
+    "reel_pessoal_app_ia",
+    "story_manha_info",
+    "story_almoco_info",
+    "story_tarde"
+  ]
 }
