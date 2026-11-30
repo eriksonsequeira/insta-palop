@@ -15,7 +15,7 @@ BUSY_NAMES = {"Reel diário", "Criar post", "Stories avulsos", "Estatísticas"}
 SLOTS = [
     ("estatisticas", "05:05", "stats.yml", 18),
     # ("reel_manha", "08:15", "reels.yml", 4),  # desligado: só Reels com vídeos do Erikson (agendados em _extras)
-    ("carrossel", "11:45", "post.yml", 4),
+    ("carrossel", "11:45", "post.yml", 4, {"_dias": [1, 3, 5]}),  # terça, quinta, sábado
     ("story_manha_info", "09:30", "stories.yml", 2, {"mode": "info"}),
     ("story_almoco_info", "13:00", "stories.yml", 2, {"mode": "info"}),
     ("story_tarde", "15:15", "stories.yml", 3, {"mode": "prox"}),
@@ -54,7 +54,10 @@ def tick() -> None:
             continue
         due.append((e["nome"], e["quando"][11:], e["wf"], e.get("inputs", {})))
     for name, hhmm, wf, max_late, *rest in SLOTS:
-        inputs = rest[0] if rest else {}
+        inputs = dict(rest[0]) if rest else {}
+        dias = inputs.pop("_dias", None)
+        if dias is not None and now.weekday() not in dias:
+            continue
         if name in replaced:
             continue
         h, m = map(int, hhmm.split(":"))

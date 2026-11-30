@@ -1,0 +1,95 @@
+{
+  "id": "20261201-1145",
+  "pilar": "ia",
+  "formato": "v2-ferramentas + passo-a-passo + prompt",
+  "tema": "Criar uma app com IA sem saber programar: ferramentas reais, primeiro passo, prompt pronto e erros a evitar",
+  "legenda": "Criar uma app com inteligência artificial sem saber programar: começa pelas ferramentas certas e por um bom prompt.\n\nNo vídeo mostrei que a porta se abriu. Neste post fica o que fazer a seguir.\n\nLovable, Bolt.new e Google AI Studio funcionam da mesma forma: escreves o que queres e a IA gera a aplicação. Todas deixam começar sem pagar, mas com limites. No Lovable são 5 créditos por dia. No Bolt, 1 milhão de tokens por mês. No AI Studio, uma quota grátis que se renova.\n\nO segredo está no pedido. Pode ser uma app de reservas para um restaurante, um catálogo para a tua loja online ou uma agenda de marcações para um salão. Começa com 3 funções, testa com clientes reais e só depois acrescentas mais.\n\nUm aviso honesto: estas ferramentas são ótimas para testar uma ideia depressa e com pouco dinheiro. Quando a app guarda dados de clientes ou recebe pagamentos, convém que um programador a reveja. Os programadores continuam essenciais.\n\nComo empreendedor cabo-verdiano, vejo aqui uma oportunidade real para as pequenas empresas validarem ideias sem grandes investimentos.\n\nQue app criarias primeiro para o teu negócio? Conta-me nos comentários.\n\nGuarda este post para quando criares a tua app e comenta APP se queres mais prompts como este.\n\nFonte: Lovable, Bolt.new, Google",
+  "hashtags": [
+    "criarapp",
+    "nocode",
+    "vibecoding",
+    "iaparanegocios",
+    "ferramentasdeia"
+  ],
+  "fontes": [
+    "https://docs.lovable.dev/introduction/plans-and-credits",
+    "https://docs.lovable.dev/introduction/subscription-plans",
+    "https://www.bolt.new/pricing",
+    "https://aistudio.google.com/docs/aistudio-build-mode",
+    "https://blog.google/technology/developers/introducing-vibe-coding-in-google-ai-studio/",
+    "https://venturebeat.com/ai/googles-new-vibe-coding-ai-studio-experience-lets-anyone-build-deploy-apps"
+  ],
+  "alt_text": "Criar uma app com IA sem programar: 3 ferramentas — Ferramentas reais, um prompt pronto a copiar e os erros a evitar",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ],
+  "v2": {
+    "formato": "ferramentas + passo-a-passo + prompt",
+    "tema": "Criar uma app com IA sem saber programar: ferramentas reais, primeiro passo, prompt pronto e erros a evitar",
+    "capa_titulo": "Criar uma app com IA sem programar: 3 ferramentas",
+    "capa_sub": "Ferramentas reais, um prompt pronto a copiar e os erros a evitar",
+    "slides": [
+      {
+        "tipo": "ferramenta",
+        "titulo": "Lovable",
+        "texto": "Descreves a app por escrito e o Lovable cria-a. Plano grátis: 5 créditos por dia (até 30 por mês). O Pro custa a partir de 25 dólares/mês.",
+        "extra": "Grátis + pago"
+      },
+      {
+        "tipo": "ferramenta",
+        "titulo": "Bolt.new",
+        "texto": "Cria e põe a app online, tudo no navegador. Grátis: 1 milhão de tokens/mês (300 mil por dia), com a marca Bolt no site. O Pro custa 25 dólares/mês.",
+        "extra": "Grátis + pago"
+      },
+      {
+        "tipo": "ferramenta",
+        "titulo": "Google AI Studio (modo Build)",
+        "texto": "Escreves a ideia e o Gemini gera uma app web ou Android. Tem uma quota grátis. Se a esgotares, podes usar a tua própria chave API.",
+        "extra": "Grátis + pago"
+      },
+      {
+        "tipo": "passo",
+        "titulo": "Antes de abrires a ferramenta",
+        "texto": "Escreve 3 coisas: para quem é, que problema resolve e as 3 funções essenciais. Por exemplo: reservas de mesa para o teu restaurante. Começa pequeno.",
+        "extra": ""
+      },
+      {
+        "tipo": "prompt",
+        "titulo": "Prompt pronto a copiar",
+        "texto": "Cola isto no Lovable, no Bolt ou no AI Studio. Troca o que está entre [ ] pelo teu negócio.",
+        "extra": "Cria uma app web simples, em português de Portugal, para [o meu restaurante]. Os clientes devem: 1) ver o menu com preços; 2) reservar mesa com data e hora; 3) deixar o contacto. Design limpo, pensado para telemóvel."
+      },
+      {
+        "tipo": "erro",
+        "titulo": "Erros a evitar",
+        "texto": "Pedir tudo de uma vez gasta créditos. Melhora uma função de cada vez. Se a app guardar dados de clientes ou pagamentos, pede a um programador para a rever.",
+        "extra": ""
+      }
+    ],
+    "cta_titulo": "Guarda para quando criares a tua app",
+    "cta_comentario": "APP",
+    "legenda": "Criar uma app com inteligência artificial sem saber programar: começa pelas ferramentas certas e por um bom prompt.\n\nNo vídeo mostrei que a porta se abriu. Neste post fica o que fazer a seguir.\n\nLovable, Bolt.new e Google AI Studio funcionam da mesma forma: escreves o que queres e a IA gera a aplicação. Todas deixam começar sem pagar, mas com limites. No Lovable são 5 créditos por dia. No Bolt, 1 milhão de tokens por mês. No AI Studio, uma quota grátis que se renova.\n\nO segredo está no pedido. Pode ser uma app de reservas para um restaurante, um catálogo para a tua loja online ou uma agenda de marcações para um salão. Começa com 3 funções, testa com clientes reais e só depois acrescentas mais.\n\nUm aviso honesto: estas ferramentas são ótimas para testar uma ideia depressa e com pouco dinheiro. Quando a app guarda dados de clientes ou recebe pagamentos, convém que um programador a reveja. Os programadores continuam essenciais.\n\nComo empreendedor cabo-verdiano, vejo aqui uma oportunidade real para as pequenas empresas validarem ideias sem grandes investimentos.\n\nQue app criarias primeiro para o teu negócio? Conta-me nos comentários.\n\nGuarda este post para quando criares a tua app e comenta APP se queres mais prompts como este.\n\nFonte: Lovable, Bolt.new, Google",
+    "hashtags": [
+      "criarapp",
+      "nocode",
+      "vibecoding",
+      "iaparanegocios",
+      "ferramentasdeia"
+    ],
+    "fontes": [
+      "https://docs.lovable.dev/introduction/plans-and-credits",
+      "https://docs.lovable.dev/introduction/subscription-plans",
+      "https://www.bolt.new/pricing",
+      "https://aistudio.google.com/docs/aistudio-build-mode",
+      "https://blog.google/technology/developers/introducing-vibe-coding-in-google-ai-studio/",
+      "https://venturebeat.com/ai/googles-new-vibe-coding-ai-studio-experience-lets-anyone-build-deploy-apps"
+    ]
+  }
+}

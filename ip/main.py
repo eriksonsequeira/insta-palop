@@ -25,6 +25,31 @@ def caption(post: dict) -> str:
     return f"{convite.with_invite(post['legenda'], post.get('convite_seguir', ''))}\n\n{tags}"[:2200]
 
 
+def save_v2(c, post_id: str, files: list) -> dict:
+    """Grava um carrossel v2 em drafts/ no formato que publish() usa."""
+    data = {"id": post_id, "pilar": "ia", "formato": f"v2-{c.formato}", "tema": c.tema, "legenda": c.legenda,
+            "hashtags": c.hashtags, "fontes": c.fontes, "alt_text": f"{c.capa_titulo} — {c.capa_sub}"[:250],
+            "images": [f.name for f in files], "v2": c.model_dump()}
+    DRAFTS.mkdir(exist_ok=True)
+    (DRAFTS / f"{post_id}.json").write_text(json.dumps(data, ensure_ascii=False, indent=2))
+    st = state.load()
+    state.record(st, post_id, data, "rascunho")
+    state.save(st)
+    return data
+
+
+def create2(hint: str = "") -> str:
+    """Carrossel v2: aprofunda o tema do último Reel pessoal (formato que se guarda/partilha)."""
+    from . import carousel2
+    c = carousel2.write(hint)
+    post_id = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M")
+    files = carousel2.render(c, MEDIA / post_id)
+    save_v2(c, post_id, files)
+    print(f"[post] {post_id}: {c.tema}")
+    _out("post_id", post_id)
+    return post_id
+
+
 def create(hint: str = "") -> str:
     from .render import render
 
@@ -237,7 +262,9 @@ def discard(post_id: str) -> None:
 
 def main(argv: list[str]) -> None:
     cmd = argv[0] if argv else "create"
-    if cmd == "create":
+    if cmd == "create2":
+        create2(os.environ.get("HINT", ""))
+    elif cmd == "create":
         hint = argv[argv.index("--hint") + 1] if "--hint" in argv else os.environ.get("HINT", "")
         create(hint)
     elif cmd == "publish":
