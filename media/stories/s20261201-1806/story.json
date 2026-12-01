@@ -1,0 +1,13 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Instruções personalizadas do ChatGPT para responder sempre em português de Portugal e no teu estilo (grátis)",
+  "titulo": "ChatGPT sempre em português de Portugal? Configura 1 vez",
+  "texto": "Definições > Personalização > Instruções personalizadas (no telemóvel: Personalizar o ChatGPT). Escreve: «Responde em português de Portugal, frases curtas.» Grátis.",
+  "destaque": "Grátis",
+  "fonte_nome": "OpenAI (Centro de Ajuda)",
+  "convite_seguir": "Instrução personalizada para ti: segue @erikson_sequeira e não percas a próxima.",
+  "fontes": [
+    "https://help.openai.com/en/articles/8096356-custom-instructions-for-chatgpt"
+  ]
+}
