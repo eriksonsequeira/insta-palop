@@ -1,0 +1,13 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "ChatGPT Images 2.6: guardar uma foto com nome e reutilizá-la com @nome, sem voltar a carregá-la",
+  "titulo": "Para de carregar a mesma foto no ChatGPT. Usa o @",
+  "texto": "Guarda a foto do teu produto com um nome (ex.: Caneca). Depois basta pedir: \"cria um anúncio com a @Caneca numa praia\". Funciona com as imagens de referência guardadas do Images 2.6.",
+  "destaque": "@nome",
+  "fonte_nome": "OpenAI (notas de versão do ChatGPT)",
+  "convite_seguir": "A tua foto ganha um @ no ChatGPT. Tu ganhas dicas novas se seguires @erikson_sequeira.",
+  "fontes": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+  ]
+}

@@ -240,6 +240,14 @@
       "pilar": "ia",
       "tema": "Fórmula da Google para prompts melhores: persona, tarefa, contexto e formato",
       "status": "publicado"
+    },
+    {
+      "id": "s20261201-1303",
+      "created": "2026-12-01T13:04+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "ChatGPT Images 2.6: guardar uma foto com nome e reutilizá-la com @nome, sem voltar a carregá-la",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -259,6 +267,7 @@
     "Ditar já não tem limite de tempo. Seguir @erikson_sequeira leva um segundo.",
     "A palavra secreta fica na família. As dicas anti-burla ficam em @erikson_sequeira.",
     "O Gemini procura marcas invisíveis. A nossa vê-se bem: segue @erikson_sequeira.",
-    "Persona, tarefa, contexto, formato. Falta a 5.ª peça: seguir @erikson_sequeira."
+    "Persona, tarefa, contexto, formato. Falta a 5.ª peça: seguir @erikson_sequeira.",
+    "A tua foto ganha um @ no ChatGPT. Tu ganhas dicas novas se seguires @erikson_sequeira."
   ]
 }
