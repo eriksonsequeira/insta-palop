@@ -1,0 +1,15 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Fórmula da Google para prompts melhores: persona, tarefa, contexto e formato",
+  "titulo": "A fórmula da Google para a IA te dar respostas melhores",
+  "texto": "Põe 4 peças no prompt: Persona (\"És um gestor de marketing\"), Tarefa (\"Escreve um email\"), Contexto (\"para clientes novos\") e Formato (\"em 3 tópicos\"). Não precisas de todas.",
+  "destaque": "4 peças",
+  "fonte_nome": "Google Workspace",
+  "convite_seguir": "Persona, tarefa, contexto, formato. Falta a 5.ª peça: seguir @erikson_sequeira.",
+  "fontes": [
+    "https://workspace.google.com/intl/en_ph/resources/ai/writing-effective-prompts",
+    "https://services.google.com/fh/files/misc/gemini-for-google-workspace-prompting-guide-101.pdf",
+    "https://services.google.com/fh/files/misc/prompting_best_practices.pdf"
+  ]
+}
