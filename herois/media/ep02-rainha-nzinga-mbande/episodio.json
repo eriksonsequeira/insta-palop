@@ -1,0 +1,80 @@
+{
+ "heroi": "Rainha Nzinga",
+ "datas": "c. 1583 – 1663",
+ "paises": "Angola (Ndongo e Matamba)",
+ "personagem": "Black African woman, dark brown skin, about 40 years old, tall and regal, strong cheekbones, piercing confident eyes, calm determined expression; short tightly braided black hair partly covered by an elegant royal headdress of red and gold cloth with small feathers; wears a long draped 17th-century Mbundu royal robe of rich red, ochre and dark indigo patterned cloth with a cloak over one shoulder; many copper and ivory bracelets, a heavy necklace of red and amber beads, copper armlets; carries a carved wooden royal staff",
+ "cenas": [
+  {
+   "texto": "Uma sala de poderosos. Não lhe deram cadeira. Ela não baixou a cabeça.",
+   "ano": null,
+   "prompt": "HERO standing tall and proud in the center of a 17th-century colonial stone reception hall in Luanda, chin raised, firm gaze straight ahead, dramatic golden light from tall windows behind her, Portuguese officials in dark 1600s doublets and ruffled collars seated far in the blurred background, heroic low camera angle, open empty floor in the lower third"
+  },
+  {
+   "texto": "Chamava-se Nzinga Mbande. Nasceu por volta de 1583, em Kabasa, no Reino do Ndongo, atual Angola.",
+   "ano": "1583",
+   "prompt": "Wide view of the royal capital Kabasa in the Kingdom of Ndongo around 1583: large round thatched houses and palisades of wooden stakes on green hills, baobab trees, warm sunrise sky, Black African people with dark brown skin in colorful wrapped cloth walking in the distance, calm open ground in the lower third"
+  },
+  {
+   "texto": "Filha do rei do Ndongo, cresceu entre guerreiros e conselheiros.",
+   "ano": null,
+   "prompt": "A young Black African girl about 10 years old, dark brown skin, short braided hair, bead necklace and simple ochre wrapped cloth, sitting attentively beside her father, a dignified Black African king with dark brown skin wearing a royal red robe and feathered headdress, inside a large thatched royal court with elders and warriors in traditional cloth holding shields, warm firelight, empty floor in the lower third"
+  },
+  {
+   "texto": "Em 1622, foi a Luanda negociar com os portugueses. Falou de igual para igual.",
+   "ano": "1622",
+   "prompt": "HERO arriving at the coastal town of Luanda in 1622, walking with dignity at the head of a small delegation of Black African envoys with dark brown skin in fine patterned robes, white colonial stone buildings and a fortress on the hill, sailing ships in the bay, bright ocean light, open sandy foreground in the lower third"
+  },
+  {
+   "texto": "Em 1624, após a morte do irmão, assumiu o poder. Os portugueses apoiaram um rival. Ela não desistiu.",
+   "ano": "1624",
+   "prompt": "HERO standing on a raised wooden platform in a royal court, holding her carved staff, being acclaimed as ruler by Black African nobles and warriors with dark brown skin raising shields and spears upward in celebration, drums in the background, dramatic sunset sky, clear space in the lower third"
+  },
+  {
+   "texto": "Conquistou a Matamba e fez dela a sua fortaleza. Liderou os exércitos em pessoa.",
+   "ano": null,
+   "prompt": "HERO standing on a rocky hilltop overlooking the green valleys and rivers of Matamba, holding a spear upright and a shield, wind moving her cloak, a large army of Black African warriors with dark brown skin in traditional cloth and feathered headgear gathered behind her, epic cinematic wide shot, open grass in the lower third"
+  },
+  {
+   "texto": "Aliou-se aos holandeses contra Portugal e resistiu durante décadas. Em 1656, assinou a paz, sem nunca se render.",
+   "ano": "1656",
+   "prompt": "HERO seated upright on a carved wooden royal stool under a large canopy in her court, calmly holding a quill above a blank parchment on a low table, a Portuguese envoy in 1600s clothing standing respectfully opposite her, Black African counselors with dark brown skin watching, warm afternoon light, empty floor in the lower third"
+  },
+  {
+   "texto": "Morreu em 1663, aos cerca de oitenta anos, ainda rainha.",
+   "ano": "1663",
+   "prompt": "An elderly HERO around 80 years old with grey braided hair and a few wrinkles, still wearing her royal headdress and bead necklaces, sitting serenely on her royal stool and gazing at a glowing sunset over the hills of Matamba, peaceful and majestic mood, open space in the lower third"
+  },
+  {
+   "texto": "Hoje é a Mãe de Angola. Símbolo de resistência, inspira quem luta pela liberdade e pela dignidade.",
+   "ano": null,
+   "prompt": "A large bronze statue of HERO holding a staff, standing on a tall pedestal in a modern sunny Luanda square with palm trees and modern buildings, Black African children and young adults with dark brown skin in modern clothes looking up at it with pride, blue sky, open pavement in the lower third"
+  },
+  {
+   "texto": "Nzinga Mbande. Heroína de África.",
+   "ano": null,
+   "prompt": "Majestic heroic portrait of HERO standing with her carved staff, looking proudly toward the horizon, glowing golden sunrise behind her over the hills of Angola, cloak flowing in the wind, empty sky above and open space in the lower third"
+  }
+ ],
+ "legenda": "Não lhe deram cadeira. Ela não baixou a cabeça. 👑\nNzinga Mbande nasceu por volta de 1583 no Reino do Ndongo, atual Angola.\nEm 1622, negociou com os portugueses em Luanda de igual para igual. Rainha a partir de 1624, conquistou a Matamba e resistiu durante décadas.\nMorreu em 1663, ainda rainha. Hoje é lembrada como a Mãe de Angola.\nQue outra heroína africana devíamos contar a seguir? Diz-nos nos comentários! 👇\nSegue @herois_africanos para mais histórias que nos enchem de orgulho.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "RainhaNzinga",
+  "Angola",
+  "HistoriaAfricana",
+  "PALOP",
+  "MulheresNaHistoria",
+  "Diaspora"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Nzinga_of_Ndongo_and_Matamba",
+  "https://britannica.com/print/article/368923",
+  "https://snl.no/Nzinga_-_Dona_Ana_de_Sousa",
+  "https://www.metmuseum.org/ja/essays/ana-nzinga-queen-of-ndongo",
+  "https://www.historyhit.com/queen-nzinga-a-trailblazing-african-female-leader/",
+  "https://Www.AtlasObscura.com/articles/angolan-queen-nzinga-mbandi-warrior"
+ ],
+ "numero": 2,
+ "fila": "Rainha Nzinga Mbande",
+ "proximo": "O IMPERADOR DO OURO DO MALI|que fez cair o preço do ouro no Cairo em 1324",
+ "thumb_ms": 102100
+}

@@ -9,5 +9,12 @@
    "data": "2026-12-02T17:01+00:00"
   }
  ],
- "pendente": null
+ "pendentes": [
+  {
+   "numero": 2,
+   "heroi": "Rainha Nzinga",
+   "fila": "Rainha Nzinga Mbande",
+   "pasta": "media/ep02-rainha-nzinga-mbande"
+  }
+ ]
 }
