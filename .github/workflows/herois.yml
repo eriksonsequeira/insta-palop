@@ -87,12 +87,17 @@ jobs:
           git config user.name "herois-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state.json && git commit -m "Heróis de África: publicado" && bash ../scripts/push.sh || true
-      - name: Lembrete do token (avisa 10 dias antes de expirar)
+      - name: Lembrete do token (aviso 50 dias depois de gerado, ou se deixar de funcionar)
         if: always() && inputs.dry_run != '1'
         env:
           IG_ACCESS_TOKEN: ${{ secrets.HEROIS_IG_TOKEN }}
           GH_TOKEN: ${{ github.token }}
-        run: pip install requests >/dev/null && python -m hp.token
+          HEROIS_IG_USER_ID: ${{ vars.HEROIS_IG_USER_ID }}
+        run: |
+          pip install requests >/dev/null && python -m hp.token
+          git config user.name "herois-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add token.json && git commit -qm "Heróis: renovação do token registada" && (git pull -q --rebase; bash ../scripts/push.sh) || true
       - name: Avisar se falhou
         if: failure()
         env:
