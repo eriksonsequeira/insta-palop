@@ -15,6 +15,12 @@
    "heroi": "Rainha Nzinga",
    "fila": "Rainha Nzinga Mbande",
    "pasta": "media/ep02-rainha-nzinga-mbande"
+  },
+  {
+   "numero": 3,
+   "heroi": "Mansa Musa",
+   "fila": "Mansa Musa",
+   "pasta": "media/ep03-mansa-musa"
   }
  ]
 }

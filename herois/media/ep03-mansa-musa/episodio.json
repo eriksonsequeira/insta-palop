@@ -1,0 +1,74 @@
+{
+ "heroi": "Mansa Musa",
+ "datas": "c. 1280 – c. 1337",
+ "paises": "Império do Mali (Mali, Guiné, Senegal)",
+ "personagem": "Mansa Musa, a Black African king around 40 years old, dark brown skin, strong dignified face, short neat black beard, calm and confident gaze; wears a tall golden crown-like cap over a white turban, flowing white and indigo robes embroidered with gold, heavy gold necklaces and bracelets, holds a golden scepter; 14th-century West African Sahelian royal attire",
+ "cenas": [
+  {
+   "texto": "Em 1324, uma caravana gigante atravessou o deserto do Sara. Conta-se que os camelos levavam toneladas de ouro.",
+   "ano": "1324",
+   "prompt": "Epic wide shot at golden sunset: HERO riding at the head of an immense caravan of camels and richly dressed Black African travelers with dark brown skin crossing towering Sahara dunes, camels loaded with shining gold bags, HERO in sharp focus in the foreground, glowing sky, empty sand in the lower third"
+  },
+  {
+   "texto": "Era Mansa Musa, nascido por volta de 1280, na família real do Império do Mali.",
+   "ano": "1280",
+   "prompt": "HERO standing proudly in front of a royal palace of earthen Sahelian architecture with wooden beams, savanna and baobab trees around, warm morning light, open ground in the lower third"
+  },
+  {
+   "texto": "Descendia da família de Sundiata Keita, fundador do império.",
+   "ano": null,
+   "prompt": "A young Black African boy with dark brown skin in a white tunic sitting by a fire at night in a 14th-century Mali village, listening to an elderly Black African griot with dark brown skin playing a kora, round mud huts and starry sky, space at the bottom"
+  },
+  {
+   "texto": "Por volta de 1312, tornou-se mansa, o rei dos reis. No seu reinado, o império chegou do oceano Atlântico até Gao, no rio Níger.",
+   "ano": "1312",
+   "prompt": "HERO seated on a carved wooden throne under a royal parasol in a grand earthen court, surrounded by standing Black African nobles and advisers with dark brown skin in colorful robes, all respectful and dignified, golden light"
+  },
+  {
+   "texto": "A caminho de Meca, parou no Cairo. Ofereceu tanto ouro que o seu valor caiu durante anos.",
+   "ano": null,
+   "prompt": "HERO in a bustling medieval Cairo market with minarets and domes, generously handing gold to smiling merchants in medieval Egyptian clothing, Black African attendants with dark brown skin carrying gold chests, warm sunlight, lower third uncluttered"
+  },
+  {
+   "texto": "A Europa ficou deslumbrada. Em 1375, um atlas desenhou-o com ouro na mão.",
+   "ano": "1375",
+   "prompt": "Close-up of HERO seated majestically, holding up a large shining gold nugget in one hand and a golden scepter in the other, glowing aura, rich gold and blue background with no text"
+  },
+  {
+   "texto": "No regresso, trouxe sábios e um arquiteto. Em Tombuctu, mandou erguer a grande mesquita de Djinguereber.",
+   "ano": null,
+   "prompt": "HERO standing beside an architect in Andalusian robes, overseeing Black African builders with dark brown skin raising the earthen walls and wooden-beamed towers of the Djinguereber mosque in Timbuktu, sandy streets, bright daylight"
+  },
+  {
+   "texto": "Tombuctu tornou-se uma cidade de saber, onde estudantes chegavam de longe. A mesquita, muitas vezes restaurada, ainda está de pé, quase setecentos anos depois.",
+   "ano": null,
+   "prompt": "The Djinguereber mosque of Timbuktu today, its earthen walls and protruding wooden beams glowing at sunset, Black African students with dark brown skin in modern clothes walking nearby, peaceful and proud atmosphere, open sky, empty foreground in the lower third"
+  },
+  {
+   "texto": "Mansa Musa. Herói de África.",
+   "ano": null,
+   "prompt": "Heroic portrait of HERO standing tall on a dune at sunrise, golden light behind him, looking toward the horizon with pride, the city of Timbuktu in the distance, clear lower third"
+  }
+ ],
+ "legenda": "Muitos chamam-lhe o homem mais rico da história. 👑\nEm 1324, Mansa Musa, imperador do Mali, partiu para Meca com uma caravana carregada de ouro.\nNo Cairo, ofereceu tanto ouro que o seu valor caiu durante anos.\nDe volta, fez de Tombuctu uma cidade de saber — e a sua mesquita ainda está de pé.\nSabias que o Império do Mali chegava até ao oceano Atlântico? Conta-nos nos comentários!\nSegue @herois_africanos para conhecer mais heróis do nosso continente.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "MansaMusa",
+  "ImperioDoMali",
+  "HistoriaAfricana",
+  "Tombuctu",
+  "PALOP",
+  "OrgulhoAfricano"
+ ],
+ "fontes": [
+  "https://www.britannica.com/biography/Musa-I-of-Mali",
+  "https://britannica.com/question/What-happened-on-Musa-Is-pilgrimage",
+  "https://kids.britannica.com/students/article/Musa/631454",
+  "https://www.worldhistory.org/Mansa_Musa_I/",
+  "https://magazine.northwestern.edu/features/caravans-of-gold-fragments-in-time/a-golden-age-king-mansa-musas-reign"
+ ],
+ "numero": 3,
+ "fila": "Mansa Musa",
+ "proximo": "O ARQUITETO DA UNIDADE|assassinado com um livro armadilhado em 1969",
+ "thumb_ms": 81400
+}
