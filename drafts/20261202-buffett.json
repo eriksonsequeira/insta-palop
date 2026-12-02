@@ -1,0 +1,142 @@
+{
+  "id": "20261202-buffett",
+  "pilar": "ia",
+  "formato": "v2-homenagem",
+  "tema": "Homenagem a Warren Buffett (1930–2026): tecnologia, IA e lições práticas para empreendedores",
+  "legenda": "Warren Buffett: morreu aos 96 anos o investidor que só apostava no que entendia.\n\nA Berkshire Hathaway confirmou a morte a 1 de dezembro de 2026. Tinha deixado a presidência do conselho em setembro e Greg Abel era CEO desde janeiro.\n\nDurante décadas, Buffett ficou longe das tecnológicas. Em 1999 explicou porquê: não conseguia prever que empresas teriam uma vantagem duradoura. Mais tarde, a Apple tornou-se a maior posição em ações da Berkshire.\n\nSobre inteligência artificial, foi honesto. Disse que não sabia nada de IA, mas reconheceu o seu enorme potencial para o bem e para o mal.\n\nTambém admitiu erros em público. Chamou à compra da própria Berkshire, então uma fábrica têxtil em dificuldades, o seu maior erro de investimento. Quem reconhece os erros constrói confiança.\n\nComo empreendedor cabo-verdiano, vejo nisto uma regra simples para a era da IA: não precisas de usar todas as ferramentas novas. Precisas de usar bem as que entendes, no negócio que conheces.\n\nPara empreendedores e pequenas empresas, as lições são práticas: paciência, juros compostos, investir no que entendes e proteger a reputação. No último slide tens um prompt para descobrires o teu círculo de competência.\n\nQual destas lições é mais difícil para ti? Comenta LIÇÃO e diz porquê.\nGuarda este post para o releres quando tiveres pressa.\n\nFonte: Berkshire Hathaway, Fox Business, Axios, Fortune",
+  "hashtags": [
+    "warrenbuffett",
+    "berkshirehathaway",
+    "educacaofinanceira",
+    "iaparanegocios",
+    "empreendedorismo"
+  ],
+  "fontes": [
+    "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+    "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96",
+    "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary",
+    "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/",
+    "https://www.berkshirehathaway.com/letters/1996.html",
+    "https://fortune.com/2016/05/17/warren-buffett-shows-we-are-all-tech-investors-now/",
+    "https://www.fool.com/investing/2026/05/16/under-greg-abel-apple-stock-looks-like-its-here-to/",
+    "https://www.foxbusiness.com/technology/warren-buffett-compares-ai-nuclear-weapons-warns-scamming-potential",
+    "https://www.axios.com/2024/05/04/warren-buffett-berkshire-meeting-ai",
+    "https://www.benzinga.com/news/25/01/42755123/warren-buffetts-chilling-warning-to-employees-lose-a-shred-of-reputation-for-the-firm-and-i-will-be",
+    "https://fortune.com/1997/10/27/warren-buffett-salomon/",
+    "https://finance.yahoo.com/news/warren-buffetts-successor-greg-abel-131701448.html"
+  ],
+  "alt_text": "Warren Buffett, 1930–2026: o que nos deixa para a era da IA — Morreu aos 96 anos. Lições sobre tecnologia, IA e paciência.",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg",
+    "09.jpg"
+  ],
+  "v2": {
+    "formato": "homenagem",
+    "tema": "Homenagem a Warren Buffett (1930–2026): tecnologia, IA e lições práticas para empreendedores",
+    "capa_titulo": "Warren Buffett, 1930–2026: o que nos deixa para a era da IA",
+    "capa_sub": "Morreu aos 96 anos. Lições sobre tecnologia, IA e paciência.",
+    "slides": [
+      {
+        "tipo": "comparacao",
+        "titulo": "Décadas longe da tecnologia",
+        "texto": "Em 1999 escreveu que não sabia que empresas tecnológicas teriam vantagem duradoura. Ficou fora da bolha. Em 2016, a Berkshire comprou ações da Apple.",
+        "extra": "1999::Fica fora das tecnológicas|2026::A Apple é a maior posição em ações",
+        "url": "",
+        "chip": "",
+        "resultado": "",
+        "icone": "📱"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Conhece o teu círculo de competência",
+        "texto": "Carta de 1996: o tamanho do teu círculo de competência pouco importa; conhecer os seus limites é vital. Não precisas de perceber tudo. Precisas de saber o que não percebes.",
+        "extra": "",
+        "url": "",
+        "chip": "5 min",
+        "resultado": "Sabes onde tens vantagem real",
+        "icone": "🎯"
+      },
+      {
+        "tipo": "comparacao",
+        "titulo": "IA: um génio fora da garrafa",
+        "texto": "Assembleia de 4/5/2024: disse que não sabia nada de IA, sem negar a sua importância. Comparou-a às armas nucleares: um génio que não volta à garrafa.",
+        "extra": "PARA O BEM::Enorme potencial|PARA O MAL::Enorme potencial",
+        "url": "",
+        "chip": "",
+        "resultado": "",
+        "icone": "⚖️"
+      },
+      {
+        "tipo": "erro",
+        "titulo": "Confiar em vídeos e vozes sem verificar",
+        "texto": "Na mesma assembleia, Buffett alertou para o uso da IA em burlas. Pedido de dinheiro por vídeo ou áudio? Liga de volta antes de pagar por Orange Money ou M-Pesa.",
+        "extra": "",
+        "url": "",
+        "chip": "1 min",
+        "resultado": "Proteges o teu dinheiro e o dos clientes",
+        "icone": "⚠️"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Paciência: deixa os juros compostos agir",
+        "texto": "Comprou ações aos 11 anos. Ficou com Coca-Cola e American Express durante décadas. No teu negócio, clientes fiéis e reputação também se acumulam ano após ano.",
+        "extra": "",
+        "url": "",
+        "chip": "10+ anos",
+        "resultado": "Crescimento que se soma a si próprio",
+        "icone": "⏳"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Reputação acima do lucro",
+        "texto": "Salomon, 1991, perante o Congresso dos EUA: \"Percam dinheiro para a empresa e serei compreensivo. Percam um pedaço de reputação e serei implacável.\"",
+        "extra": "",
+        "url": "",
+        "chip": "Todos os dias",
+        "resultado": "Clientes que voltam e te recomendam",
+        "icone": "🤝"
+      },
+      {
+        "tipo": "prompt",
+        "titulo": "Mapeia o teu círculo de competência",
+        "texto": "Usa no ChatGPT, Gemini ou Claude. Responde com honestidade antes de investires tempo ou dinheiro numa nova ideia com IA.",
+        "extra": "Ajuda-me a definir o meu círculo de competência. Faz-me 8 perguntas, uma de cada vez, sobre o que sei fazer, os clientes que conheço e o meu mercado. No fim, diz-me onde tenho vantagem real e que negócio com IA devo evitar por agora.",
+        "url": "",
+        "chip": "",
+        "resultado": "Pergunta 1: Que problema resolves hoje melhor do que a maioria das pessoas à tua volta? Dá um exemplo concreto.",
+        "icone": "🧭"
+      }
+    ],
+    "cta_titulo": "Qual lição de Buffett vais aplicar primeiro?",
+    "cta_comentario": "LIÇÃO",
+    "legenda": "Warren Buffett: morreu aos 96 anos o investidor que só apostava no que entendia.\n\nA Berkshire Hathaway confirmou a morte a 1 de dezembro de 2026. Tinha deixado a presidência do conselho em setembro e Greg Abel era CEO desde janeiro.\n\nDurante décadas, Buffett ficou longe das tecnológicas. Em 1999 explicou porquê: não conseguia prever que empresas teriam uma vantagem duradoura. Mais tarde, a Apple tornou-se a maior posição em ações da Berkshire.\n\nSobre inteligência artificial, foi honesto. Disse que não sabia nada de IA, mas reconheceu o seu enorme potencial para o bem e para o mal.\n\nTambém admitiu erros em público. Chamou à compra da própria Berkshire, então uma fábrica têxtil em dificuldades, o seu maior erro de investimento. Quem reconhece os erros constrói confiança.\n\nComo empreendedor cabo-verdiano, vejo nisto uma regra simples para a era da IA: não precisas de usar todas as ferramentas novas. Precisas de usar bem as que entendes, no negócio que conheces.\n\nPara empreendedores e pequenas empresas, as lições são práticas: paciência, juros compostos, investir no que entendes e proteger a reputação. No último slide tens um prompt para descobrires o teu círculo de competência.\n\nQual destas lições é mais difícil para ti? Comenta LIÇÃO e diz porquê.\nGuarda este post para o releres quando tiveres pressa.\n\nFonte: Berkshire Hathaway, Fox Business, Axios, Fortune",
+    "hashtags": [
+      "warrenbuffett",
+      "berkshirehathaway",
+      "educacaofinanceira",
+      "iaparanegocios",
+      "empreendedorismo"
+    ],
+    "fontes": [
+      "https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus",
+      "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96",
+      "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary",
+      "https://www.ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says/",
+      "https://www.berkshirehathaway.com/letters/1996.html",
+      "https://fortune.com/2016/05/17/warren-buffett-shows-we-are-all-tech-investors-now/",
+      "https://www.fool.com/investing/2026/05/16/under-greg-abel-apple-stock-looks-like-its-here-to/",
+      "https://www.foxbusiness.com/technology/warren-buffett-compares-ai-nuclear-weapons-warns-scamming-potential",
+      "https://www.axios.com/2024/05/04/warren-buffett-berkshire-meeting-ai",
+      "https://www.benzinga.com/news/25/01/42755123/warren-buffetts-chilling-warning-to-employees-lose-a-shred-of-reputation-for-the-firm-and-i-will-be",
+      "https://fortune.com/1997/10/27/warren-buffett-salomon/",
+      "https://finance.yahoo.com/news/warren-buffetts-successor-greg-abel-131701448.html"
+    ]
+  }
+}
