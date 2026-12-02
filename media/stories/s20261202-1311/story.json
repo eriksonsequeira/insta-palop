@@ -1,0 +1,14 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Criar GIFs animados a partir de uma foto ou esboço no ChatGPT (Images 2.6)",
+  "titulo": "Transforma uma foto num GIF animado com o ChatGPT",
+  "texto": "Carrega uma foto ou um esboço e pede: «anima isto num GIF em loop». Podes ajustar a velocidade e partilhar. Ideal para animar o logótipo da tua marca. A função está a chegar aos poucos.",
+  "destaque": "Images 2.6",
+  "fonte_nome": "OpenAI",
+  "convite_seguir": "Este Story não está em loop. As dicas estão: segue @erikson_sequeira.",
+  "fontes": [
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://www.digitaltoday.co.kr/en/view/126209/openai-rolls-out-image-2-6-enabling-gif-creation-and-editing-in-chatgpt-for-free-users-too"
+  ]
+}

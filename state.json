@@ -289,6 +289,14 @@
       "pilar": "ia",
       "tema": "Pedir ao Modo IA da Google para vigiar preços e avisar quando baixam ou o produto volta ao stock",
       "status": "publicado"
+    },
+    {
+      "id": "s20261202-1311",
+      "created": "2026-12-02T13:12+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Criar GIFs animados a partir de uma foto ou esboço no ChatGPT (Images 2.6)",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -311,6 +319,7 @@
     "Persona, tarefa, contexto, formato. Falta a 5.ª peça: seguir @erikson_sequeira.",
     "A tua foto ganha um @ no ChatGPT. Tu ganhas dicas novas se seguires @erikson_sequeira.",
     "Instrução personalizada para ti: segue @erikson_sequeira e não percas a próxima.",
-    "A IA vigia os preços. Tu só vigias o feed: segue @erikson_sequeira."
+    "A IA vigia os preços. Tu só vigias o feed: segue @erikson_sequeira.",
+    "Este Story não está em loop. As dicas estão: segue @erikson_sequeira."
   ]
 }
