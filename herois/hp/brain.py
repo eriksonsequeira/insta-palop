@@ -59,6 +59,8 @@ ILUSTRAÇÕES (campo prompt de cada cena, em INGLÊS, só o conteúdo, sem estil
 - Onde o herói aparece escreve HERO (o sistema troca pela descrição do campo personagem). Para o herói em criança descreve-o à parte.
 - TODAS as pessoas africanas descritas explicitamente como "Black African, dark brown skin". Europeus coloniais só se a cena o exigir.
 - NUNCA bandeiras, mapas com texto, letras, placas, livros com texto legível, nem armas apontadas a pessoas, sangue ou mortos.
+- NUNCA pessoas humilhadas, escravizadas, acorrentadas, ajoelhadas a servir de assento/mobília ou em sofrimento; NUNCA nudez — toda a gente vestida com roupa da época. Em cenas de confronto mostra a DIGNIDADE do herói (de pé, olhar firme), não a humilhação de ninguém.
+- A cena 1 (gancho) é a capa do vídeo: tem de ser a imagem mais forte e mais segura — o herói em destaque, sem figurantes problemáticos.
 - Deixa espaço livre no terço de baixo (legendas).
 """
 
@@ -131,6 +133,7 @@ def rever_imagens(ep: Episodio, pasta) -> RevisaoImagens:
          "- anatomia muito deformada (mãos/caras monstruosas) ou cena que não corresponde de todo ao pedido;\n"
          "- anacronismos gritantes (carros numa cena do séc. XVI, fatos e gravatas modernos, capacetes do séc. XX, etc.);\n"
          "- imagem fotorrealista ou 3D em vez de desenho animado 2D (todas têm de ter o mesmo estilo cartoon);\n"
-         "- nudez ou roupa reveladora.\n"
+         "- nudez ou roupa reveladora;\n"
+         "- pessoas humilhadas, escravizadas, acorrentadas, a servir de assento/mobília ou ajoelhadas em submissão.\n"
          "Pequenas imperfeições NÃO contam.\n\nIMAGENS E O QUE DEVIAM MOSTRAR:\n" + lista)
     return _claude(p, RevisaoImagens, tools="Read", timeout=900)
