@@ -81,7 +81,7 @@ jobs:
         if: inputs.acao == 'legendas'
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install faster-whisper numpy >/dev/null
+          pip install faster-whisper numpy requests pydantic pillow >/dev/null
           python -m hp.main legendas
           git config user.name "herois-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
