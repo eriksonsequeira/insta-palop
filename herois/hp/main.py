@@ -1,7 +1,7 @@
 """Heróis de África — um Reel por dia, 100% automático.
 
-  python -m hp.main criar      → escreve, verifica, ilustra, narra e faz o render do próximo episódio (fica "pendente")
-  python -m hp.main publicar   → publica o episódio pendente no Instagram
+  python -m hp.main criar      → escreve, verifica, ilustra, narra e faz o render do próximo episódio (vai para a reserva "pendentes")
+  python -m hp.main publicar   → publica o 1.º episódio da reserva no Instagram
 """
 import json
 import re
@@ -18,8 +18,16 @@ FILA = json.loads((HERE / "fila.json").read_text())
 REPO = "eriksonsequeira/insta-palop"
 
 
+RESERVA = 2  # episódios prontos (e revistos) à espera de publicação
+
+
 def load() -> dict:
-    return json.loads(STATE.read_text()) if STATE.exists() else {"publicados": [], "pendente": None}
+    st = json.loads(STATE.read_text()) if STATE.exists() else {"publicados": [], "pendentes": []}
+    if "pendentes" not in st:  # formato antigo: um só "pendente"
+        st["pendentes"] = [st["pendente"]] if st.get("pendente") else []
+    st.pop("pendente", None)
+    st["pendentes"].sort(key=lambda p: p["numero"])
+    return st
 
 
 def save(st: dict) -> None:
@@ -33,9 +41,22 @@ def slug(s: str) -> str:
 
 
 def proximo_da_fila(st: dict, saltar: int = 0) -> dict | None:
-    feitos = {p["fila"] for p in st["publicados"]} | ({st["pendente"]["fila"]} if st.get("pendente") else set())
+    feitos = {p["fila"] for p in st["publicados"]} | {p["fila"] for p in st["pendentes"]}
     livres = [h for h in FILA if h["nome"] not in feitos]
     return livres[saltar] if len(livres) > saltar else None
+
+
+def numero_de(st: dict, nome: str) -> int:
+    """Nº do episódio = posição na fila entre os ainda não publicados (um episódio refeito mantém o seu lugar)."""
+    publicados = {p["fila"] for p in st["publicados"]}
+    por_publicar = [h["nome"] for h in FILA if h["nome"] not in publicados]
+    return len(st["publicados"]) + 1 + por_publicar.index(nome)
+
+
+def seguinte_de(nome: str) -> dict | None:
+    nomes = [h["nome"] for h in FILA]
+    i = nomes.index(nome)
+    return FILA[i + 1] if i + 1 < len(FILA) else None
 
 
 def criar() -> None:
@@ -43,17 +64,16 @@ def criar() -> None:
     from . import brain, media
     st = load()
     teste = os.environ.get("DRY") == "1"
-    if teste:  # modo de teste: ignora o pendente e não mexe no estado
-        st = {"publicados": st["publicados"] + ([st["pendente"] | {"fila": st["pendente"]["fila"]}] if st.get("pendente") else []),
-              "pendente": None}
-    if st.get("pendente"):
-        print(f"já há um episódio pendente: {st['pendente']['pasta']}")
+    if teste:  # modo de teste: trata os pendentes como publicados e não mexe no estado
+        st = {"publicados": st["publicados"] + st["pendentes"], "pendentes": []}
+    if len(st["pendentes"]) >= RESERVA:
+        print(f"a reserva já está cheia ({RESERVA}): {[p['pasta'] for p in st['pendentes']]}")
         return
     heroi = proximo_da_fila(st)
     if not heroi:
         raise SystemExit("a fila de heróis acabou — acrescentar nomes a herois/fila.json")
-    seguinte = proximo_da_fila(st, 1)
-    numero = len(st["publicados"]) + 1
+    seguinte = seguinte_de(heroi["nome"])  # o gancho anuncia sempre o herói seguinte na fila
+    numero = numero_de(st, heroi["nome"])
     pasta = HERE / "media" / f"ep{numero:02d}-{slug(heroi['nome'])}"
     (pasta / "cenas").mkdir(parents=True, exist_ok=True)
     print(f"== Episódio {numero}: {heroi['nome']} ==")
@@ -117,19 +137,24 @@ def criar() -> None:
     (pasta / "episodio.json").write_text(json.dumps(d, ensure_ascii=False, indent=1))
     for f in pasta.glob("voz_*.mp3"):
         f.unlink()
-    st["pendente"] = {"numero": numero, "heroi": ep.heroi, "fila": heroi["nome"],
-                      "pasta": str(pasta.relative_to(HERE))}
     if not teste:
+        st = load()  # o estado pode ter mudado durante os ~25 min do render (revisão, publicação)
+        st["pendentes"].append({"numero": numero, "heroi": ep.heroi, "fila": heroi["nome"],
+                                "pasta": str(pasta.relative_to(HERE))})
+        st["pendentes"].sort(key=lambda p: p["numero"])
         save(st)
 
 
 def publicar() -> None:
     from . import ig
     st = load()
-    pend = st.get("pendente")
-    if not pend:
+    if not st["pendentes"]:
         print("nada para publicar")
         return
+    pend = st["pendentes"][0]
+    if pend["numero"] != len(st["publicados"]) + 1:
+        raise SystemExit(f"o próximo episódio (nº {len(st['publicados']) + 1}) ainda não está pronto; "
+                         f"há {[p['numero'] for p in st['pendentes']]} — não salto episódios")
     pasta = HERE / pend["pasta"]
     d = json.loads((pasta / "episodio.json").read_text())
     tags = " ".join("#" + t.lstrip("#") for t in (["heroisdeafrica"] + d.get("hashtags", []))[:9])
@@ -139,7 +164,7 @@ def publicar() -> None:
     link = ig.publicar_reel(url, legenda, thumb)
     print(f"[ig] publicado: {link}")
     st["publicados"].append(pend | {"permalink": link, "data": datetime.now(timezone.utc).isoformat(timespec="minutes")})
-    st["pendente"] = None
+    st["pendentes"].pop(0)
     save(st)
 
 

@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       acao:
-        description: "auto = criar (se não houver pendente) e publicar | criar | publicar"
+        description: "auto = criar (se a reserva não estiver cheia) e publicar | criar | publicar"
         default: "auto"
       dry_run:
         description: "1 = só criar o vídeo (artefacto), sem gravar nem publicar"
@@ -46,7 +46,8 @@ jobs:
           key: whisper-medium-v1
       - name: Ver se há episódio pendente
         id: st
-        run: echo "pendente=$(python -c "import json;print(1 if json.load(open('state.json')).get('pendente') else 0)")" >> "$GITHUB_OUTPUT"
+        # pendente=1 quando a reserva está cheia (2 episódios prontos); com o formato antigo conta o "pendente" único
+        run: echo "pendente=$(python -c "import json;s=json.load(open('state.json'));n=len(s.get('pendentes') or ([1] if s.get('pendente') else []));print(1 if n>=2 else 0)")" >> "$GITHUB_OUTPUT"
       - name: Instalar dependências
         if: steps.st.outputs.pendente == '0' || inputs.acao == 'criar' || inputs.dry_run == '1'
         run: |
