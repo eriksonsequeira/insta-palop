@@ -215,16 +215,25 @@ def build(c: dict, p: Pacote, src: Path, dur: float, d: Path) -> None:
                     "[md][vo]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "4.5M", "-bufsize", "9M",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(d / "reel.mp4")], check=True)
-    for f in [base, src, vz, pf, pc, *d.glob("v*.wav"), d / "musica.mp3"]:
+    keep = d / ".build"  # para poder voltar a montar sem refazer voz/tradução (fora do git)
+    keep.mkdir(exist_ok=True)
+    for f in [vz, pf]:
+        shutil.move(str(f), keep / Path(f).name)
+    for f in [base, src, pc, *d.glob("v*.wav"), d / "musica.mp3"]:
         Path(f).unlink(missing_ok=True)
     shutil.rmtree(d / "dub", ignore_errors=True)
 
 
-def create() -> str:
-    cands = candidates()
-    if not cands:
-        raise SystemExit("[tech] sem vídeos oficiais novos esta semana")
-    c = choose(cands)
+def create(force_id: str = "") -> str:
+    if force_id:
+        meta = _ytdlp("--skip-download", "--print", "%(channel)s\t%(title)s\t%(upload_date)s\t%(description).400s",
+                      f"https://www.youtube.com/watch?v={force_id}").split("\t", 3)
+        c = {"id": force_id, "canal": meta[0], "titulo": meta[1], "data": meta[2], "descricao": meta[3] if len(meta) > 3 else ""}
+    else:
+        cands = candidates()
+        if not cands:
+            raise SystemExit("[tech] sem vídeos oficiais novos esta semana")
+        c = choose(cands)
     pid = f"tech-{datetime.now(timezone.utc).strftime('%Y%m%d')}-{c['id']}"
     d = MEDIA / pid
     d.mkdir(parents=True, exist_ok=True)
@@ -237,7 +246,8 @@ def create() -> str:
     build(c, p, src, dur, d)
     (d / "reel.json").write_text(json.dumps({"legenda": p.legenda, "hashtags": p.hashtags, "fonte": c}, ensure_ascii=False, indent=1))
     used = json.loads(USED.read_text()) if USED.exists() else []
-    USED.write_text(json.dumps(used + [c["id"]], indent=1))
+    if c["id"] not in used:
+        USED.write_text(json.dumps(used + [c["id"]], indent=1))
     print(f"[tech] pronto: {pid} — {p.titulo}")
     return pid
 
@@ -277,7 +287,8 @@ if __name__ == "__main__":
         local()
         sys.exit(0)
     if "--test" in sys.argv:  # só cria, não grava nem agenda
-        print(create())
+        fid = sys.argv[sys.argv.index("--id") + 1] if "--id" in sys.argv else ""
+        print(create(fid))
         sys.exit(0)
     pid = create()
     if os.environ.get("GITHUB_OUTPUT"):
