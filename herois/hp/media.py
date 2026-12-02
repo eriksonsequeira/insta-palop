@@ -20,10 +20,10 @@ HERE = Path(__file__).resolve().parents[1]          # herois/
 STUDIO = HERE / "studio"
 FPS = 30
 
-ESTILO = ("Style: modern 2D animated series illustration, bold clean ink outlines, flat cel shading with soft gradients, "
+ESTILO = ("Style: modern 2D animated cartoon series illustration (NOT photorealistic, NOT 3D render, NOT a photo), bold clean ink outlines, flat cel shading with soft gradients, "
           "vibrant warm palette of ochre, terracotta, indigo and gold, cinematic composition, vertical 9:16, "
           "keep the lower third and top of the frame simpler (room for captions). "
-          "No text, no letters, no flags, no watermark, no logo.")
+          "Everyone modestly and fully clothed. No text, no letters, no flags, no watermark, no logo.")
 
 
 def run(cmd, **kw):

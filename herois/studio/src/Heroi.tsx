@@ -260,8 +260,8 @@ const Ano: React.FC<{ ano: string }> = ({ ano }) => {
     <div
       style={{
         position: "absolute",
-        top: 560,
-        right: 70,
+        top: 225,
+        right: 48,
         transform: `scale(${interpolate(s, [0, 1], [2.4, 1])}) rotate(-7deg)`,
         opacity: interpolate(s, [0, 0.3], [0, 1], { extrapolateRight: "clamp" }),
         background: C.terra,
@@ -272,7 +272,7 @@ const Ano: React.FC<{ ano: string }> = ({ ano }) => {
         boxShadow: `10px 12px 0 ${C.ink}`,
       }}
     >
-      <div style={{ fontFamily: LILITA, fontSize: 120, color: C.cream, letterSpacing: 4 }}>{ano}</div>
+      <div style={{ fontFamily: LILITA, fontSize: 92, color: C.cream, letterSpacing: 4 }}>{ano}</div>
     </div>
   );
 };
@@ -357,8 +357,8 @@ const Raios: React.FC = () => {
   );
 };
 
-const Final: React.FC<{ nome: string; datas: string; paises: string; conta: string; proximo: string; teaserAt: number; seguirAt: number; fecho: number; cta: string | null }> =
-  ({ nome, datas, paises, conta, proximo, teaserAt, seguirAt, fecho, cta }) => {
+const Final: React.FC<{ nome: string; datas: string; paises: string; conta: string; proximo: string; teaserAt: number; seguirAt: number; fecho: number; cta: string | null; titulo: string }> =
+  ({ nome, datas, paises, conta, proximo, teaserAt, seguirAt, fecho, cta, titulo }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const fundo = interpolate(f, [0, 15], [0, 1], { extrapolateRight: "clamp" });
@@ -398,7 +398,7 @@ const Final: React.FC<{ nome: string; datas: string; paises: string; conta: stri
         <div style={{ display: "inline-block", marginTop: 22, transform: `scaleX(${fita}) rotate(-2deg)`,
           background: C.terra, border: `6px solid ${C.cream}`, outline: `5px solid ${C.ink}`, padding: "6px 40px 0",
           fontFamily: LILITA, fontSize: 64, color: C.cream, letterSpacing: 4, boxShadow: `8px 10px 0 ${C.ink}` }}>
-          HERÓI DE ÁFRICA
+          {titulo}
         </div>
         <div style={{ opacity: fita, marginTop: 16, display: "inline-block", background: "rgba(26,15,8,0.82)", borderRadius: 40,
           padding: "6px 26px", fontFamily: FREDOKA, fontWeight: 700, fontSize: 40, color: C.cream }}>
@@ -500,7 +500,7 @@ export const Heroi: React.FC<HeroiProps> = (p) => {
         </Sequence>
       ))}
       <Sequence from={finalFrom}>
-        <Final nome={p.heroi} datas={p.datas} paises={p.paises} conta={p.conta} proximo={p.proximo} teaserAt={teaserAt} seguirAt={teaserAt + 40} cta={p.cta} fecho={durationInFrames - finalFrom - 12} />
+        <Final nome={p.heroi} datas={p.datas} paises={p.paises} conta={p.conta} proximo={p.proximo} teaserAt={teaserAt} seguirAt={teaserAt + 40} cta={p.cta} titulo={/hero[ií]na/i.test(ultima.words.map((w) => w.w).join(" ")) ? "HEROÍNA DE ÁFRICA" : "HERÓI DE ÁFRICA"} fecho={durationInFrames - finalFrom - 12} />
       </Sequence>
       <Selo serie={p.serie} ep={p.episodio} />
       <Progresso />

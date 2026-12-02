@@ -83,7 +83,7 @@ def criar() -> None:
             i = int(re.sub(r"\D", "", nome) or 0) - 1
             if 0 <= i < len(ep.cenas):
                 print(f"[rever] refazer c{i + 1:02d}: {motivo}")
-                media.ilustrar(f"{ep.cenas[i].prompt}. IMPORTANT: {motivo}", ep.personagem,
+                media.ilustrar(f"2D cartoon illustration, same flat animated style. {ep.cenas[i].prompt}. Fix: {motivo}", ep.personagem,
                                pasta / "cenas" / f"c{i + 1:02d}.jpg")
     except Exception as e:  # noqa: BLE001
         print(f"[rever] revisão das imagens falhou ({e}); sigo com as que há")

@@ -22,7 +22,7 @@ class Episodio(BaseModel):
     paises: str = Field(description="País(es) atuais ou reino, curto, ex.: 'Angola'")
     personagem: str = Field(description="Descrição visual em INGLÊS do herói adulto, para manter a mesma cara em todas as cenas: "
                                         "idade, tom de pele, cabelo, traços, roupa e acessórios icónicos da época")
-    cenas: list[Cena] = Field(description="9 a 11 cenas")
+    cenas: list[Cena] = Field(description="9 a 10 cenas, 120-145 palavras no total")
     legenda: str = Field(description="Legenda do Reel em PT-PT: 1.ª linha gancho, 2-4 linhas com o essencial, pergunta para comentar, "
                                      "convite a seguir @herois_africanos. Sem hashtags.")
     hashtags: list[str] = Field(description="5 a 8 hashtags sem #")
@@ -43,7 +43,7 @@ REGRAS = """Escreves episódios da série de Instagram "Heróis de África" (@he
 português de Portugal com sotaque cabo-verdiano, para público dos PALOP e da diáspora. Tom: épico, emocionante, orgulhoso, rigoroso.
 
 GUIÃO (campo cenas):
-- 9 a 11 cenas, 140 a 175 palavras no total (≈75-85 s de narração). Frases curtas, fáceis de dizer em voz alta.
+- 9 a 10 cenas, 120 a 145 palavras no total (a voz é lenta e solene: ≈75-85 s). NUNCA mais de 145 palavras. Frases curtas, fáceis de dizer em voz alta.
 - Cena 1 = GANCHO forte (o momento mais dramático ou surpreendente), SEM dizer ainda o nome.
 - Cena 2 = apresenta o herói PELO NOME, com o ano e o lugar de nascimento (ou da origem).
 - Depois: infância/contexto → o que o tornou herói → o momento decisivo → o legado.
@@ -125,6 +125,8 @@ def rever_imagens(ep: Episodio, pasta) -> RevisaoImagens:
          "- bandeiras, texto, letras ou marcas de água visíveis;\n"
          "- violência gráfica, sangue, corpos, armas apontadas a pessoas;\n"
          "- anatomia muito deformada (mãos/caras monstruosas) ou cena que não corresponde de todo ao pedido;\n"
-         "- anacronismos gritantes (carros numa cena do séc. XVI, etc.).\n"
+         "- anacronismos gritantes (carros numa cena do séc. XVI, fatos e gravatas modernos, capacetes do séc. XX, etc.);\n"
+         "- imagem fotorrealista ou 3D em vez de desenho animado 2D (todas têm de ter o mesmo estilo cartoon);\n"
+         "- nudez ou roupa reveladora.\n"
          "Pequenas imperfeições NÃO contam.\n\nIMAGENS E O QUE DEVIAM MOSTRAR:\n" + lista)
     return _claude(p, RevisaoImagens, tools="Read", timeout=900)
