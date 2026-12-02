@@ -1,0 +1,29 @@
+name: Dobragem (voz PT)
+
+on:
+  workflow_dispatch:
+    inputs:
+      json:
+        description: "JSON com as frases (ex.: exemplos/dub-tesla.json)"
+        required: true
+
+jobs:
+  dub:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -r requirements.txt
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python -m ip.dub "${{ inputs.json }}" dub_out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dub
+          path: dub_out/
