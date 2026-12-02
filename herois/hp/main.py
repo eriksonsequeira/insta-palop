@@ -137,6 +137,10 @@ def criar() -> None:
     # 4) render
     media.render(pasta, d, tempos, pasta / "reel.mp4")
     d["thumb_ms"] = int(max(0, media.dur(pasta / "reel.mp4") - 9) * 1000)  # capa = cartão final com o nome
+    try:
+        media.legendas(pasta / "reel.mp4", textos, pasta / "legendas.srt")
+    except Exception as e:  # noqa: BLE001 — as legendas são um extra, não travam o episódio
+        print(f"[legendas] falhou: {e}")
     (pasta / "episodio.json").write_text(json.dumps(d, ensure_ascii=False, indent=1))
     for f in pasta.glob("voz_*.mp3"):
         f.unlink()
@@ -194,6 +198,7 @@ def youtube(maximo: int = 2) -> None:
         print(f"[yt] publicado: {link}")
         p["youtube"] = link
         p["yt_seo"] = yt.SEO
+        p["yt_cc"] = (pasta / "legendas.srt").exists()
         feitos += 1
         save(st)
     for p in st["publicados"]:  # metadados de SEO novos → atualiza os vídeos antigos (e põe-nos na playlist)
@@ -209,7 +214,30 @@ def youtube(maximo: int = 2) -> None:
             print(f"[yt] SEO atualizado: {p['heroi']}")
             p["yt_seo"] = yt.SEO
             save(st)
+    for p in st["publicados"]:  # legendas em falta (vídeos enviados antes de haver legendas)
+        srt = HERE / p["pasta"] / "legendas.srt"
+        if p.get("youtube") and not p.get("yt_cc") and srt.exists():
+            try:
+                yt.legendar(p["youtube"].rstrip("/").rsplit("/", 1)[-1], srt)
+            except Exception as e:  # noqa: BLE001
+                print(f"[yt] legendas falharam {p['heroi']}: {e}")
+                break
+            print(f"[yt] legendas: {p['heroi']}")
+            p["yt_cc"] = True
+            save(st)
+
+
+def legendas() -> None:
+    """Gera legendas.srt para os episódios (publicados e na reserva) que ainda não as têm."""
+    from . import media
+    st = load()
+    for p in st["publicados"] + st["pendentes"]:
+        pasta = HERE / p["pasta"]
+        if (pasta / "legendas.srt").exists():
+            continue
+        d = json.loads((pasta / "episodio.json").read_text())
+        media.legendas(pasta / "reel.mp4", [c["texto"] for c in d["cenas"]], pasta / "legendas.srt")
 
 
 if __name__ == "__main__":
-    {"criar": criar, "publicar": publicar, "youtube": youtube}[sys.argv[1]]()
+    {"criar": criar, "publicar": publicar, "youtube": youtube, "legendas": legendas}[sys.argv[1]]()

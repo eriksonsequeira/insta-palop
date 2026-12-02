@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       acao:
-        description: "auto = criar (se a reserva não estiver cheia) e publicar | criar | publicar | youtube (só enviar atrasados para o YouTube)"
+        description: "auto = criar (se a reserva não estiver cheia) e publicar | criar | publicar | youtube (só enviar atrasados para o YouTube) | legendas (gerar legendas em falta)"
         default: "auto"
       dry_run:
         description: "1 = só criar o vídeo (artefacto), sem gravar nem publicar"
@@ -77,8 +77,17 @@ jobs:
         with:
           name: herois-teste
           path: herois/media/*/reel.mp4
+      - name: Legendas em falta
+        if: inputs.acao == 'legendas'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install faster-whisper numpy >/dev/null
+          python -m hp.main legendas
+          git config user.name "herois-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add media && git commit -m "Heróis de África: legendas" && bash ../scripts/push.sh || true
       - name: Publicar no Instagram
-        if: inputs.dry_run != '1' && inputs.acao != 'criar' && vars.HEROIS_IG_USER_ID != '' && env.TEM_TOKEN == '1'
+        if: inputs.dry_run != '1' && (inputs.acao == 'auto' || inputs.acao == 'publicar' || inputs.acao == 'youtube') && vars.HEROIS_IG_USER_ID != '' && env.TEM_TOKEN == '1'
         env:
           IG_ACCESS_TOKEN: ${{ secrets.HEROIS_IG_TOKEN }}
           HEROIS_IG_USER_ID: ${{ vars.HEROIS_IG_USER_ID }}

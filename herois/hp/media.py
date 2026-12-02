@@ -222,3 +222,47 @@ def render(pasta: Path, ep: dict, tempos: list[list[dict]], out_mp4: Path) -> No
          "-ar", "48000", "-b:a", "192k", "-movflags", "+faststart", out_mp4])
     raw.unlink()
     print(f"[render] {out_mp4} ({dur(out_mp4):.1f} s, {out_mp4.stat().st_size / 1e6:.1f} MB)")
+
+
+def _ts(t: float) -> str:
+    ms = int(round(t * 1000))
+    return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
+
+
+def legendas(reel: Path, textos: list[str], srt: Path, max_palavras: int = 7) -> None:
+    """Legendas (SRT) do vídeo final: tempos do Whisper sobre o próprio reel, texto exato do guião."""
+    import numpy as np
+    from faster_whisper import WhisperModel
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(reel), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"],
+                         check=True, capture_output=True).stdout
+    model = WhisperModel(os.environ.get("WHISPER_MODEL", "medium"), device="cpu", compute_type="int8")
+    segs, _ = model.transcribe(np.frombuffer(pcm, np.float32), language="pt", word_timestamps=True)
+    hw = [(w.word.strip(), w.start, w.end) for s in segs for w in s.words]
+    sw = [(i, w) for i, t in enumerate(textos) for w in t.split()]
+    sm = difflib.SequenceMatcher(None, [_norm(w) for _, w in sw], [_norm(w[0]) for w in hw], autojunk=False)
+    tim = [None] * len(sw)
+    for b in sm.get_matching_blocks():
+        for k in range(b.size):
+            tim[b.a + k] = hw[b.b + k][1:]
+    ok = sum(t is not None for t in tim) / max(len(sw), 1)
+    if ok < 0.7:
+        raise RuntimeError(f"legendas: só {ok:.0%} alinhado")
+    for i in range(len(tim)):  # palavras não reconhecidas: entre as vizinhas
+        if tim[i] is None:
+            prev = next((tim[j][1] for j in range(i - 1, -1, -1) if tim[j]), 0.0)
+            tim[i] = (prev, prev + 0.3)
+    linhas, atual = [], []
+    for k, (cena, w) in enumerate(sw):
+        atual.append(k)
+        fim_frase = w.endswith((".", "!", "?", "…", ":"))
+        muda_cena = k + 1 < len(sw) and sw[k + 1][0] != cena
+        if len(atual) >= max_palavras or fim_frase or muda_cena or k == len(sw) - 1:
+            linhas.append(atual); atual = []
+    out = []
+    for n, ks in enumerate(linhas, 1):
+        a, b = tim[ks[0]][0], tim[ks[-1]][1]
+        if n < len(linhas):
+            b = min(max(b, a + 0.8), tim[linhas[n][0]][0])
+        out.append(f"{n}\n{_ts(a)} --> {_ts(b)}\n{' '.join(sw[k][1] for k in ks)}\n")
+    srt.write_text("\n".join(out), encoding="utf-8")
+    print(f"[legendas] {len(linhas)} linhas, {ok:.0%} alinhado")

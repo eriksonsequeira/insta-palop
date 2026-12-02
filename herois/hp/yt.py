@@ -93,6 +93,12 @@ def na_playlist(vid: str) -> None:
                               "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
 
 
+def legendar(vid: str, srt) -> None:
+    _yt().captions().insert(part="snippet", body={"snippet": {"videoId": vid, "language": "pt-PT", "name": "Português",
+                                                              "isDraft": False}},
+                            media_body=MediaFileUpload(str(srt), mimetype="application/octet-stream")).execute()
+
+
 def atualizar(link: str, d: dict) -> None:
     """Reaplica título/descrição/tags a um vídeo já publicado."""
     vid = link.rstrip("/").rsplit("/", 1)[-1]
@@ -118,6 +124,12 @@ def publicar(video: str, d: dict) -> str:
                 time.sleep(5 * erros)
                 continue
             raise
+    srt = os.path.join(os.path.dirname(video), "legendas.srt")
+    if os.path.exists(srt):
+        try:
+            legendar(resp["id"], srt)
+        except Exception as e:  # noqa: BLE001
+            print(f"[yt] legendas falharam: {e}")
     try:
         na_playlist(resp["id"])
     except Exception as e:  # noqa: BLE001
