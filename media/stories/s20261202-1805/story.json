@@ -1,0 +1,14 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Usar quaisquer auscultadores como tradutor em direto com o Google Tradutor (Gemini 4 Live Translate, 70+ línguas)",
+  "titulo": "Os teus auscultadores já são um tradutor em direto",
+  "texto": "Abre o Google Tradutor, toca em «Live translate» e liga uns auscultadores quaisquer. Ouves a tradução em tempo real, em mais de 70 línguas. Agora com menos atraso, graças ao Gemini 4.",
+  "destaque": "70+ línguas",
+  "fonte_nome": "Google",
+  "convite_seguir": "Em mais de 70 línguas, «seguir» leva sempre ao mesmo sítio: @erikson_sequeira.",
+  "fontes": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate",
+    "https://blog.google/products-and-platforms/products/translate/live-translate-with-headphones/"
+  ]
+}
