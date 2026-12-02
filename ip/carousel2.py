@@ -171,9 +171,12 @@ CSS = """<style>
   .cover .sub { position: absolute; left: 70px; right: 140px; bottom: 210px; font: 500 38px/1.3 Inter; color: #D5DBEA; }
   .cover .logos { position: absolute; left: 70px; bottom: 100px; display: flex; gap: 16px; }
   .cover .logos div { width: 84px; height: 84px; border-radius: 22px; background: #fff center/62% no-repeat; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
-  .cover.memo h1 { bottom: 520px; font-size: 120px; }
+  .cover.memo .ph { right: -40px; width: 820px; height: 1010px; bottom: auto; filter: grayscale(1) contrast(1.08) brightness(.92); background-size: auto 100%; background-repeat: no-repeat; background-position: 55% 0; -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 40%); }
+  .cover.memo .shade { background: linear-gradient(180deg, rgba(10,14,26,0) 25%, rgba(10,14,26,.96) 64%); }
+  .cover .cred { position: absolute; left: 70px; bottom: 120px; font: 500 20px/1 Inter; color: rgba(255,255,255,.45); }
+  .cover.memo h1 { bottom: 400px; font-size: 104px; }
   .cover.memo h1 hl { background: none; color: var(--lime); padding: 0; }
-  .cover.memo .sub { bottom: 380px; font-size: 42px; }
+  .cover.memo .sub { bottom: 250px; font-size: 40px; }
   .cover.memo .tag { color: #D5DBEA; border-color: rgba(255,255,255,.35); background: rgba(255,255,255,.05); }
   .cover .swipe { position: absolute; right: 70px; bottom: 120px; font: 800 32px/1 Inter; color: var(--lime); }
 
@@ -362,12 +365,21 @@ def build_html(c: Carousel2, face_uri: str, avatar_uri: str, assets: dict | None
         title = f"{a_}: <hl>{b_.strip()}</hl>"
     logos = "".join(f'<div style="background-image:url({assets[s.url]["logo"]})"></div>'
                     for s in c.slides if s.url and assets.get(s.url, {}).get("logo"))
+    credito = ""
     if c.formato == "homenagem":
-        face_uri, count = "", ""
+        count = ""
+        foto = Path(__file__).resolve().parent.parent / "assets" / "fotos" / "capa_homenagem.jpg"
+        if foto.exists():
+            import base64
+            face_uri = "data:image/jpeg;base64," + base64.b64encode(foto.read_bytes()).decode()
+            cred = foto.with_suffix(".txt")
+            credito = f'<div class="cred">{escape(cred.read_text().strip())}</div>' if cred.exists() else ""
+        else:
+            face_uri = ""
     parts = [f'<section class="s cover{" memo" if c.formato == "homenagem" else ""}"><div class="ph" style="background-image:url({face_uri})"></div><div class="shade"></div>'
              f'<div class="big">{count}</div><div class="tag">{escape(fmt["chip"])}</div><h1>{title}</h1>'
              f'<div class="sub">{escape(c.capa_sub)}</div>' + (f'<div class="logos">{logos}</div>' if logos else "")
-             + f'<div class="swipe">Desliza →</div>{_track(0, n + 2)}</section>']
+             + f'<div class="swipe">Desliza →</div>{credito}{_track(0, n + 2)}</section>']
     counters: dict[str, int] = {}
     for i, s in enumerate(c.slides, start=1):
         key = "dica" if s.tipo in ("dica",) else s.tipo
