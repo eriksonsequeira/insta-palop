@@ -172,6 +172,7 @@ CSS = """<style>
   .cover .logos { position: absolute; left: 70px; bottom: 100px; display: flex; gap: 16px; }
   .cover .logos div { width: 84px; height: 84px; border-radius: 22px; background: #fff center/62% no-repeat; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
   .cover.memo h1 { bottom: 520px; font-size: 120px; }
+  .cover.memo h1 hl { background: none; color: var(--lime); padding: 0; }
   .cover.memo .sub { bottom: 380px; font-size: 42px; }
   .cover.memo .tag { color: #D5DBEA; border-color: rgba(255,255,255,.35); background: rgba(255,255,255,.05); }
   .cover .swipe { position: absolute; right: 70px; bottom: 120px; font: 800 32px/1 Inter; color: var(--lime); }
