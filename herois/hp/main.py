@@ -97,6 +97,8 @@ def criar() -> None:
         v = brain.verificar(ep, gtxt)
     if not v.aprovado:
         raise SystemExit(f"episódio reprovado 4x pelo verificador: {v.problemas}")
+    if v.correcoes:
+        gancho = brain.aplicar_correcoes(ep, gancho, v.correcoes)
     print("[verificar] aprovado")
     d = ep.model_dump() | {"numero": numero, "fila": heroi["nome"]}
     # a última cena é só "Nome. Herói de África." (a chamada para seguir é visual + frase gravada)

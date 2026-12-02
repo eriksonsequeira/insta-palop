@@ -29,9 +29,16 @@ class Episodio(BaseModel):
     fontes: list[str] = Field(description="URLs das fontes usadas")
 
 
+class Correcao(BaseModel):
+    onde: str = Field(description="'cena N' (N a partir de 1), 'legenda' ou 'gancho'")
+    texto: str = Field(description="O texto COMPLETO corrigido desse sítio (para 'gancho': 'TÍTULO|subtítulo')")
+
+
 class Verdict(BaseModel):
-    aprovado: bool
-    problemas: list[str]
+    aprovado: bool = Field(description="true se, depois de aplicadas as correções, o episódio pode ser publicado")
+    problemas: list[str] = Field(description="Só os problemas GRAVES que obrigam a reescrever o episódio")
+    correcoes: list[Correcao] = Field(default_factory=list,
+                                      description="Ajustes de redação que resolvem imprecisões (forma prudente)")
 
 
 class RevisaoImagens(BaseModel):
@@ -109,17 +116,41 @@ def teaser(proximo: dict) -> str:
 
 
 def verificar(ep: Episodio, gancho: str = "") -> Verdict:
-    p = ("És um verificador de factos rigoroso de uma série histórica no Instagram. Abre as fontes e pesquisa na web para "
-         "confirmar CADA data, nome, número, lugar e afirmação do episódio abaixo (narração e legenda).\n"
-         "Reprova por: erro factual, data errada, afirmação não confirmada apresentada como certa, exagero que distorce a "
-         "história, português do Brasil em vez de Portugal, conteúdo ofensivo, ou 'datas' / 'paises' errados.\n"
-         "Cada facto tem de estar confirmado em pelo menos DUAS fontes fiáveis e independentes (enciclopédias, universidades, "
-         "museus, imprensa de referência); se só encontras uma, ou se as fontes divergem, reprova e indica a forma prudente "
-         "(ex.: 'por volta de').\n"
-         "NÃO reproves por estilo ou simplificações razoáveis próprias de um vídeo de 80 segundos.\n\n"
+    p = ("És um verificador de factos rigoroso, mas prático, de uma série histórica no Instagram (Reels de 80 s). Pesquisa na "
+         "web e confirma CADA data, nome, número, lugar e afirmação do episódio abaixo (narração, legenda e gancho do próximo "
+         "episódio), em pelo menos DUAS fontes fiáveis e independentes (enciclopédias, universidades, museus, imprensa de "
+         "referência).\n\n"
+         "Separa o que encontras em dois tipos:\n"
+         "1) IMPRECISÕES que se resolvem mudando a redação de uma cena, da legenda ou do gancho — data em que as fontes "
+         "variam um ano, número arredondado, 'mais de' vs 'cerca de', história popular contada como facto (resolve-se com "
+         "'conta-se que' / 'diz a tradição'), pequeno exagero. NÃO reproves por isto: escreve em `correcoes` o texto "
+         "COMPLETO corrigido desse sítio, curto e natural para ser dito em voz alta em português de Portugal, e põe "
+         "aprovado=true. Não mexas na última cena ('<Nome>. Herói/Heroína de África.').\n"
+         "2) PROBLEMAS GRAVES que exigem reescrever: erro factual que muda a história, afirmação inventada ou sem fonte, "
+         "herói errado, conteúdo ofensivo, português do Brasil em muitas frases, ou 'datas'/'paises' errados. Só nestes "
+         "casos aprovado=false, com a lista em `problemas`.\n\n"
          f"EPISÓDIO:\n{ep.model_dump_json(indent=2)}"
-         + (f"\n\nGANCHO DO PRÓXIMO EPISÓDIO (aparece no ecrã, também tem de ser verdade): {gancho}" if gancho else ""))
+         + (f"\n\nGANCHO DO PRÓXIMO EPISÓDIO (aparece no ecrã; formato 'TÍTULO|subtítulo'): {gancho}" if gancho else ""))
     return _claude(p, Verdict)
+
+
+def aplicar_correcoes(ep: Episodio, gancho: str, correcoes: list[Correcao]) -> str:
+    """Aplica as correções de redação do verificador; devolve o gancho (eventualmente corrigido)."""
+    for c in correcoes:
+        onde = c.onde.strip().lower()
+        if onde.startswith("cena"):
+            i = int(re.sub(r"\D", "", onde) or 0) - 1
+            if 0 <= i < len(ep.cenas) - 1 and c.texto.strip():
+                print(f"[corrigir] cena {i + 1}: {ep.cenas[i].texto!r} → {c.texto!r}")
+                ep.cenas[i].texto = c.texto.strip()
+        elif onde.startswith("legenda") and c.texto.strip():
+            print("[corrigir] legenda")
+            ep.legenda = c.texto.strip()
+        elif onde.startswith("gancho") and "|" in c.texto:
+            print(f"[corrigir] gancho: {c.texto!r}")
+            t, sub = c.texto.split("|", 1)
+            gancho = f"{t.strip().upper()[:40]}|{sub.strip()[:60]}"
+    return gancho
 
 
 def rever_imagens(ep: Episodio, pasta) -> RevisaoImagens:
