@@ -16,7 +16,7 @@ class Slide2(BaseModel):
     titulo: str = Field(description="máx. 45 caracteres")
     texto: str = Field(description="máx. 170 caracteres")
     extra: str = Field(default="", description="ferramenta: plano grátis e preço confirmados, curto (máx. 50 car., ex.: 'Grátis · Pro 16 $/mês'); prompt: o prompt completo a copiar (máx. 260 car.); "
-                       "comparacao: 'antes|depois' separados por |; outros: vazio")
+                       "comparacao: 'RÓTULO A::texto|RÓTULO B::texto' (ex.: '1999::fora das tecnológicas|2026::Apple é a maior posição'); outros: vazio")
     url: str = Field(default="", description="ferramenta: URL do site oficial (ex.: https://www.glideapps.com); outros: vazio")
     chip: str = Field(default="", description="ferramenta: 'Melhor para: …' (máx. 32 car.); dica/passo: tempo, ex.: '15 min'; outros: vazio")
     resultado: str = Field(default="", description="prompt: exemplo CURTO e realista do que a IA responde (máx. 150 car.); "
@@ -60,6 +60,7 @@ FORMATOS = {
     "dicas": dict(chip="💡 DICAS PRÁTICAS", regra=
         "FORMATO DICAS: 5 slides 'dica' (ou 4 dicas + 1 'erro'), cada uma uma ação concreta que se faz HOJE em menos de 30 min, "
         "com exemplo real. Nada genérico ('sê consistente' é proibido)."),
+    "homenagem": dict(chip="EM MEMÓRIA", regra="FORMATO HOMENAGEM: tom respeitoso e sóbrio; factos verificados; lições práticas."),
     "aprofundar": dict(chip="GUARDA ESTE POST", regra=
         "FORMATO LIVRE: mistura ferramentas reais, um passo, UM prompt pronto a copiar e um erro a evitar."),
 }
@@ -170,6 +171,9 @@ CSS = """<style>
   .cover .sub { position: absolute; left: 70px; right: 140px; bottom: 210px; font: 500 38px/1.3 Inter; color: #D5DBEA; }
   .cover .logos { position: absolute; left: 70px; bottom: 100px; display: flex; gap: 16px; }
   .cover .logos div { width: 84px; height: 84px; border-radius: 22px; background: #fff center/62% no-repeat; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+  .cover.memo h1 { bottom: 520px; font-size: 120px; }
+  .cover.memo .sub { bottom: 380px; font-size: 42px; }
+  .cover.memo .tag { color: #D5DBEA; border-color: rgba(255,255,255,.35); background: rgba(255,255,255,.05); }
   .cover .swipe { position: absolute; right: 70px; bottom: 120px; font: 800 32px/1 Inter; color: var(--lime); }
 
   /* ---------- ferramenta ---------- */
@@ -220,7 +224,8 @@ CSS = """<style>
 
   /* ---------- comparação ---------- */
   .cmp h2 { position: absolute; left: 70px; right: 70px; top: 170px; font-size: 80px; font-weight: 800; line-height: 1.02; }
-  .cmp .col { position: absolute; top: 440px; width: 455px; height: 700px; border-radius: 34px; padding: 40px; font: 500 38px/1.42 Inter; }
+  .cmp .cx { position: absolute; left: 70px; right: 70px; top: 390px; font: 500 36px/1.4 Inter; color: #D5DBEA; }
+  .cmp .col { position: absolute; top: 720px; width: 455px; height: 470px; border-radius: 34px; padding: 40px; font: 700 46px/1.25 "Space Grotesk"; }
   .cmp .a { left: 70px; background: var(--card); color: var(--mut); border: 1.5px solid var(--line); }
   .cmp .b { right: 70px; background: var(--lime); color: #0A0E1A; font-weight: 700; }
   .cmp .col b { display: block; font: 900 30px/1 Inter; margin-bottom: 26px; letter-spacing: .1em; }
@@ -323,8 +328,13 @@ def _slide_html(s: Slide2, i: int, n: int, k: int, avatar: str, assets: dict) ->
                 f'<div class="foot"><div class="pill lime">📋 Copia</div><div class="x">{X if s.extra else "Troca o que está a verde."}</div></div>{foot}</section>')
     if s.tipo == "comparacao":
         a, _, b = (s.extra or "Antes|Depois").partition("|")
-        return (f'<section class="s cmp">{head}<h2>{_hl_last(s.titulo)}</h2><div class="col a"><b>ANTES</b>{escape(a)}</div>'
-                f'<div class="col b"><b>COM IA</b>{escape(b)}</div>{foot}</section>')
+
+        def lab(x: str, dflt: str) -> tuple[str, str]:
+            k, sep, v = x.partition("::")  # "RÓTULO::texto" (opcional)
+            return (k.strip(), v.strip()) if sep else (dflt, x.strip())
+        (la, ta), (lb, tb) = lab(a, "ANTES"), lab(b, "COM IA")
+        return (f'<section class="s cmp">{head}<h2>{_hl_last(s.titulo)}</h2><div class="cx">{X}</div>'
+                f'<div class="col a"><b>{escape(la)}</b>{escape(ta)}</div><div class="col b"><b>{escape(lb)}</b>{escape(tb)}</div>{foot}</section>')
     err = s.tipo == "erro"
     ico = escape(s.icone or ("⚠️" if err else "💡"))
     lbl = "ERRO A EVITAR" if err else ("PASSO " + str(k) if s.tipo == "passo" else f"DICA {k:02d}")
@@ -351,7 +361,9 @@ def build_html(c: Carousel2, face_uri: str, avatar_uri: str, assets: dict | None
         title = f"{a_}: <hl>{b_.strip()}</hl>"
     logos = "".join(f'<div style="background-image:url({assets[s.url]["logo"]})"></div>'
                     for s in c.slides if s.url and assets.get(s.url, {}).get("logo"))
-    parts = [f'<section class="s cover"><div class="ph" style="background-image:url({face_uri})"></div><div class="shade"></div>'
+    if c.formato == "homenagem":
+        face_uri, count = "", ""
+    parts = [f'<section class="s cover{" memo" if c.formato == "homenagem" else ""}"><div class="ph" style="background-image:url({face_uri})"></div><div class="shade"></div>'
              f'<div class="big">{count}</div><div class="tag">{escape(fmt["chip"])}</div><h1>{title}</h1>'
              f'<div class="sub">{escape(c.capa_sub)}</div>' + (f'<div class="logos">{logos}</div>' if logos else "")
              + f'<div class="swipe">Desliza →</div>{_track(0, n + 2)}</section>']
