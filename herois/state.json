@@ -1,9 +1,13 @@
 {
- "publicados": [],
- "pendente": {
-  "numero": 1,
-  "heroi": "Amílcar Cabral",
-  "fila": "Amílcar Cabral",
-  "pasta": "media/ep01-amilcar-cabral"
- }
+ "publicados": [
+  {
+   "numero": 1,
+   "heroi": "Amílcar Cabral",
+   "fila": "Amílcar Cabral",
+   "pasta": "media/ep01-amilcar-cabral",
+   "permalink": "https://www.instagram.com/reel/DgdCtHBuNZC/",
+   "data": "2026-12-02T17:01+00:00"
+  }
+ ],
+ "pendente": null
 }
