@@ -1,8 +1,7 @@
 name: Heróis de África (Reel diário)
 
 on:
-  schedule:
-    - cron: "37 18 * * *"   # ≈19:15 em Lisboa/Praia+1 com o render; 20:15 Luanda, 21:15 Maputo
+  # lançado pela Agenda (ip/agenda.py, slot "herois" às 19:30 Lisboa) — o cron do GitHub quase nunca dispara
   workflow_dispatch:
     inputs:
       acao:
