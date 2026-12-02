@@ -88,7 +88,7 @@ def escrever(heroi: dict, proximo: dict | None, publicados: list[str], problemas
     p = (f"{REGRAS}\nHoje é {hoje}.\n\nEPISÓDIO DE HOJE: {heroi['nome']} ({heroi['pais']}).\n"
          f"Episódios já publicados (não repetir conteúdo): {', '.join(publicados) or 'nenhum'}.\n")
     if problemas:
-        p += ("\nUma versão anterior foi REPROVADA pelo verificador de factos por isto — corrige tudo:\n- "
+        p += ("\nVersões anteriores foram REPROVADAS pelo verificador de factos por isto — corrige TUDO; na dúvida, corta a afirmação ou usa a forma mais prudente e consensual:\n- "
               + "\n- ".join(problemas) + "\n")
     p += "\nPesquisa na web, confirma cada facto e devolve o episódio no schema pedido."
     ep = _claude(p, Episodio)

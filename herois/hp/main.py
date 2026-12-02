@@ -64,15 +64,19 @@ def criar() -> None:
     gancho = brain.teaser(seguinte) if seguinte else "MAIS HERÓIS EM BREVE|segue a página para não perderes"
     gtxt = f"(sobre {seguinte['nome']}) " + gancho.replace("|", " — ") if seguinte else ""
     v = brain.verificar(ep, gtxt)
-    if not v.aprovado:
-        print("[verificar] reprovado:", v.problemas)
-        if any("gancho" in x.lower() or "próximo" in x.lower() for x in v.problemas):
+    problemas: list[str] = []
+    for tent in range(3):  # até 3 reescritas, com TODOS os problemas apontados até aqui
+        if v.aprovado:
+            break
+        print(f"[verificar] reprovado ({tent + 1}):", v.problemas)
+        problemas += v.problemas
+        if any("gancho" in x.lower() or "próximo" in x.lower() for x in v.problemas) and seguinte:
             gancho = brain.teaser(seguinte)
             gtxt = f"(sobre {seguinte['nome']}) " + gancho.replace("|", " — ")
-        ep = brain.escrever(heroi, seguinte, publicados, v.problemas)
+        ep = brain.escrever(heroi, seguinte, publicados, problemas)
         v = brain.verificar(ep, gtxt)
-        if not v.aprovado:
-            raise SystemExit(f"episódio reprovado 2x pelo verificador: {v.problemas}")
+    if not v.aprovado:
+        raise SystemExit(f"episódio reprovado 4x pelo verificador: {v.problemas}")
     print("[verificar] aprovado")
     d = ep.model_dump() | {"numero": numero, "fila": heroi["nome"]}
     # a última cena é só "Nome. Herói de África." (a chamada para seguir é visual + frase gravada)
