@@ -281,6 +281,14 @@
       "pilar": "ia",
       "tema": "Opinião: as melhores oportunidades com IA estão nos negócios do bairro, não em ideias geniais",
       "status": "publicado"
+    },
+    {
+      "id": "s20261202-0947",
+      "created": "2026-12-02T09:48+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Pedir ao Modo IA da Google para vigiar preços e avisar quando baixam ou o produto volta ao stock",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -302,6 +310,7 @@
     "O Gemini procura marcas invisíveis. A nossa vê-se bem: segue @erikson_sequeira.",
     "Persona, tarefa, contexto, formato. Falta a 5.ª peça: seguir @erikson_sequeira.",
     "A tua foto ganha um @ no ChatGPT. Tu ganhas dicas novas se seguires @erikson_sequeira.",
-    "Instrução personalizada para ti: segue @erikson_sequeira e não percas a próxima."
+    "Instrução personalizada para ti: segue @erikson_sequeira e não percas a próxima.",
+    "A IA vigia os preços. Tu só vigias o feed: segue @erikson_sequeira."
   ]
 }

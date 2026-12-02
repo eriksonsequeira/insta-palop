@@ -1,0 +1,15 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Pedir ao Modo IA da Google para vigiar preços e avisar quando baixam ou o produto volta ao stock",
+  "titulo": "Põe a IA da Google a vigiar preços por ti",
+  "texto": "Na app Google, abre o Modo IA e escreve: «Avisa-me quando o preço de [produto] baixar.» Também funciona para avisos de stock ou novidades perto de ti. É grátis para todos.",
+  "destaque": "Grátis",
+  "fonte_nome": "Search Engine Land",
+  "convite_seguir": "A IA vigia os preços. Tu só vigias o feed: segue @erikson_sequeira.",
+  "fontes": [
+    "https://searchengineland.com/google-ai-mode-monitoring-capabilities-now-live-for-all-492202",
+    "https://www.seroundtable.com/google-ai-mode-monitoring-capabilities-42179.html",
+    "https://almcorp.com/news/google-rolls-out-ai-mode-monitoring-all-users-worldwide/"
+  ]
+}
