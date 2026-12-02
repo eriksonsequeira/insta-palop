@@ -5,11 +5,11 @@ from pathlib import Path
 
 from . import reel
 
-STYLE = "Diz em português de Lisboa, como narrador de um documentário de tecnologia: tom inspirador, calmo e confiante:\n\n"
+STYLE = ""  # o modelo de voz novo lê instruções em voz alta: só o texto
 
 
 def main(src: str, out: str) -> None:
-    lines = json.loads(Path(src).read_text())
+    lines = json.loads(src if src.lstrip().startswith("[") else Path(src).read_text())
     o = Path(out)
     o.mkdir(parents=True, exist_ok=True)
     reel.GEMINI_STYLE = STYLE

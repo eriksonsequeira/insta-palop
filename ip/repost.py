@@ -117,12 +117,19 @@ def package(c: dict, fala: list[dict], dur: float) -> Pacote:
 
 def voice(linhas: list[Linha], dur: float, d: Path) -> Path:
     """Voz Gemini (a dos Reels) por frase, colocada no seu tempo; acelera um pouco se não couber."""
-    from . import reel
-    reel.GEMINI_STYLE = ""  # o modelo novo lê a instrução em voz alta
+    import os
+    raws = []
+    if os.environ.get("GEMINI_API_KEY"):
+        from . import reel
+        reel.GEMINI_STYLE = ""  # o modelo novo lê a instrução em voz alta
+        for i, l in enumerate(linhas):
+            raws.append(d / f"v{i:02d}_raw.wav")
+            reel._gemini_tts(l.t, raws[-1])
+    else:
+        raws = _remote_tts([l.t for l in linhas], d)
     parts, ins, filt = [], [], []
     for i, l in enumerate(linhas):
-        raw, cut = d / f"v{i:02d}_raw.wav", d / f"v{i:02d}.wav"
-        reel._gemini_tts(l.t, raw)
+        raw, cut = raws[i], d / f"v{i:02d}.wav"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af",
                         "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse",
                         str(cut)], check=True)
@@ -140,6 +147,30 @@ def voice(linhas: list[Linha], dur: float, d: Path) -> Path:
     out = d / "voz.wav"
     subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(filt), "-map", "[v]", str(out)], check=True)
     return out
+
+
+def _remote_tts(texts: list[str], d: Path) -> list[Path]:
+    """Sem chave Gemini local: gera a voz no GitHub (workflow dub.yml) e traz os ficheiros."""
+    import time
+    start = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S")
+    subprocess.run(["gh", "workflow", "run", "dub.yml", "-f", "json=" + json.dumps([{"t": t} for t in texts], ensure_ascii=False)],
+                   check=True, cwd=ROOT)
+    rid = ""
+    for _ in range(30):
+        time.sleep(5)
+        runs = json.loads(subprocess.run(["gh", "run", "list", "--workflow", "dub.yml", "--limit", "1", "--json", "databaseId,createdAt"],
+                                         capture_output=True, text=True, cwd=ROOT).stdout or "[]")
+        if runs and runs[0]["createdAt"][:19] >= start:
+            rid = str(runs[0]["databaseId"])
+            break
+    if not rid:
+        raise RuntimeError("dub.yml não arrancou")
+    subprocess.run(["gh", "run", "watch", rid, "--exit-status", "--interval", "10"], check=True, cwd=ROOT, capture_output=True)
+    out = d / "dub"
+    shutil.rmtree(out, ignore_errors=True)
+    subprocess.run(["gh", "run", "download", rid, "-n", "dub", "-D", str(out)], check=True, cwd=ROOT)
+    print(f"[tech] voz gerada no GitHub ({len(texts)} frases)")
+    return [out / f"{i:02d}.wav" for i in range(len(texts))]
 
 
 def music(d: Path) -> Path:
@@ -186,6 +217,7 @@ def build(c: dict, p: Pacote, src: Path, dur: float, d: Path) -> None:
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(d / "reel.mp4")], check=True)
     for f in [base, src, vz, pf, pc, *d.glob("v*.wav"), d / "musica.mp3"]:
         Path(f).unlink(missing_ok=True)
+    shutil.rmtree(d / "dub", ignore_errors=True)
 
 
 def create() -> str:
@@ -210,8 +242,43 @@ def create() -> str:
     return pid
 
 
+def next_slot() -> str:
+    """Próximo 07:00 de Lisboa (hoje se ainda antes das 06:30, senão amanhã)."""
+    from zoneinfo import ZoneInfo
+    now = datetime.now(ZoneInfo("Europe/Lisbon"))
+    day = now if now.hour < 6 or (now.hour == 6 and now.minute < 30) else now + timedelta(days=1)
+    a = json.loads((ROOT / "agenda.json").read_text()).get("_extras", [])
+    taken = {e.get("quando", "")[:10] for e in a if e.get("wf") == "reels.yml"}
+    while day.strftime("%Y-%m-%d") in taken:  # um Reel por manhã
+        day += timedelta(days=1)
+    return day.strftime("%Y-%m-%dT07:00")
+
+
+def local() -> None:
+    """No Mac (o YouTube bloqueia o GitHub): cria, grava no repositório e agenda para as 07:00 — o GitHub publica."""
+    subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT, check=True)
+    pid = create()
+    quando = next_slot()
+    ag = ROOT / "agenda.json"
+    a = json.loads(ag.read_text())
+    a.setdefault("_extras", []).append({"nome": f"tech_{pid}", "quando": quando, "wf": "reels.yml",
+                                        "inputs": {"post_id": pid, "only_publish": "1"}})
+    ag.write_text(json.dumps(a, ensure_ascii=False, indent=2))
+    subprocess.run(["git", "add", f"media/{pid}", "reposts.json", "agenda.json"], cwd=ROOT, check=True)
+    subprocess.run(["git", "commit", "-qm", f"Tech em vídeo {pid} agendado para {quando}"], cwd=ROOT, check=True)
+    subprocess.run(["bash", "scripts/push.sh"], cwd=ROOT, check=True)
+    print(f"[tech] agendado: {pid} → {quando}")
+
+
 if __name__ == "__main__":
     import os
+    import sys
+    if "--local" in sys.argv:
+        local()
+        sys.exit(0)
+    if "--test" in sys.argv:  # só cria, não grava nem agenda
+        print(create())
+        sys.exit(0)
     pid = create()
     if os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:

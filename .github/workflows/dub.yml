@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       json:
-        description: "JSON com as frases (ex.: exemplos/dub-tesla.json)"
+        description: "Ficheiro JSON ou o próprio JSON com as frases"
         required: true
 
 jobs:
@@ -22,7 +22,8 @@ jobs:
           pip install -r requirements.txt
       - env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python -m ip.dub "${{ inputs.json }}" dub_out
+          DUB_JSON: ${{ inputs.json }}
+        run: python -m ip.dub "$DUB_JSON" dub_out
       - uses: actions/upload-artifact@v4
         with:
           name: dub
