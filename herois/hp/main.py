@@ -61,17 +61,22 @@ def criar() -> None:
     # 1) guião + verificação de factos (reescreve 1x se reprovado)
     publicados = [p["heroi"] for p in st["publicados"]]
     ep = brain.escrever(heroi, seguinte, publicados)
-    v = brain.verificar(ep)
+    gancho = brain.teaser(seguinte) if seguinte else "MAIS HERÓIS EM BREVE|segue a página para não perderes"
+    gtxt = f"(sobre {seguinte['nome']}) " + gancho.replace("|", " — ") if seguinte else ""
+    v = brain.verificar(ep, gtxt)
     if not v.aprovado:
         print("[verificar] reprovado:", v.problemas)
+        if any("gancho" in x.lower() or "próximo" in x.lower() for x in v.problemas):
+            gancho = brain.teaser(seguinte)
+            gtxt = f"(sobre {seguinte['nome']}) " + gancho.replace("|", " — ")
         ep = brain.escrever(heroi, seguinte, publicados, v.problemas)
-        v = brain.verificar(ep)
+        v = brain.verificar(ep, gtxt)
         if not v.aprovado:
             raise SystemExit(f"episódio reprovado 2x pelo verificador: {v.problemas}")
     print("[verificar] aprovado")
     d = ep.model_dump() | {"numero": numero, "fila": heroi["nome"]}
     # a última cena é só "Nome. Herói de África." (a chamada para seguir é visual + frase gravada)
-    d["proximo"] = brain.teaser(seguinte) if seguinte else "MAIS HERÓIS EM BREVE|segue a página para não perderes"
+    d["proximo"] = gancho
     (pasta / "episodio.json").write_text(json.dumps(d, ensure_ascii=False, indent=1))
 
     # 2) ilustrações + revisão (refaz as más 1x)

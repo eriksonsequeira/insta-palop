@@ -106,13 +106,17 @@ def teaser(proximo: dict) -> str:
     return f"{t.titulo.upper()[:40]}|{t.subtitulo[:60]}"
 
 
-def verificar(ep: Episodio) -> Verdict:
+def verificar(ep: Episodio, gancho: str = "") -> Verdict:
     p = ("És um verificador de factos rigoroso de uma série histórica no Instagram. Abre as fontes e pesquisa na web para "
          "confirmar CADA data, nome, número, lugar e afirmação do episódio abaixo (narração e legenda).\n"
          "Reprova por: erro factual, data errada, afirmação não confirmada apresentada como certa, exagero que distorce a "
          "história, português do Brasil em vez de Portugal, conteúdo ofensivo, ou 'datas' / 'paises' errados.\n"
+         "Cada facto tem de estar confirmado em pelo menos DUAS fontes fiáveis e independentes (enciclopédias, universidades, "
+         "museus, imprensa de referência); se só encontras uma, ou se as fontes divergem, reprova e indica a forma prudente "
+         "(ex.: 'por volta de').\n"
          "NÃO reproves por estilo ou simplificações razoáveis próprias de um vídeo de 80 segundos.\n\n"
-         f"EPISÓDIO:\n{ep.model_dump_json(indent=2)}")
+         f"EPISÓDIO:\n{ep.model_dump_json(indent=2)}"
+         + (f"\n\nGANCHO DO PRÓXIMO EPISÓDIO (aparece no ecrã, também tem de ser verdade): {gancho}" if gancho else ""))
     return _claude(p, Verdict)
 
 
