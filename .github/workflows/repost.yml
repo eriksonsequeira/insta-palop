@@ -1,0 +1,68 @@
+name: Tech em vídeo
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "1 = gerar sem publicar (fica como artefacto para ver)"
+        default: "0"
+
+concurrency:
+  group: ip-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  tech:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: reel-studio/package-lock.json
+      - name: Cache do modelo Whisper
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-medium-v1
+      - name: Instalar dependências
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+          pip install -r requirements.txt yt-dlp
+          npm install -g @anthropic-ai/claude-code
+          cd reel-studio && npm ci && npx remotion browser ensure
+      - name: Criar Reel a partir de vídeo oficial
+        id: create
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python -m ip.repost
+      - name: Guardar para rever
+        if: inputs.dry_run == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: tech-video
+          path: media/${{ steps.create.outputs.post_id }}/
+      - name: Gravar e publicar
+        if: inputs.dry_run != '1'
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          PID: ${{ steps.create.outputs.post_id }}
+        run: |
+          git config user.name "insta-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "media/$PID" reposts.json && git commit -m "tech em vídeo $PID" && bash scripts/push.sh
+          python -m ip.main publish-reel "$PID"
+          git add state.json && git commit -m "tech em vídeo publicado $PID" && bash scripts/push.sh || true
