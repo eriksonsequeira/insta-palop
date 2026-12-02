@@ -313,6 +313,14 @@
       "pilar": "ia",
       "tema": "Usar quaisquer auscultadores como tradutor em direto com o Google Tradutor (Gemini 4 Live Translate, 70+ línguas)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261202-2211",
+      "created": "2026-12-02T22:11+00:00",
+      "tipo": "pergunta",
+      "pilar": "ia",
+      "tema": "Pergunta aos seguidores: que negócio do bairro ajudariam primeiro com IA",
+      "status": "rascunho"
     }
   ],
   "convites": [
