@@ -1,7 +1,8 @@
 """Heróis de África — um Reel por dia, 100% automático.
 
   python -m hp.main criar      → escreve, verifica, ilustra, narra e faz o render do próximo episódio (vai para a reserva "pendentes")
-  python -m hp.main publicar   → publica o 1.º episódio da reserva no Instagram
+  python -m hp.main publicar   → publica o 1.º episódio da reserva no Instagram e no YouTube
+  python -m hp.main youtube    → envia para o YouTube os episódios publicados que ainda lá não estão
 """
 import json
 import re
@@ -170,7 +171,31 @@ def publicar() -> None:
     st["publicados"].append(pend | {"permalink": link, "data": datetime.now(timezone.utc).isoformat(timespec="minutes")})
     st["pendentes"].pop(0)
     save(st)
+    youtube()
+
+
+def youtube(maximo: int = 2) -> None:
+    """Envia para o YouTube os episódios já publicados no Instagram que ainda lá não estão (o de hoje e atrasados)."""
+    from . import yt
+    if not yt.ativo():
+        print("[yt] canal ainda não autorizado — saltado")
+        return
+    st = load()
+    feitos = 0
+    for p in st["publicados"]:
+        if p.get("youtube") or feitos >= maximo:
+            continue
+        pasta = HERE / p["pasta"]
+        try:
+            link = yt.publicar(str(pasta / "reel.mp4"), json.loads((pasta / "episodio.json").read_text()))
+        except Exception as e:  # noqa: BLE001 — o YouTube não pode travar o Instagram; tenta de novo amanhã
+            print(f"[yt] falhou {p['heroi']}: {e}")
+            break
+        print(f"[yt] publicado: {link}")
+        p["youtube"] = link
+        feitos += 1
+        save(st)
 
 
 if __name__ == "__main__":
-    {"criar": criar, "publicar": publicar}[sys.argv[1]]()
+    {"criar": criar, "publicar": publicar, "youtube": youtube}[sys.argv[1]]()
