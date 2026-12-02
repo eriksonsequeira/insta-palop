@@ -30,6 +30,8 @@ jobs:
         working-directory: herois
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main  # sempre o estado mais recente (não o do momento em que foi lançado)
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

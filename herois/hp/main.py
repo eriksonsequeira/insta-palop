@@ -141,6 +141,8 @@ def criar() -> None:
         f.unlink()
     if not teste:
         st = load()  # o estado pode ter mudado durante os ~25 min do render (revisão, publicação)
+        if heroi["nome"] in {p["fila"] for p in st["publicados"] + st["pendentes"]}:
+            raise SystemExit(f"{heroi['nome']} já foi criado por outra execução entretanto — não gravo o repetido")
         st["pendentes"].append({"numero": numero, "heroi": ep.heroi, "fila": heroi["nome"],
                                 "pasta": str(pasta.relative_to(HERE))})
         st["pendentes"].sort(key=lambda p: p["numero"])
