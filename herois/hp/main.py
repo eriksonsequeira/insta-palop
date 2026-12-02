@@ -193,8 +193,22 @@ def youtube(maximo: int = 2) -> None:
             break
         print(f"[yt] publicado: {link}")
         p["youtube"] = link
+        p["yt_seo"] = yt.SEO
         feitos += 1
         save(st)
+    for p in st["publicados"]:  # metadados de SEO novos → atualiza os vídeos antigos (e põe-nos na playlist)
+        if p.get("youtube") and p.get("yt_seo", 1) < yt.SEO:
+            d = json.loads((HERE / p["pasta"] / "episodio.json").read_text())
+            try:
+                yt.atualizar(p["youtube"], d)
+                if p.get("yt_seo", 1) < 2:
+                    yt.na_playlist(p["youtube"].rstrip("/").rsplit("/", 1)[-1])
+            except Exception as e:  # noqa: BLE001
+                print(f"[yt] atualizar falhou {p['heroi']}: {e}")
+                break
+            print(f"[yt] SEO atualizado: {p['heroi']}")
+            p["yt_seo"] = yt.SEO
+            save(st)
 
 
 if __name__ == "__main__":
