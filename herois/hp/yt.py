@@ -52,7 +52,7 @@ def tags(d: dict) -> list[str]:
 
 
 def descricao(d: dict) -> str:
-    leg = d["legenda"].strip().replace("Segue @herois_africanos para conheceres um novo herói de África.", "").strip()
+    leg = "\n".join(l for l in d["legenda"].strip().splitlines() if not l.strip().lower().startswith("segue @")).strip()
     vistos, hs = set(), []
     for t in ["heroisdeafrica", "historiadeafrica", "shorts"] + d.get("hashtags", []):
         t = t.lstrip("#")
