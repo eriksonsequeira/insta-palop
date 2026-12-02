@@ -22,9 +22,11 @@ SLOTS = [
     ("story_fim_tarde_info", "18:00", "stories.yml", 2, {"mode": "info"}),
     # ("reel_noite", "19:15", "reels.yml", 3),  # desligado: idem
     ("story_noite", "21:50", "stories.yml", 1.5, {"mode": "prox"}),
-    # Heróis de África (@herois_africanos): cria de manhã (revisão por um Claude agendado às 11:30), publica à noite
-    ("herois_criar", "10:00", "herois.yml", 8, {"acao": "criar"}),
+    # Heróis de África (@herois_africanos): o vídeo fica pronto na véspera (20:00), é revisto por um Claude agendado
+    # (11:30 e 15:30) e publicado às 19:30. "criar" não faz nada se já houver um episódio pendente.
     ("herois", "19:30", "herois.yml", 4, {"acao": "publicar"}),  # só publica o que foi revisto
+    ("herois_criar", "20:00", "herois.yml", 3.5, {"acao": "criar"}),  # episódio de amanhã
+    ("herois_refazer", "12:00", "herois.yml", 3, {"acao": "criar"}),  # se a revisão das 11:30 o rejeitou
 ]
 
 
