@@ -24,7 +24,7 @@ SLOTS = [
     ("story_noite", "21:50", "stories.yml", 1.5, {"mode": "prox"}),
     # Heróis de África (@herois_africanos): cria de manhã (revisão por um Claude agendado às 11:30), publica à noite
     ("herois_criar", "10:00", "herois.yml", 8, {"acao": "criar"}),
-    ("herois", "19:30", "herois.yml", 4, {"acao": "auto"}),
+    ("herois", "19:30", "herois.yml", 4, {"acao": "publicar"}),  # só publica o que foi revisto
 ]
 
 
