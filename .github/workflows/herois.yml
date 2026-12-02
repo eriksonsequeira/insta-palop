@@ -1,0 +1,95 @@
+name: Heróis de África (Reel diário)
+
+on:
+  schedule:
+    - cron: "37 18 * * *"   # ≈19:15 em Lisboa/Praia+1 com o render; 20:15 Luanda, 21:15 Maputo
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: "auto = criar (se não houver pendente) e publicar | criar | publicar"
+        default: "auto"
+      dry_run:
+        description: "1 = só criar o vídeo (artefacto), sem gravar nem publicar"
+        default: "0"
+
+concurrency:
+  group: herois
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults:
+      run:
+        working-directory: herois
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: herois/studio/package-lock.json
+      - name: Cache do modelo Whisper
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-medium-v1
+      - name: Ver se há episódio pendente
+        id: st
+        run: echo "pendente=$(python -c "import json;print(1 if json.load(open('state.json')).get('pendente') else 0)")" >> "$GITHUB_OUTPUT"
+      - name: Instalar dependências
+        if: steps.st.outputs.pendente == '0' || inputs.acao == 'criar' || inputs.dry_run == '1'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
+          pip install pydantic requests pillow faster-whisper numpy
+          npm install -g @anthropic-ai/claude-code
+          cd studio && npm ci && npx remotion browser ensure
+      - name: Criar episódio
+        if: (steps.st.outputs.pendente == '0' && inputs.acao != 'publicar') || inputs.acao == 'criar' || inputs.dry_run == '1'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          DRY: ${{ inputs.dry_run }}
+        run: |
+          python -m hp.main criar
+          if [ "${{ inputs.dry_run }}" = "1" ]; then exit 0; fi
+          git config user.name "herois-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add media state.json && git commit -m "Heróis de África: novo episódio" && bash ../scripts/push.sh
+      - name: Guardar vídeo (teste)
+        if: inputs.dry_run == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: herois-teste
+          path: herois/media/*/reel.mp4
+      - name: Publicar no Instagram
+        if: inputs.dry_run != '1' && inputs.acao != 'criar' && vars.HEROIS_IG_USER_ID != ''
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          HEROIS_IG_USER_ID: ${{ vars.HEROIS_IG_USER_ID }}
+        run: |
+          pip install requests pydantic pillow >/dev/null
+          git pull -q --rebase
+          python -m hp.main publicar
+          git config user.name "herois-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json && git commit -m "Heróis de África: publicado" && bash ../scripts/push.sh || true
+      - name: Avisar se falhou
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create herois --color E8A33D 2>/dev/null || true
+          gh issue create --label herois --title "Heróis de África: falha ($(date -u +%F\ %H:%M))" \
+            --body "Ver registo: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

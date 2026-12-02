@@ -1,0 +1,130 @@
+"""Guião do episódio (Claude + pesquisa na web), verificação de factos por um 2.º Claude e revisão das ilustrações."""
+import json
+import os
+import re
+import subprocess
+from datetime import datetime, timezone
+
+from pydantic import BaseModel, Field
+
+MODEL = os.environ.get("CLAUDE_MODEL", "claude-opus-5-5")
+
+
+class Cena(BaseModel):
+    texto: str = Field(description="Narração desta cena em português de Portugal (1-2 frases curtas)")
+    ano: str | None = Field(default=None, description="Ano a carimbar no ecrã (ex.: '1924') só quando a cena o menciona; senão null")
+    prompt: str = Field(description="Descrição da ilustração em INGLÊS (sem estilo). Usa a palavra HERO onde o herói aparece")
+
+
+class Episodio(BaseModel):
+    heroi: str = Field(description="Nome do herói como aparece no ecrã (curto, ex.: 'Rainha Nzinga')")
+    datas: str = Field(description="Ex.: '1583 – 1663' (ou 'c. 1280 – 1337')")
+    paises: str = Field(description="País(es) atuais ou reino, curto, ex.: 'Angola'")
+    personagem: str = Field(description="Descrição visual em INGLÊS do herói adulto, para manter a mesma cara em todas as cenas: "
+                                        "idade, tom de pele, cabelo, traços, roupa e acessórios icónicos da época")
+    cenas: list[Cena] = Field(description="9 a 11 cenas")
+    legenda: str = Field(description="Legenda do Reel em PT-PT: 1.ª linha gancho, 2-4 linhas com o essencial, pergunta para comentar, "
+                                     "convite a seguir @herois_africanos. Sem hashtags.")
+    hashtags: list[str] = Field(description="5 a 8 hashtags sem #")
+    fontes: list[str] = Field(description="URLs das fontes usadas")
+
+
+class Verdict(BaseModel):
+    aprovado: bool
+    problemas: list[str]
+
+
+class RevisaoImagens(BaseModel):
+    refazer: list[str] = Field(description="Nomes dos ficheiros (ex.: 'c03') com problemas graves")
+    motivos: list[str] = Field(description="Para cada ficheiro a refazer, o problema e como corrigir o prompt (em inglês)")
+
+
+REGRAS = """Escreves episódios da série de Instagram "Heróis de África" (@herois_africanos): Reels de desenho animado, narrados em
+português de Portugal com sotaque cabo-verdiano, para público dos PALOP e da diáspora. Tom: épico, emocionante, orgulhoso, rigoroso.
+
+GUIÃO (campo cenas):
+- 9 a 11 cenas, 140 a 175 palavras no total (≈75-85 s de narração). Frases curtas, fáceis de dizer em voz alta.
+- Cena 1 = GANCHO forte (o momento mais dramático ou surpreendente), SEM dizer ainda o nome.
+- Cena 2 = apresenta o herói PELO NOME, com o ano e o lugar de nascimento (ou da origem).
+- Depois: infância/contexto → o que o tornou herói → o momento decisivo → o legado.
+- Penúltima cena: o legado / porque é que importa hoje.
+- Última cena = EXATAMENTE "<Nome>. Herói de África." (ou "Heroína de África." se for mulher). Nada mais.
+- Números por extenso só se forem pequenos; anos em algarismos.
+- Português de PORTUGAL (tu, "a fazer", "facto", "equipa"), nunca do Brasil.
+- Evita palavras gráficas de violência (sangue, massacre detalhado, decapitar): diz "foi morto", "caiu", "enfrentou".
+- Só factos confirmados em fontes fiáveis (pesquisa SEMPRE na web). Se uma data é incerta usa "por volta de".
+
+ILUSTRAÇÕES (campo prompt de cada cena, em INGLÊS, só o conteúdo, sem estilo):
+- Uma cena clara e cinematográfica por prompt, coerente com a época e o lugar.
+- Onde o herói aparece escreve HERO (o sistema troca pela descrição do campo personagem). Para o herói em criança descreve-o à parte.
+- TODAS as pessoas africanas descritas explicitamente como "Black African, dark brown skin". Europeus coloniais só se a cena o exigir.
+- NUNCA bandeiras, mapas com texto, letras, placas, livros com texto legível, nem armas apontadas a pessoas, sangue ou mortos.
+- Deixa espaço livre no terço de baixo (legendas).
+"""
+
+
+def _claude(prompt: str, schema: type[BaseModel], tools: str = "WebSearch,WebFetch", timeout: int = 1500) -> BaseModel:
+    env = {k: v for k, v in os.environ.items() if k != "ANTHROPIC_API_KEY"}
+    cmd = ["claude", "-p", prompt, "--model", MODEL, "--output-format", "json", "--tools", tools,
+           "--allowedTools", tools, "--json-schema", json.dumps(schema.model_json_schema())]
+    last = None
+    for attempt in range(3):
+        r = subprocess.run(cmd, capture_output=True, text=True, env=env, timeout=timeout)
+        try:
+            data = json.loads(r.stdout)
+            if not data.get("is_error") and data.get("structured_output"):
+                return schema.model_validate(data["structured_output"])
+            last = data.get("result") or data.get("subtype")
+        except json.JSONDecodeError:
+            last = (r.stderr or r.stdout)[-600:]
+        print(f"[claude] tentativa {attempt + 1} falhou: {str(last)[:300]}")
+    raise RuntimeError(f"Claude falhou: {last}")
+
+
+def escrever(heroi: dict, proximo: dict | None, publicados: list[str], problemas: list[str] | None = None) -> Episodio:
+    hoje = datetime.now(timezone.utc).strftime("%d/%m/%Y")
+    p = (f"{REGRAS}\nHoje é {hoje}.\n\nEPISÓDIO DE HOJE: {heroi['nome']} ({heroi['pais']}).\n"
+         f"Episódios já publicados (não repetir conteúdo): {', '.join(publicados) or 'nenhum'}.\n")
+    if problemas:
+        p += ("\nUma versão anterior foi REPROVADA pelo verificador de factos por isto — corrige tudo:\n- "
+              + "\n- ".join(problemas) + "\n")
+    p += "\nPesquisa na web, confirma cada facto e devolve o episódio no schema pedido."
+    ep = _claude(p, Episodio)
+    if not ep.cenas[-1].texto.strip().lower().endswith(("de áfrica.", "de africa.")):
+        raise RuntimeError("a última cena não termina em 'Herói/Heroína de África.'")
+    return ep
+
+
+def teaser(proximo: dict) -> str:
+    """Gancho do próximo episódio, sem dizer o nome: 'TÍTULO CURTO|subtítulo'."""
+    class T(BaseModel):
+        titulo: str = Field(description="Máx. 32 caracteres, em MAIÚSCULAS, sem o nome. Ex.: 'A RAINHA GUERREIRA DE ANGOLA'")
+        subtitulo: str = Field(description="Máx. 48 caracteres, curiosidade verdadeira. Ex.: 'que enfrentou Portugal durante 40 anos'")
+    t = _claude(f"Escreve um gancho em português de Portugal para o próximo episódio da série 'Heróis de África', "
+                f"sobre {proximo['nome']} ({proximo['pais']}), SEM revelar o nome. Tem de ser factualmente correto.", T,
+                timeout=600)
+    return f"{t.titulo.upper()[:40]}|{t.subtitulo[:60]}"
+
+
+def verificar(ep: Episodio) -> Verdict:
+    p = ("És um verificador de factos rigoroso de uma série histórica no Instagram. Abre as fontes e pesquisa na web para "
+         "confirmar CADA data, nome, número, lugar e afirmação do episódio abaixo (narração e legenda).\n"
+         "Reprova por: erro factual, data errada, afirmação não confirmada apresentada como certa, exagero que distorce a "
+         "história, português do Brasil em vez de Portugal, conteúdo ofensivo, ou 'datas' / 'paises' errados.\n"
+         "NÃO reproves por estilo ou simplificações razoáveis próprias de um vídeo de 80 segundos.\n\n"
+         f"EPISÓDIO:\n{ep.model_dump_json(indent=2)}")
+    return _claude(p, Verdict)
+
+
+def rever_imagens(ep: Episodio, pasta) -> RevisaoImagens:
+    lista = "\n".join(f"- {pasta}/c{i + 1:02d}.jpg: {c.prompt}" for i, c in enumerate(ep.cenas))
+    p = ("Revês as ilustrações de um Reel de desenho animado sobre " + ep.heroi + " (" + ep.paises + ", " + ep.datas + "). "
+         "Abre CADA imagem com a ferramenta Read e compara com o que devia mostrar. Marca para refazer só problemas GRAVES:\n"
+         "- pessoas africanas com pele clara/branca ou com aspeto europeu/asiático quando deviam ser africanas;\n"
+         "- o herói muito diferente da descrição (" + ep.personagem + ");\n"
+         "- bandeiras, texto, letras ou marcas de água visíveis;\n"
+         "- violência gráfica, sangue, corpos, armas apontadas a pessoas;\n"
+         "- anatomia muito deformada (mãos/caras monstruosas) ou cena que não corresponde de todo ao pedido;\n"
+         "- anacronismos gritantes (carros numa cena do séc. XVI, etc.).\n"
+         "Pequenas imperfeições NÃO contam.\n\nIMAGENS E O QUE DEVIAM MOSTRAR:\n" + lista)
+    return _claude(p, RevisaoImagens, tools="Read", timeout=900)
