@@ -27,6 +27,8 @@ SLOTS = [
     ("herois", "19:30", "herois.yml", 4, {"acao": "publicar"}),  # só publica o que foi revisto
     ("herois_criar", "20:00", "herois.yml", 3.5, {"acao": "criar"}),  # episódio de amanhã
     ("herois_refazer", "12:00", "herois.yml", 3, {"acao": "criar"}),  # se a revisão das 11:30 o rejeitou
+    ("herois_semanal", "10:00", "herois.yml", 8, {"acao": "semanal", "_dias": [6]}),  # domingo: compilação longa no YouTube
+    ("herois_relatorio", "09:00", "herois.yml", 10, {"acao": "relatorio", "_dias": [0]}),  # segunda: relatório semanal
 ]
 
 

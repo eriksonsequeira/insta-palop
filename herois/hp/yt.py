@@ -21,6 +21,10 @@ def _yt():
 
 SEO = 2  # versão dos metadados; ao subir, os vídeos antigos são atualizados
 PLAYLIST = "Heróis de África — todos os episódios"
+PLAYLIST_DESC = ("Todos os episódios de Heróis de África, por ordem: rainhas, imperadores, libertadores, cientistas e "
+                 "artistas de África, em desenho animado e em português.")
+COMPILACOES = "Heróis de África — compilações (vídeos longos)"
+COMPILACOES_DESC = "Vários heróis e heroínas de África num só vídeo, com capítulos. Uma compilação nova todas as semanas."
 
 
 def _heroina(d: dict) -> bool:
@@ -74,21 +78,19 @@ def _snippet(d: dict) -> dict:
             "defaultLanguage": "pt-PT", "defaultAudioLanguage": "pt-PT"}
 
 
-def _playlist(yt) -> str:
+def _playlist(yt, nome: str = PLAYLIST, desc: str = PLAYLIST_DESC) -> str:
     r = yt.playlists().list(part="snippet", mine=True, maxResults=50).execute()
     for p in r.get("items", []):
-        if p["snippet"]["title"] == PLAYLIST:
+        if p["snippet"]["title"] == nome:
             return p["id"]
     return yt.playlists().insert(part="snippet,status", body={
-        "snippet": {"title": PLAYLIST, "defaultLanguage": "pt-PT",
-                    "description": "Todos os episódios de Heróis de África, por ordem: rainhas, imperadores, "
-                                   "libertadores, cientistas e artistas de África, em desenho animado e em português."},
+        "snippet": {"title": nome, "defaultLanguage": "pt-PT", "description": desc},
         "status": {"privacyStatus": "public"}}).execute()["id"]
 
 
-def na_playlist(vid: str) -> None:
+def na_playlist(vid: str, nome: str = PLAYLIST, desc: str = PLAYLIST_DESC) -> None:
     yt = _yt()
-    pl = _playlist(yt)
+    pl = _playlist(yt, nome, desc)
     yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pl,
                               "resourceId": {"kind": "youtube#video", "videoId": vid}}}).execute()
 
@@ -105,12 +107,10 @@ def atualizar(link: str, d: dict) -> None:
     _yt().videos().update(part="snippet", body={"id": vid, "snippet": _snippet(d)}).execute()
 
 
-def publicar(video: str, d: dict) -> str:
-    body = {
-        "snippet": _snippet(d),  # categoria 27 = Educação
-        "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "embeddable": True,
-                   "containsSyntheticMedia": False},  # desenho animado estilizado (não realista)
-    }
+def _enviar(video: str, snippet: dict) -> str:
+    body = {"snippet": snippet,
+            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "embeddable": True,
+                       "containsSyntheticMedia": False}}  # desenho animado estilizado (não realista)
     req = _yt().videos().insert(part="snippet,status", body=body,
                                 media_body=MediaFileUpload(video, chunksize=16 * 1024 * 1024, resumable=True,
                                                            mimetype="video/mp4"))
@@ -124,14 +124,30 @@ def publicar(video: str, d: dict) -> str:
                 time.sleep(5 * erros)
                 continue
             raise
+    return resp["id"]
+
+
+def publicar(video: str, d: dict) -> str:
+    vid = _enviar(video, _snippet(d))  # categoria 27 = Educação
     srt = os.path.join(os.path.dirname(video), "legendas.srt")
     if os.path.exists(srt):
         try:
-            legendar(resp["id"], srt)
+            legendar(vid, srt)
         except Exception as e:  # noqa: BLE001
             print(f"[yt] legendas falharam: {e}")
     try:
-        na_playlist(resp["id"])
+        na_playlist(vid)
     except Exception as e:  # noqa: BLE001
         print(f"[yt] playlist falhou: {e}")
-    return f"https://youtube.com/shorts/{resp['id']}"
+    return f"https://youtube.com/shorts/{vid}"
+
+
+def publicar_longo(video: str, meta: dict) -> str:
+    """Compilação semanal (16:9, com capítulos na descrição)."""
+    vid = _enviar(video, {"title": meta["title"], "description": meta["description"], "tags": meta["tags"],
+                          "categoryId": "27", "defaultLanguage": "pt-PT", "defaultAudioLanguage": "pt-PT"})
+    try:
+        na_playlist(vid, COMPILACOES, COMPILACOES_DESC)
+    except Exception as e:  # noqa: BLE001
+        print(f"[yt] playlist falhou: {e}")
+    return f"https://youtu.be/{vid}"

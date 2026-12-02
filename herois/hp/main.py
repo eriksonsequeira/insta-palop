@@ -3,6 +3,9 @@
   python -m hp.main criar      → escreve, verifica, ilustra, narra e faz o render do próximo episódio (vai para a reserva "pendentes")
   python -m hp.main publicar   → publica o 1.º episódio da reserva no Instagram e no YouTube
   python -m hp.main youtube    → envia para o YouTube os episódios publicados que ainda lá não estão
+  python -m hp.main legendas   → gera as legendas em falta
+  python -m hp.main semanal    → compilação semanal (vídeo longo) no YouTube
+  python -m hp.main relatorio  → relatório semanal (aviso no GitHub)
 """
 import json
 import re
@@ -239,5 +242,20 @@ def legendas() -> None:
         media.legendas(pasta / "reel.mp4", [c["texto"] for c in d["cenas"]], pasta / "legendas.srt")
 
 
+def semanal() -> None:
+    """Domingo: compilação longa (16:9, capítulos) com os episódios da semana, no YouTube."""
+    from . import semanal as sem
+    sem.correr(load(), HERE, save)
+
+
+def relatorio() -> None:
+    """Segunda-feira: relatório de seguidores/visualizações (aviso no GitHub)."""
+    from . import relatorio as rel
+    st = load()
+    feitos = {p["fila"] for p in st["publicados"] + st["pendentes"]}
+    rel.correr(st, HERE, sum(h["nome"] not in feitos for h in FILA))
+
+
 if __name__ == "__main__":
-    {"criar": criar, "publicar": publicar, "youtube": youtube, "legendas": legendas}[sys.argv[1]]()
+    {"criar": criar, "publicar": publicar, "youtube": youtube, "legendas": legendas,
+     "semanal": semanal, "relatorio": relatorio}[sys.argv[1]]()
