@@ -10,15 +10,19 @@
    "youtube": "https://youtube.com/shorts/BMNuoGgheJY",
    "yt_seo": 2,
    "yt_cc": true
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 2,
    "heroi": "Rainha Nzinga",
    "fila": "Rainha Nzinga Mbande",
    "pasta": "media/ep02-rainha-nzinga-mbande",
-   "revisto": true
+   "revisto": true,
+   "permalink": "https://www.instagram.com/reel/Dgf6BJYsir7/",
+   "data": "2026-12-03T19:43+00:00",
+   "youtube": "https://youtube.com/shorts/OhAtQtaqjmY",
+   "yt_seo": 2,
+   "yt_cc": true
   }
- ]
+ ],
+ "pendentes": []
 }
