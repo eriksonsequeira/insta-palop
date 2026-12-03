@@ -30,6 +30,12 @@
    "heroi": "Mansa Musa",
    "fila": "Mansa Musa",
    "pasta": "media/ep03-mansa-musa"
+  },
+  {
+   "numero": 4,
+   "heroi": "Eduardo Mondlane",
+   "fila": "Eduardo Mondlane",
+   "pasta": "media/ep04-eduardo-mondlane"
   }
  ]
 }
