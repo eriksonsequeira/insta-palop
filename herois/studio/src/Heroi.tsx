@@ -44,6 +44,8 @@ export type HeroiProps = {
   serie: string;
   conta: string;
   proximo: string;
+  abertura?: string;
+  impacto?: string | null;
   cta: string | null;
   musica: string | null;
   cenas: Cena[];
@@ -120,6 +122,9 @@ const Plano: React.FC<{ src: string; dur: number; idx: number }> = ({ src, dur, 
   const tx = interpolate(p, [0, 1], [-2.2 * dir, 2.2 * dir]);
   const ty = interpolate(p, [0, 1], [1.5, -1.5]);
   const rot = Math.sin(f / 40) * 0.25;
+  // 1.ª cena: entra com um "soco" de zoom e um tremor curto (prende o olhar no primeiro segundo)
+  const punch = idx === 0 ? interpolate(f, [0, 10], [0.35, 0], { extrapolateRight: "clamp", easing: (x) => 1 - Math.pow(1 - x, 3) }) : 0;
+  const shake = idx === 0 && f < 14 ? Math.sin(f * 2.3) * (14 - f) * 0.9 : 0;
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: C.ink }}>
       <Img
@@ -128,7 +133,7 @@ const Plano: React.FC<{ src: string; dur: number; idx: number }> = ({ src, dur, 
           width: "100%",
           height: "100%",
           objectFit: "cover",
-          transform: `scale(${s}) translate(${tx}%, ${ty}%) rotate(${rot}deg)`,
+          transform: `translate(${shake}px, ${-shake * 0.6}px) scale(${s + punch}) translate(${tx}%, ${ty}%) rotate(${rot}deg)`,
         }}
       />
     </AbsoluteFill>
@@ -247,6 +252,39 @@ const Legenda: React.FC<{ words: Word[]; delay: number }> = ({ words, delay }) =
         );
       })}
     </div>
+  );
+};
+
+/* ---------- abertura: frase de choque enorme nos primeiros segundos ---------- */
+const Abertura: React.FC<{ texto: string; ate: number }> = ({ texto, ate }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const flash = interpolate(f, [0, 5], [0.85, 0], { extrapolateRight: "clamp" });
+  const sai = interpolate(f, [ate - 10, ate], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const palavras = texto.split(" ");
+  const tam = texto.length > 26 ? 112 : texto.length > 16 ? 132 : 150;
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <AbsoluteFill style={{ background: C.cream, opacity: flash }} />
+      <div style={{ position: "absolute", top: 760, left: 0, right: 0, height: 420, opacity: sai * 0.75,
+        background: "linear-gradient(180deg, rgba(26,15,8,0) 0%, rgba(26,15,8,0.85) 30%, rgba(26,15,8,0.85) 70%, rgba(26,15,8,0) 100%)" }} />
+      <div style={{ position: "absolute", top: 820, left: 50, right: 50, height: 300, display: "flex", flexWrap: "wrap",
+        alignContent: "center", justifyContent: "center", gap: "0 26px", opacity: sai, transform: `translateY(${(1 - sai) * 40}px)` }}>
+        {palavras.map((w, i) => {
+          const k = spring({ frame: f - 2 - i * 4, fps, config: { damping: 10, stiffness: 240 } });
+          const ouro = i === palavras.length - 1 || /\d/.test(w);
+          return (
+            <span key={i} style={{ fontFamily: LILITA, fontSize: tam, lineHeight: 1.02, display: "inline-block",
+              color: ouro ? C.gold : C.cream, WebkitTextStroke: `20px ${C.ink}`, paintOrder: "stroke fill",
+              textShadow: `0 14px 0 ${C.ink}, 0 22px 40px rgba(0,0,0,0.7)`,
+              opacity: k > 0.02 ? 1 : 0,
+              transform: `scale(${interpolate(k, [0, 1], [2.6, 1])}) rotate(${i % 2 ? 2 : -2}deg)` }}>
+              {w}
+            </span>
+          );
+        })}
+      </div>
+    </AbsoluteFill>
   );
 };
 
@@ -482,7 +520,8 @@ export const Heroi: React.FC<HeroiProps> = (p) => {
         <Sequence key={i} from={c.from} durationInFrames={c.dur + (i < p.cenas.length - 1 ? 12 : 0)}>
           <Plano src={c.img} dur={c.dur} idx={i} />
           <Atmosfera />
-          {c.ano ? <Ano ano={c.ano} /> : null}
+          {i === 0 && p.abertura ? <Abertura texto={p.abertura} ate={Math.min(c.dur, Math.round(4.2 * fps))} /> : null}
+          {c.ano && !(i === 0 && p.abertura) ? <Ano ano={c.ano} /> : null}
           {i === 1 ? (
             <Sequence from={Math.round((c.words[1]?.s ?? 0.5) * fps) + c.vozDelay}>
               <CartaoNome nome={p.heroi} datas={p.datas} paises={p.paises} />
@@ -502,13 +541,14 @@ export const Heroi: React.FC<HeroiProps> = (p) => {
       <Sequence from={finalFrom}>
         <Final nome={p.heroi} datas={p.datas} paises={p.paises} conta={p.conta} proximo={p.proximo} teaserAt={teaserAt} seguirAt={teaserAt + 40} cta={p.cta} titulo={/hero[ií]na/i.test(ultima.words.map((w) => w.w).join(" ")) ? "HEROÍNA DE ÁFRICA" : "HERÓI DE ÁFRICA"} fecho={durationInFrames - finalFrom - 12} />
       </Sequence>
+      {p.impacto ? <Audio src={staticFile(p.impacto)} volume={0.9} /> : null}
       <Selo serie={p.serie} ep={p.episodio} />
       <Progresso />
       {p.musica ? (
         <Audio
           src={staticFile(p.musica)}
           volume={(f) =>
-            interpolate(f, [0, 20, vozFim, vozFim + 20, durationInFrames - 40, durationInFrames], [0, 0.32, 0.32, 0.6, 0.6, 0], {
+            interpolate(f, [0, 3, vozFim, vozFim + 20, durationInFrames - 40, durationInFrames], [0, 0.32, 0.32, 0.6, 0.6, 0], {
               extrapolateLeft: "clamp",
               extrapolateRight: "clamp",
             })

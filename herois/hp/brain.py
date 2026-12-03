@@ -22,6 +22,9 @@ class Episodio(BaseModel):
     paises: str = Field(description="País(es) atuais ou reino, curto, ex.: 'Angola'")
     personagem: str = Field(description="Descrição visual em INGLÊS do herói adulto, para manter a mesma cara em todas as cenas: "
                                         "idade, tom de pele, cabelo, traços, roupa e acessórios icónicos da época")
+    titulo_ecra: str = Field(default="", description="Frase de choque que aparece ENORME no ecrã nos primeiros 4 segundos: 3 a 6 "
+                             "palavras, verdadeira, sem o nome do herói. Ex.: 'O HOMEM MAIS RICO DA HISTÓRIA', "
+                             "'ELA DERROTOU UM IMPÉRIO', 'PRESO 27 ANOS. NÃO DESISTIU.'")
     cenas: list[Cena] = Field(description="9 a 10 cenas, 120-145 palavras no total")
     legenda: str = Field(description="Legenda do Reel em PT-PT: 1.ª linha gancho, 2-4 linhas com o essencial, pergunta para comentar, "
                                      "convite a seguir @herois_africanos. Sem hashtags.")
@@ -30,7 +33,7 @@ class Episodio(BaseModel):
 
 
 class Correcao(BaseModel):
-    onde: str = Field(description="'cena N' (N a partir de 1), 'legenda' ou 'gancho'")
+    onde: str = Field(description="'cena N' (N a partir de 1), 'titulo' (titulo_ecra), 'legenda' ou 'gancho'")
     texto: str = Field(description="O texto COMPLETO corrigido desse sítio (para 'gancho': 'TÍTULO|subtítulo')")
 
 
@@ -51,7 +54,13 @@ português de Portugal com sotaque cabo-verdiano, para público dos PALOP e da d
 
 GUIÃO (campo cenas):
 - 9 a 10 cenas, 120 a 145 palavras no total (a voz é lenta e solene: ≈75-85 s). NUNCA mais de 145 palavras. Frases curtas, fáceis de dizer em voz alta.
-- Cena 1 = GANCHO forte (o momento mais dramático ou surpreendente), SEM dizer ainda o nome.
+- Cena 1 = GANCHO (decide se a pessoa fica ou passa à frente — tem só 3 segundos): no máximo 18 palavras, SEM dizer ainda o nome.
+  A PRIMEIRA FRASE (máx. 10 palavras) é a afirmação mais chocante, surpreendente ou contraintuitiva da vida do herói, dita
+  logo — NUNCA começar por uma data, por "Era uma vez", "Nasceu" ou contexto. Abre uma pergunta na cabeça de quem vê
+  ("como?", "porquê?") que só se responde mais à frente. Pode falar diretamente com quem vê ("Sabias que…", "Imagina…").
+  Bons exemplos: "Este rei deu tanto ouro que arruinou a economia do Egito." / "Uma mulher enfrentou o exército português
+  durante 40 anos. E nunca se rendeu." / "Prenderam-no 27 anos para o calar. Saiu e tornou-se presidente."
+- titulo_ecra = a ideia da primeira frase, em 3-6 palavras de impacto (aparece em grande no ecrã).
 - Cena 2 = apresenta o herói PELO NOME, com o ano e o lugar de nascimento (ou da origem).
 - Depois: infância/contexto → o que o tornou herói → o momento decisivo → o legado.
 - Penúltima cena: o legado / porque é que importa hoje.
@@ -143,6 +152,9 @@ def aplicar_correcoes(ep: Episodio, gancho: str, correcoes: list[Correcao]) -> s
             if 0 <= i < len(ep.cenas) - 1 and c.texto.strip():
                 print(f"[corrigir] cena {i + 1}: {ep.cenas[i].texto!r} → {c.texto!r}")
                 ep.cenas[i].texto = c.texto.strip()
+        elif onde.startswith("titulo") and c.texto.strip():
+            print(f"[corrigir] titulo_ecra: {c.texto!r}")
+            ep.titulo_ecra = c.texto.strip().upper()[:48]
         elif onde.startswith("legenda") and c.texto.strip():
             print("[corrigir] legenda")
             ep.legenda = c.texto.strip()

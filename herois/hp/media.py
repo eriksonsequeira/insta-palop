@@ -196,6 +196,10 @@ def render(pasta: Path, ep: dict, tempos: list[list[dict]], out_mp4: Path) -> No
     run(["ffmpeg", "-v", "error", "-y", "-i", mus, "-t", "120", "-af", "loudnorm=I=-20:TP=-2,afade=t=in:d=1.5",
          "-b:a", "192k", pub / "musica.mp3"])
     shutil.copy(HERE / "assets" / "cta-seguir.mp3", pub / "cta.mp3")
+    # impacto grave na abertura (acompanha a frase de choque no ecrã)
+    run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i",
+         "aevalsrc=0.9*sin(2*PI*(38+70*exp(-9*t))*t)*exp(-3.2*t)+0.25*(random(0)-0.5)*exp(-30*t):s=48000:d=1.4",
+         "-af", "lowpass=f=900,afade=t=out:st=1.1:d=0.3", "-b:a", "192k", pub / "impacto.mp3"])
     cenas, t = [], 0
     n = len(ep["cenas"])
     for i, c in enumerate(ep["cenas"]):
@@ -211,6 +215,7 @@ def render(pasta: Path, ep: dict, tempos: list[list[dict]], out_mp4: Path) -> No
         t += d
     props = {"heroi": ep["heroi"], "datas": ep["datas"], "paises": ep["paises"], "episodio": ep["numero"],
              "serie": "Heróis de África", "conta": "@herois_africanos", "proximo": ep.get("proximo", ""),
+             "abertura": (ep.get("titulo_ecra") or "").upper(), "impacto": "ep/impacto.mp3",
              "cta": "ep/cta.mp3", "musica": "ep/musica.mp3", "cenas": cenas}
     (STUDIO / "public" / "props.json").write_text(json.dumps(props, ensure_ascii=False))
     raw = pasta / "raw.mp4"
