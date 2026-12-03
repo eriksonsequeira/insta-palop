@@ -1,107 +1,119 @@
 1
-00:00:00,000 --> 00:00:06,640
-Em 1324, uma caravana imensa atravessou o
+00:00:00,000 --> 00:00:03,940
+Este rei gastou tanto ouro que o
 
 2
-00:00:06,640 --> 00:00:07,440
-Saara.
+00:00:03,940 --> 00:00:05,280
+ouro perdeu valor.
 
 3
-00:00:07,500 --> 00:00:10,760
-À frente, um rei coberto de ouro.
+00:00:05,900 --> 00:00:08,760
+Aconteceu no Cairo, há 700 anos.
 
 4
-00:00:11,720 --> 00:00:14,600
-Era Mansa Musa, nascido por volta de
+00:00:08,760 --> 00:00:11,620
+Chamava-se Mansa Musa.
 
 5
-00:00:14,600 --> 00:00:17,720
-1280, no Império do Mali.
+00:00:11,960 --> 00:00:15,220
+Nasceu por volta de 1280, numa família
 
 6
-00:00:18,980 --> 00:00:21,540
-O Mali dominava o comércio de ouro
+00:00:15,220 --> 00:00:16,900
+real do Império do Mali.
 
 7
-00:00:21,540 --> 00:00:22,340
-e sal.
+00:00:18,320 --> 00:00:21,740
+Por volta de 1312, tornou-se mansa, o
 
 8
-00:00:22,560 --> 00:00:25,520
-Musa vinha da família de Sundiata, o
+00:00:21,740 --> 00:00:22,460
+rei.
 
 9
-00:00:25,520 --> 00:00:26,320
-fundador.
+00:00:22,460 --> 00:00:25,080
+O império ia do Atlântico ao Sahel.
 
 10
-00:00:26,900 --> 00:00:30,860
-No início do século XIV, tornou-se mansa,
+00:00:25,960 --> 00:00:28,540
+Era uma das terras mais ricas do
 
 11
-00:00:30,860 --> 00:00:33,160
-o imperador do Mali.
+00:00:28,540 --> 00:00:29,340
+mundo.
 
 12
-00:00:33,740 --> 00:00:36,800
-Partiu em peregrinação a Meca, com milhares
+00:00:30,520 --> 00:00:34,200
+Em 1324, partiu em peregrinação a Meca.
 
 13
-00:00:36,800 --> 00:00:40,000
-de pessoas e camelos carregados de ouro.
+00:00:34,580 --> 00:00:37,320
+Levou milhares de pessoas e camelos carregados
 
 14
-00:00:40,980 --> 00:00:44,220
-No Cairo, segundo os cronistas, distribuiu tanto
+00:00:37,320 --> 00:00:38,360
+de ouro.
 
 15
-00:00:44,220 --> 00:00:46,340
-ouro que o seu valor no Egito
+00:00:39,340 --> 00:00:42,300
+No Cairo, ofereceu ouro a sábios, pobres
 
 16
-00:00:46,340 --> 00:00:47,680
-caiu durante anos.
+00:00:42,300 --> 00:00:43,300
+e governantes.
 
 17
-00:00:48,680 --> 00:00:51,280
-De volta, mandou erguer a Mesquita de
+00:00:43,780 --> 00:00:45,620
+A fama do Mali chegou até à
 
 18
-00:00:51,280 --> 00:00:54,620
-Djinguereber, em Timbuktu, e chamou sábios e
+00:00:45,620 --> 00:00:46,420
+Europa.
 
 19
-00:00:54,620 --> 00:00:55,420
-juristas.
+00:00:47,620 --> 00:00:50,440
+Nessa altura, Tombuctu e Gao já faziam
 
 20
-00:00:56,380 --> 00:00:58,900
-Timbuktu tornou-se um centro do saber.
+00:00:50,440 --> 00:00:51,500
+parte do império.
 
 21
-00:00:59,800 --> 00:01:03,940
-Em 1375, um atlas europeu desenhou Mansa
+00:00:52,240 --> 00:00:55,660
+Por volta de 1327, mandou erguer a
 
 22
-00:01:03,940 --> 00:01:05,280
-Musa com ouro na mão.
+00:00:55,660 --> 00:00:56,900
+grande mesquita de Djinguereber.
 
 23
-00:01:06,460 --> 00:01:09,240
-Mansa Musa mostrou ao mundo uma África
+00:00:56,900 --> 00:01:01,180
+Tombuctu começou a tornar-se uma cidade de
 
 24
-00:01:09,240 --> 00:01:11,520
-rica em ouro, fé e saber.
+00:01:01,180 --> 00:01:04,180
+sábios e livros, famosa no mundo islâmico.
 
 25
-00:01:12,120 --> 00:01:14,340
-É símbolo de orgulho até hoje.
+00:01:06,100 --> 00:01:08,140
+Ainda hoje, é lembrado como um dos
 
 26
-00:01:15,340 --> 00:01:17,120
-Mansa Musa.
+00:01:08,140 --> 00:01:09,720
+homens mais ricos de sempre.
 
 27
-00:01:17,380 --> 00:01:18,500
+00:01:10,160 --> 00:01:12,000
+Mas o seu maior tesouro foi o
+
+28
+00:01:12,000 --> 00:01:12,800
+saber.
+
+29
+00:01:13,600 --> 00:01:15,640
+Mansa Musa.
+
+30
+00:01:15,960 --> 00:01:16,930
 Herói de África.
