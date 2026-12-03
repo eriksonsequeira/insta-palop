@@ -99,14 +99,49 @@ def ilustrar(prompt: str, personagem: str, out: Path) -> None:
 
 # ---------------------------------------------------------------- voz
 VOZ = os.environ.get("HEROIS_VOZ", "Orus")
-TOM = ("[deep, grave and solemn voice of a historical documentary narrator telling an epic legend, measured pace, "
+TOM = ("[deep, grave and solemn voice of a historical documentary narrator telling an epic legend, SLOW measured pace (about 85 words per minute, never rushed), "
        "dramatic pauses, warm Cape Verdean accent from Praia with Kriolu rhythm; pronounce like African and European "
        "Portuguese, NEVER Brazilian: 'te' and 'de' never become 'tchi' or 'dji', final 's' sounds like 'sh', unstressed "
        "vowels are closed and short, final 'e' almost silent; pause clearly between paragraphs] ")
 TTS_MODELS = ["gemini-2.5-flash-preview-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-pro-preview-tts"]
 
 
+RITMO_MAX = 1.55   # palavras por segundo (a Nzinga, o tom escolhido, ficou em ~1,4)
+RITMO_REFAZER = 1.75
+
+
 def narrar(texto: str, out_wav: Path) -> None:
+    """Narração com o tom escolhido (Orus, solene). O Gemini varia de take para take: se vier apressada, grava outra
+    vez (1x) e fica com a mais lenta; no fim abranda com atempo (mantém o tom de voz) até ao ritmo da série."""
+    palavras = len(texto.split())
+    melhor = None
+    for take in range(2):
+        tmp = out_wav.with_name(f"take{take}.wav")
+        try:
+            _narrar(texto, tmp)
+        except RuntimeError:
+            if melhor:
+                break
+            raise
+        ritmo = palavras / dur(tmp)
+        print(f"[voz] take {take + 1}: {ritmo:.2f} palavras/s")
+        if not melhor or ritmo < melhor[0]:
+            melhor = (ritmo, tmp)
+        if ritmo <= RITMO_REFAZER:
+            break
+    ritmo, tmp = melhor
+    if ritmo > RITMO_MAX:
+        f = max(RITMO_MAX / ritmo, 0.78)
+        print(f"[voz] a abrandar x{f:.2f}")
+        run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af", f"atempo={f:.3f}", "-ar", "48000", out_wav])
+    else:
+        shutil.copy(tmp, out_wav)
+    for x in out_wav.parent.glob("take*.wav"):
+        x.unlink()
+    print(f"[voz] final {dur(out_wav):.1f} s ({palavras / dur(out_wav):.2f} palavras/s)")
+
+
+def _narrar(texto: str, out_wav: Path) -> None:
     key = os.environ["GEMINI_API_KEY"]
     last = ""
     for model in TTS_MODELS:
@@ -196,10 +231,6 @@ def render(pasta: Path, ep: dict, tempos: list[list[dict]], out_mp4: Path) -> No
     run(["ffmpeg", "-v", "error", "-y", "-i", mus, "-t", "120", "-af", "loudnorm=I=-20:TP=-2,afade=t=in:d=1.5",
          "-b:a", "192k", pub / "musica.mp3"])
     shutil.copy(HERE / "assets" / "cta-seguir.mp3", pub / "cta.mp3")
-    # impacto grave na abertura (acompanha a frase de choque no ecrã)
-    run(["ffmpeg", "-v", "error", "-y", "-f", "lavfi", "-i",
-         "aevalsrc=0.9*sin(2*PI*(38+70*exp(-9*t))*t)*exp(-3.2*t)+0.25*(random(0)-0.5)*exp(-30*t):s=48000:d=1.4",
-         "-af", "lowpass=f=900,afade=t=out:st=1.1:d=0.3", "-b:a", "192k", pub / "impacto.mp3"])
     cenas, t = [], 0
     n = len(ep["cenas"])
     for i, c in enumerate(ep["cenas"]):
@@ -215,7 +246,7 @@ def render(pasta: Path, ep: dict, tempos: list[list[dict]], out_mp4: Path) -> No
         t += d
     props = {"heroi": ep["heroi"], "datas": ep["datas"], "paises": ep["paises"], "episodio": ep["numero"],
              "serie": "Heróis de África", "conta": "@herois_africanos", "proximo": ep.get("proximo", ""),
-             "abertura": (ep.get("titulo_ecra") or "").upper(), "impacto": "ep/impacto.mp3",
+             "abertura": (ep.get("titulo_ecra") or "").upper(),
              "cta": "ep/cta.mp3", "musica": "ep/musica.mp3", "cenas": cenas}
     (STUDIO / "public" / "props.json").write_text(json.dumps(props, ensure_ascii=False))
     raw = pasta / "raw.mp4"
