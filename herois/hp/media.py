@@ -86,8 +86,16 @@ def _gemini_img(prompt: str, out: Path) -> bool:
     return False
 
 
+ISLAMICO = re.compile(r"mosque|minaret|islam|muslim|cairo|mecca|medina|timbuktu|djenn|djinguereber|sankore|hajj|pilgrimage|"
+                      r"kilwa|zanzibar|swahili|sultan|caliph|mamluk", re.I)
+
+
 def prompt_final(prompt: str, personagem: str) -> str:
-    return prompt.replace("HERO", f"the hero ({personagem})") + ". " + ESTILO
+    extra = ""
+    if ISLAMICO.search(prompt):  # o gerador tende a pôr cruzes em cúpulas (Mansa Musa foi rejeitado 2x por isso)
+        extra = (" All domes and minarets are Islamic, topped with golden crescent finials; absolutely no crosses, "
+                 "no churches, no Christian symbols anywhere.")
+    return prompt.replace("HERO", f"the hero ({personagem})") + "." + extra + " " + ESTILO
 
 
 def ilustrar(prompt: str, personagem: str, out: Path) -> None:
