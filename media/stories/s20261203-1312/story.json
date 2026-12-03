@@ -1,0 +1,15 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Usar o Claude por voz no Apple Watch (app nova, grátis em todos os planos, atalho no mostrador)",
+  "titulo": "Tens Apple Watch? Já podes falar com o Claude no pulso",
+  "texto": "Atualiza a app Claude no iPhone (precisas de watchOS 26). Põe o atalho no mostrador: um toque e falas por voz. Grátis em todos os planos. Lê a tua agenda, mas não a altera.",
+  "destaque": "Grátis",
+  "fonte_nome": "MacRumors",
+  "convite_seguir": "Olha para o pulso: está na hora de seguir @erikson_sequeira.",
+  "fontes": [
+    "https://www.macrumors.com/2026/12/01/claude-app-apple-watch/",
+    "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/",
+    "https://www.macobserver.com/news/anthropic-launches-claude-app-for-apple-watch-with-voice-conversations/"
+  ]
+}
