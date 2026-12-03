@@ -1,0 +1,83 @@
+{
+ "heroi": "Eduardo Mondlane",
+ "datas": "1920 – 1969",
+ "paises": "Moçambique",
+ "personagem": "Black African man in his mid-40s, dark brown skin, short closely cropped black hair with a slightly receding hairline, round friendly face, warm intelligent eyes, broad gentle smile, clean-shaven, medium build; wears a 1960s light grey or beige safari-style suit (bush jacket with short collar and four front pockets) over a white shirt, sometimes a dark suit and thin tie; calm, dignified, scholarly posture",
+ "cenas": [
+  {
+   "texto": "Dar es Salaam, 1969. Um livro embrulhado chega às mãos do homem que uniu Moçambique pela liberdade.",
+   "ano": "1969",
+   "prompt": "HERO standing tall in a sunlit 1960s study in Dar es Salaam, holding a small parcel wrapped in brown paper and string, looking at it with a calm, serious, thoughtful expression; warm tropical light through wooden shutters, palm leaves visible outside, dramatic cinematic lighting, hero centered in the upper two-thirds, empty lower third"
+  },
+  {
+   "texto": "Chamava-se Eduardo Mondlane. Nasceu em 1920, em Nwadjahane, na província de Gaza.",
+   "ano": "1920",
+   "prompt": "Wide view of a peaceful rural village in southern Mozambique around 1920: round huts with thatched roofs, tall cashew and mango trees, red earth, Black African villagers with dark brown skin in colourful capulana cloths going about daily life, golden morning light, open sky in the lower third"
+  },
+  {
+   "texto": "Filho de um chefe tsonga, passou a infância a guardar gado. Só por volta dos doze anos foi à escola.",
+   "ano": null,
+   "prompt": "A Black African boy around 10 years old, dark brown skin, short black hair, wearing a simple cloth shirt and shorts, holding a herding stick and walking proudly beside a small herd of cattle across golden savanna grassland in southern Mozambique at sunset, acacia trees on the horizon, free space at the bottom"
+  },
+  {
+   "texto": "Estudou na África do Sul, mas em 1949 o regime do apartheid expulsou-o do país.",
+   "ano": "1949",
+   "prompt": "A young Black African man in his late twenties, dark brown skin, short black hair, round face, wearing a 1940s jacket and tie, standing with head held high and a firm gaze outside a stone university building in Johannesburg, holding his notebooks, determined expression, overcast dramatic sky, empty lower third"
+  },
+  {
+   "texto": "Em Lisboa, a polícia vigiava-o. Partiu para os Estados Unidos e tornou-se doutor em sociologia.",
+   "ano": null,
+   "prompt": "HERO in a 1950s American university graduation scene, wearing a black academic gown and cap, standing proudly on campus steps among autumn trees and red-brick buildings, smiling with quiet pride, other graduates in gowns in the background, warm light, free space at the bottom"
+  },
+  {
+   "texto": "Trabalhou nas Nações Unidas e foi professor. Mas trocou o conforto pela luta do seu povo.",
+   "ano": null,
+   "prompt": "HERO in a dark suit and thin tie standing by a tall window of a modern 1960s New York office, looking out thoughtfully toward the horizon, Manhattan skyline outside, a distant warm sunrise glowing as if calling him home to Africa, contemplative mood, empty lower third"
+  },
+  {
+   "texto": "Em 1962, na Tanzânia, uniu os movimentos de libertação e fundou a FRELIMO. Foi o seu primeiro presidente.",
+   "ano": "1962",
+   "prompt": "HERO in a light safari suit standing at the head of a long wooden table in a simple 1960s meeting hall in Dar es Salaam, arms open in a gesture of unity, surrounded by Black African men and women with dark brown skin in 1960s clothing listening attentively and joining hands, hopeful atmosphere, ceiling fans, warm light"
+  },
+  {
+   "texto": "A 3 de fevereiro de 1969, um livro-bomba matou-o. Mas o sonho não caiu.",
+   "ano": "1969",
+   "prompt": "An empty wooden desk by an open window at dusk in Dar es Salaam, a pair of reading glasses resting beside a candle with its flame still burning bright, soft golden light streaming in, a solemn and hopeful mood, no people, free space at the bottom"
+  },
+  {
+   "texto": "Em 1975, Moçambique tornou-se independente. Hoje, a maior universidade do país tem o seu nome.",
+   "ano": "1975",
+   "prompt": "Joyful crowd of Black African people with dark brown skin, men, women and children in colourful capulanas and 1970s clothing, celebrating independence in a sunny square in Maputo, arms raised, smiling, dancing, fireworks in a blue evening sky, then a modern university campus with students in the distance, festive light, no flags, empty lower third"
+  },
+  {
+   "texto": "Eduardo Mondlane. Herói de África.",
+   "ano": null,
+   "prompt": "Heroic portrait of HERO standing on a hill at golden sunrise overlooking the green landscape and coast of Mozambique, gentle confident smile, wind moving the grass, glowing sky, epic and dignified, hero in the upper two-thirds, open space at the bottom"
+  }
+ ],
+ "legenda": "Trocou uma carreira nas Nações Unidas pela liberdade do seu povo. 🇲🇿\nEduardo Mondlane guardou gado na infância, foi expulso da África do Sul pelo apartheid e tornou-se doutor nos Estados Unidos.\nEm 1962 uniu os movimentos de libertação e fundou a FRELIMO. Foi morto em 1969, mas Moçambique ficou independente seis anos depois.\nHoje, a maior universidade do país tem o seu nome.\nConhecias a história do \"arquiteto da unidade nacional\"? Conta-nos nos comentários 👇\nSegue @herois_africanos para conheceres mais heróis de África.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "EduardoMondlane",
+  "Mocambique",
+  "HistoriaAfricana",
+  "PALOP",
+  "Independencia",
+  "Lusofonia",
+  "OrgulhoAfricano"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Eduardo_Mondlane",
+  "https://www.britannica.com/biography/Eduardo-Mondlane",
+  "https://www.sahistory.org.za/people/eduardo-mondlane",
+  "https://dacb.org/stories/mozambique/mondlane-eduardo/",
+  "https://blackpast.org/gah/mondlane-eduardo-chivambo-1920-1969",
+  "https://www.sahistory.org.za/node/96947",
+  "https://en.wikipedia.org/wiki/Eduardo_Mondlane_University",
+  "https://www.infopedia.pt/$eduardo-mondlane"
+ ],
+ "numero": 4,
+ "fila": "Eduardo Mondlane",
+ "proximo": "A GUARDIÃ DO BANCO DE OURO|que liderou um exército contra os britânicos",
+ "thumb_ms": 101500
+}
