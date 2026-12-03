@@ -1,119 +1,119 @@
 1
-00:00:00,000 --> 00:00:03,940
-Este rei gastou tanto ouro que o
+00:00:00,000 --> 00:00:05,020
+Conta-se que um rei deu tanto ouro
 
 2
-00:00:03,940 --> 00:00:05,280
-ouro perdeu valor.
+00:00:05,020 --> 00:00:08,420
+que o ouro perdeu valor no Egito
 
 3
-00:00:05,900 --> 00:00:08,760
-Aconteceu no Cairo, há 700 anos.
+00:00:08,420 --> 00:00:10,180
+durante anos.
 
 4
-00:00:08,760 --> 00:00:11,620
+00:00:10,180 --> 00:00:15,280
 Chamava-se Mansa Musa.
 
 5
-00:00:11,960 --> 00:00:15,220
-Nasceu por volta de 1280, numa família
+00:00:15,800 --> 00:00:20,720
+Nasceu por volta de 1280, no Império
 
 6
-00:00:15,220 --> 00:00:16,900
-real do Império do Mali.
+00:00:20,720 --> 00:00:21,740
+do Mali.
 
 7
-00:00:18,320 --> 00:00:21,740
-Por volta de 1312, tornou-se mansa, o
+00:00:23,060 --> 00:00:26,580
+Vinha da família de Sundiata Keita, o
 
 8
-00:00:21,740 --> 00:00:22,460
-rei.
+00:00:26,580 --> 00:00:28,080
+fundador do império.
 
 9
-00:00:22,460 --> 00:00:25,080
-O império ia do Atlântico ao Sahel.
+00:00:29,080 --> 00:00:34,340
+Por volta de 1312, tornou-se mansa, que
 
 10
-00:00:25,960 --> 00:00:28,540
-Era uma das terras mais ricas do
+00:00:34,340 --> 00:00:36,000
+quer dizer rei.
 
 11
-00:00:28,540 --> 00:00:29,340
-mundo.
+00:00:36,480 --> 00:00:40,040
+O seu império ia do oceano Atlântico
 
 12
-00:00:30,520 --> 00:00:34,200
-Em 1324, partiu em peregrinação a Meca.
+00:00:40,040 --> 00:00:42,100
+até além do rio Níger.
 
 13
-00:00:34,580 --> 00:00:37,320
-Levou milhares de pessoas e camelos carregados
+00:00:44,120 --> 00:00:48,760
+Em 1324, partiu em peregrinação a Meca.
 
 14
-00:00:37,320 --> 00:00:38,360
-de ouro.
+00:00:49,540 --> 00:00:52,780
+As crónicas falam de milhares de pessoas
 
 15
-00:00:39,340 --> 00:00:42,300
-No Cairo, ofereceu ouro a sábios, pobres
+00:00:52,780 --> 00:00:55,840
+e de camelos carregados de ouro.
 
 16
-00:00:42,300 --> 00:00:43,300
-e governantes.
+00:00:56,560 --> 00:01:00,080
+No Cairo, deu ouro aos pobres e
 
 17
-00:00:43,780 --> 00:00:45,620
-A fama do Mali chegou até à
+00:01:00,080 --> 00:01:01,280
+aos governantes.
 
 18
-00:00:45,620 --> 00:00:46,420
-Europa.
+00:01:01,940 --> 00:01:04,400
+A fama do Mali chegou ao mundo
 
 19
-00:00:47,620 --> 00:00:50,440
-Nessa altura, Tombuctu e Gao já faziam
+00:01:04,400 --> 00:01:06,340
+islâmico e à Europa.
 
 20
-00:00:50,440 --> 00:00:51,500
-parte do império.
+00:01:07,740 --> 00:01:11,080
+No regresso, trouxe sábios e arquitetos.
 
 21
-00:00:52,240 --> 00:00:55,660
+00:01:12,300 --> 00:01:16,220
 Por volta de 1327, mandou erguer a
 
 22
-00:00:55,660 --> 00:00:56,900
-grande mesquita de Djinguereber.
+00:01:16,220 --> 00:01:18,920
+mesquita de Djinguereber, em Tombuctu.
 
 23
-00:00:56,900 --> 00:01:01,180
-Tombuctu começou a tornar-se uma cidade de
+00:01:20,100 --> 00:01:23,920
+Com o tempo, Tombuctu tornou-se um grande
 
 24
-00:01:01,180 --> 00:01:04,180
-sábios e livros, famosa no mundo islâmico.
+00:01:23,920 --> 00:01:27,190
+centro de saber, com escolas e bibliotecas.
 
 25
-00:01:06,100 --> 00:01:08,140
-Ainda hoje, é lembrado como um dos
+00:01:28,880 --> 00:01:33,720
+Em 1375, um mapa europeu desenhou-o com
 
 26
-00:01:08,140 --> 00:01:09,720
-homens mais ricos de sempre.
+00:01:33,720 --> 00:01:34,980
+ouro na mão.
 
 27
-00:01:10,160 --> 00:01:12,000
-Mas o seu maior tesouro foi o
+00:01:35,600 --> 00:01:39,080
+Mansa Musa mostrou ao mundo a grandeza
 
 28
-00:01:12,000 --> 00:01:12,800
-saber.
+00:01:39,080 --> 00:01:39,880
+de África.
 
 29
-00:01:13,600 --> 00:01:15,640
+00:01:41,160 --> 00:01:42,820
 Mansa Musa.
 
 30
-00:01:15,960 --> 00:01:16,930
+00:01:43,160 --> 00:01:44,460
 Herói de África.
