@@ -69,6 +69,9 @@ ILUSTRAÇÕES (campo prompt de cada cena, em INGLÊS, só o conteúdo, sem estil
 - NUNCA pessoas humilhadas, escravizadas, acorrentadas, ajoelhadas a servir de assento/mobília ou em sofrimento; NUNCA nudez — toda a gente vestida com roupa da época. Em cenas de confronto mostra a DIGNIDADE do herói (de pé, olhar firme), não a humilhação de ninguém.
 - A cena 1 (gancho) é a capa do vídeo: tem de ser a imagem mais forte e mais segura — o herói em destaque, sem figurantes problemáticos.
 - Deixa espaço livre no terço de baixo (legendas).
+- Símbolos religiosos e arquitetura CERTOS para a época e o lugar: mesquitas e minaretes (Cairo, Meca, Tombuctu, Djenné,
+  costa suaíli…) descritos SEMPRE como "Islamic mosque with domes and minarets topped with crescent finials, no crosses".
+  Nunca cruzes em mesquitas nem crescentes em igrejas. Na dúvida, tira as cúpulas do fundo.
 """
 
 
@@ -165,6 +168,8 @@ def rever_imagens(ep: Episodio, pasta) -> RevisaoImagens:
          "- anacronismos gritantes (carros numa cena do séc. XVI, fatos e gravatas modernos, capacetes do séc. XX, etc.);\n"
          "- imagem fotorrealista ou 3D em vez de desenho animado 2D (todas têm de ter o mesmo estilo cartoon);\n"
          "- nudez ou roupa reveladora;\n"
+         "- símbolos religiosos errados: CRUZES em cúpulas/minaretes de mesquitas (ou crescentes em igrejas), templos de "
+         "outra religião — verifica com ATENÇÃO o topo de TODAS as cúpulas e torres, mesmo pequenas e ao fundo;\n"
          "- pessoas humilhadas, escravizadas, acorrentadas, a servir de assento/mobília ou ajoelhadas em submissão.\n"
          "Pequenas imperfeições NÃO contam.\n\nIMAGENS E O QUE DEVIAM MOSTRAR:\n" + lista)
     return _claude(p, RevisaoImagens, tools="Read", timeout=900)
