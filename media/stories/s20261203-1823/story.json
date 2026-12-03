@@ -1,0 +1,15 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Gemini substitui os Gems por skills: recriar o Gem em Personalizar > Skills e chamá-lo com / no chat",
+  "titulo": "Gemini: os teus Gems vão desaparecer. Passa-os já a skills",
+  "texto": "Em Personalizar > Skills > Criar, copia o nome e as instruções do teu Gem. Depois, em qualquer chat, escreve / e o nome da skill. Áudio e vídeo não passam: guarda-os.",
+  "destaque": "/ + nome",
+  "fonte_nome": "Google",
+  "convite_seguir": "Escreve / para chamar uma skill. Para chamar mais dicas, basta seguir @erikson_sequeira.",
+  "fontes": [
+    "https://support.google.com/gemini/answer/18560919?hl=en",
+    "https://blog.google/products-and-platforms/products/gemini/automate-tasks-with-skills/",
+    "https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html"
+  ]
+}

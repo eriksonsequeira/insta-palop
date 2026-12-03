@@ -354,6 +354,14 @@
       "pilar": "ia",
       "tema": "Pergunta aos seguidores: já desistiram de um restaurante ou loja por falta de resposta ou presença online",
       "status": "publicado"
+    },
+    {
+      "id": "s20261203-1823",
+      "created": "2026-12-03T18:23+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Gemini substitui os Gems por skills: recriar o Gem em Personalizar > Skills e chamá-lo com / no chat",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -380,6 +388,7 @@
     "Este Story não está em loop. As dicas estão: segue @erikson_sequeira.",
     "Em mais de 70 línguas, «seguir» leva sempre ao mesmo sítio: @erikson_sequeira.",
     "O Dots trabalha entre conversas. Nós trabalhamos entre posts: segue @erikson_sequeira.",
-    "Olha para o pulso: está na hora de seguir @erikson_sequeira."
+    "Olha para o pulso: está na hora de seguir @erikson_sequeira.",
+    "Escreve / para chamar uma skill. Para chamar mais dicas, basta seguir @erikson_sequeira."
   ]
 }
