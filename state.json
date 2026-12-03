@@ -321,6 +321,14 @@
       "pilar": "ia",
       "tema": "Pergunta aos seguidores: que negócio do bairro ajudariam primeiro com IA",
       "status": "publicado"
+    },
+    {
+      "id": "s20261203-0936",
+      "created": "2026-12-03T09:36+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Agente Dots do ChatGPT chega ao plano Plus: dar-lhe um objetivo, limites e acompanhar tarefas",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -345,6 +353,7 @@
     "Instrução personalizada para ti: segue @erikson_sequeira e não percas a próxima.",
     "A IA vigia os preços. Tu só vigias o feed: segue @erikson_sequeira.",
     "Este Story não está em loop. As dicas estão: segue @erikson_sequeira.",
-    "Em mais de 70 línguas, «seguir» leva sempre ao mesmo sítio: @erikson_sequeira."
+    "Em mais de 70 línguas, «seguir» leva sempre ao mesmo sítio: @erikson_sequeira.",
+    "O Dots trabalha entre conversas. Nós trabalhamos entre posts: segue @erikson_sequeira."
   ]
 }

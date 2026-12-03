@@ -1,0 +1,15 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Agente Dots do ChatGPT chega ao plano Plus: dar-lhe um objetivo, limites e acompanhar tarefas",
+  "titulo": "ChatGPT Plus: o agente Dots já pode trabalhar por ti",
+  "texto": "Dá-lhe um objetivo e define o que pode fazer sozinho (ex.: vigiar uma página e avisar-te). Toca no perfil do Dot para rever ou apagar tarefas. Chega ao Plus aos poucos.",
+  "destaque": "Dots",
+  "fonte_nome": "TechCrunch",
+  "convite_seguir": "O Dots trabalha entre conversas. Nós trabalhamos entre posts: segue @erikson_sequeira.",
+  "fontes": [
+    "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+    "https://9to5mac.com/2026/12/02/openai-just-made-chatgpt-dots-way-more-affordable-while-vastly-expanding-availability/",
+    "https://www.macrumors.com/2026/12/02/chatgpt-redesigned-iphone-duo-expands-dots/"
+  ]
+}
