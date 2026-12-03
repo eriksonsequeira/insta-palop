@@ -1,0 +1,115 @@
+{
+  "id": "20261203-1159",
+  "pilar": "ia",
+  "formato": "v2-prompts",
+  "tema": "5 prompts de IA prontos a copiar para vender e atender clientes no WhatsApp (pequenos negócios)",
+  "legenda": "Prompts de IA para vender no WhatsApp: 5 pedidos prontos a copiar para o teu pequeno negócio.\n\nNo último vídeo falei das lojas do bairro que não aparecem na internet. Mas há um sítio onde quase todas já estão: o WhatsApp. É lá que o cliente pergunta o preço, pede desconto e desaparece.\n\nA inteligência artificial não substitui a tua conversa com o cliente. Ajuda-te a responder melhor e mais depressa. Estes prompts funcionam no ChatGPT, no Gemini ou no Claude. Copia, troca o que está entre [ ] e ajusta o resultado à tua maneira de falar.\n\nTrês dicas para tirares mais partido:\n→ Junta à IA as ferramentas que o WhatsApp Business já tem: catálogo de produtos, respostas rápidas, etiquetas para organizar conversas e mensagens de ausência fora do horário.\n→ Quando uma resposta ficar boa, guarda-a como resposta rápida. Passas a usá-la em segundos.\n→ Nunca coles dados pessoais dos clientes (nomes, números, moradas) num assistente de IA. Nas contas, confirma sempre os totais.\n\nPara empreendedores, o ganho está na consistência: responder bem a toda a gente, todos os dias, mesmo nos dias de correria.\n\nQual destas situações te tira mais tempo no teu negócio?\n\nGuarda este post e comenta PROMPTS para receberes mais pedidos prontos para pequenas empresas.\n\nFonte: Google Workspace, WhatsApp Business",
+  "hashtags": [
+    "promptsdeia",
+    "whatsappbusiness",
+    "iaparanegocios",
+    "pequenosnegocios",
+    "chatgptparanegocios"
+  ],
+  "fontes": [
+    "https://workspace.google.com/intl/en_ph/resources/ai/writing-effective-prompts",
+    "https://services.google.com/fh/files/misc/gemini-for-google-workspace-prompting-guide-101.pdf",
+    "https://whatsappbusiness.com/products/business-app-features/",
+    "https://apps.apple.com/us/app/id1386412985"
+  ],
+  "alt_text": "Prompts de IA para vender no WhatsApp: copia e usa — 5 prompts prontos para o teu negócio responder e vender mais",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ],
+  "v2": {
+    "formato": "prompts",
+    "tema": "5 prompts de IA prontos a copiar para vender e atender clientes no WhatsApp (pequenos negócios)",
+    "capa_titulo": "Prompts de IA para vender no WhatsApp: copia e usa",
+    "capa_sub": "5 prompts prontos para o teu negócio responder e vender mais",
+    "slides": [
+      {
+        "tipo": "prompt",
+        "titulo": "Descrever um produto no catálogo",
+        "texto": "Usa no ChatGPT ou Gemini antes de preencheres o catálogo do WhatsApp Business. Troca o tipo de loja, a cidade, o produto e o preço.",
+        "extra": "És copywriter de uma loja de [tipo de loja] em [cidade]. Escreve a descrição do produto [nome], com [características] e preço [preço], para o catálogo do WhatsApp Business. Máx. 3 linhas, tom próximo, termina a convidar a encomendar.",
+        "url": "",
+        "chip": "",
+        "resultado": "\"Vestido em algodão leve, feito para o calor da ilha. Tamanhos S a XL, 2500$. Manda mensagem e reservamos o teu.\"",
+        "icone": "🛍️"
+      },
+      {
+        "tipo": "prompt",
+        "titulo": "Cliente que pediu o preço e sumiu",
+        "texto": "Para quem perguntou o preço e não voltou. Troca o produto, os dias e um motivo real para responder: novidade, stock ou entrega.",
+        "extra": "Um cliente perguntou o preço de [produto] há [número] dias e não voltou a responder. Escreve 2 mensagens curtas de WhatsApp para retomar a conversa, sem pressão, com este motivo real para responder: [novidade/stock limitado/entrega].",
+        "url": "",
+        "chip": "",
+        "resultado": "\"Olá! Chegaram mais 3 unidades do perfume que viu. Quer que guarde uma para si até sexta?\"",
+        "icone": "📩"
+      },
+      {
+        "tipo": "prompt",
+        "titulo": "Responder a quem pede desconto",
+        "texto": "Define antes o teu limite. Troca o negócio, o produto, o preço, a percentagem máxima e o extra que podes oferecer.",
+        "extra": "Tenho um negócio de [tipo]. Um cliente pede desconto em [produto] de [preço]. Não posso baixar mais de [x]%. Escreve 3 respostas educadas para WhatsApp: uma mantém o preço, outra oferece [extra], outra dá o desconto máximo.",
+        "url": "",
+        "chip": "",
+        "resultado": "1) Preço justo, explico porquê. 2) Mantenho o preço e ofereço a entrega. 3) Faço 5% se fechar hoje.",
+        "icone": "🤝"
+      },
+      {
+        "tipo": "prompt",
+        "titulo": "Planear uma semana de Estados",
+        "texto": "Os Estados do WhatsApp são vistos pelos teus contactos. Troca o negócio, a cidade e quem compra. Depois só tiras as fotos.",
+        "extra": "Cria um plano de 7 Estados do WhatsApp para [negócio] em [cidade]. Mistura produto, bastidores, cliente satisfeito e oferta. Para cada dia: ideia de foto ou vídeo e texto de máx. 15 palavras. Público: [quem compra].",
+        "url": "",
+        "chip": "",
+        "resultado": "Seg: foto da montra com luz da manhã. \"Abrimos às 9h. Passa cá antes do trabalho.\" Ter: vídeo a embalar uma encomenda.",
+        "icone": "📱"
+      },
+      {
+        "tipo": "prompt",
+        "titulo": "Fazer as contas da semana",
+        "texto": "Cola as notas do caderno ou do telemóvel. Antes, tira nomes e contactos dos clientes. Confirma sempre os totais à mão.",
+        "extra": "Organiza estas notas de vendas e despesas da semana numa tabela com: data, descrição, entrada, saída. No fim, dá o total de entradas, de saídas, o saldo e os 3 maiores gastos. Notas: [cola aqui as tuas notas]",
+        "url": "",
+        "chip": "",
+        "resultado": "Tabela com 14 linhas. Entradas: 38 000$. Saídas: 21 500$. Saldo: 16 500$. Maior gasto: stock de tecidos.",
+        "icone": "📊"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Persona, tarefa, contexto, formato",
+        "texto": "O guia de prompts da Google divide um bom pedido em 4 partes: quem a IA é, o que faz, o teu contexto e o formato. Não precisas das 4 sempre. Depois, pede ajustes.",
+        "extra": "",
+        "url": "",
+        "chip": "1 min",
+        "resultado": "Respostas prontas a usar, com menos reescrita",
+        "icone": "🧠"
+      }
+    ],
+    "cta_titulo": "Guarda para a próxima conversa com um cliente",
+    "cta_comentario": "PROMPTS",
+    "legenda": "Prompts de IA para vender no WhatsApp: 5 pedidos prontos a copiar para o teu pequeno negócio.\n\nNo último vídeo falei das lojas do bairro que não aparecem na internet. Mas há um sítio onde quase todas já estão: o WhatsApp. É lá que o cliente pergunta o preço, pede desconto e desaparece.\n\nA inteligência artificial não substitui a tua conversa com o cliente. Ajuda-te a responder melhor e mais depressa. Estes prompts funcionam no ChatGPT, no Gemini ou no Claude. Copia, troca o que está entre [ ] e ajusta o resultado à tua maneira de falar.\n\nTrês dicas para tirares mais partido:\n→ Junta à IA as ferramentas que o WhatsApp Business já tem: catálogo de produtos, respostas rápidas, etiquetas para organizar conversas e mensagens de ausência fora do horário.\n→ Quando uma resposta ficar boa, guarda-a como resposta rápida. Passas a usá-la em segundos.\n→ Nunca coles dados pessoais dos clientes (nomes, números, moradas) num assistente de IA. Nas contas, confirma sempre os totais.\n\nPara empreendedores, o ganho está na consistência: responder bem a toda a gente, todos os dias, mesmo nos dias de correria.\n\nQual destas situações te tira mais tempo no teu negócio?\n\nGuarda este post e comenta PROMPTS para receberes mais pedidos prontos para pequenas empresas.\n\nFonte: Google Workspace, WhatsApp Business",
+    "hashtags": [
+      "promptsdeia",
+      "whatsappbusiness",
+      "iaparanegocios",
+      "pequenosnegocios",
+      "chatgptparanegocios"
+    ],
+    "fontes": [
+      "https://workspace.google.com/intl/en_ph/resources/ai/writing-effective-prompts",
+      "https://services.google.com/fh/files/misc/gemini-for-google-workspace-prompting-guide-101.pdf",
+      "https://whatsappbusiness.com/products/business-app-features/",
+      "https://apps.apple.com/us/app/id1386412985"
+    ]
+  }
+}
