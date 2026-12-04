@@ -402,6 +402,14 @@
       "pilar": "ia",
       "tema": "Treinar um pitch de vendas por voz com o Gemini Live (novo modelo Gemini 4 Live, 3x mais rápido)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261204-2153",
+      "created": "2026-12-04T21:53+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Dica complementar ao vídeo dos assistentes para restaurantes: passar alergias e reclamações a uma pessoa",
+      "status": "rascunho"
     }
   ],
   "convites": [
