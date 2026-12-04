@@ -2,65 +2,66 @@
  "heroi": "Eduardo Mondlane",
  "datas": "1920 – 1969",
  "paises": "Moçambique",
- "personagem": "Black African man, dark brown skin, about 45 years old, tall and broad-shouldered, round friendly face, clean-shaven, short closely cropped black hair with a slightly high forehead, warm confident smile and intelligent calm eyes; wears a 1960s dark grey suit with white shirt and slim dark tie, or in the field a light khaki short-sleeved safari shirt; dignified, scholarly and determined bearing",
- "titulo_ecra": "DEIXOU A ONU PELA LIBERDADE",
+ "personagem": "Eduardo Mondlane, Mozambican man in his early 40s, Black African, dark brown skin, tall and slender, oval face with high forehead, short close-cropped black hair with slightly receding hairline, clean-shaven, warm broad smile and calm intelligent eyes, wearing a 1960s dark grey suit with white shirt and slim dark tie, or in field scenes a light khaki short-sleeved safari shirt and trousers",
+ "titulo_ecra": "LARGOU A ONU PELA LIBERDADE",
  "cenas": [
   {
-   "texto": "Largou um emprego na ONU para libertar o seu país. E pagou com a vida.",
+   "texto": "Tinha um doutoramento e um emprego na ONU. Largou tudo para libertar o seu povo.",
    "ano": null,
-   "prompt": "Cinematic portrait of HERO standing tall in a 1960s suit at the top of wide modern office building steps in New York, turning away from the building toward a glowing golden African sunrise horizon, wind in the air, determined gaze, heroic low angle, empty space in the lower third"
+   "prompt": "HERO standing tall and confident on the steps of a grand modernist 1960s international headquarters building in New York, turning away from it toward the viewer with a determined look, golden sunset light behind him, wind moving his tie, heroic low-angle shot, empty space in the lower third"
   },
   {
-   "texto": "Chamava-se Eduardo Chivambo Mondlane. Nasceu em 1920, em Nwadjahane, na província de Gaza, Moçambique.",
+   "texto": "Chamava-se Eduardo Mondlane. Nasceu em 1920, em Nwadjahane, na província de Gaza, Moçambique.",
    "ano": "1920",
-   "prompt": "Small rural village in southern Mozambique in 1920, round huts with thatched roofs, cashew and baobab trees, Black African families with dark brown skin in colourful capulana cloth going about daily life, warm morning light, wide peaceful landscape, open space in the lower third"
+   "prompt": "Wide view of a small village of round thatched huts in southern Mozambique in the 1920s, red earth, baobab and palm trees, Black African villagers with dark brown skin in colourful capulana cloths going about daily life, warm morning light, open sky, calm foreground in the lower third"
   },
   {
-   "texto": "Filho de um chefe tsonga, foi pastor até aos doze anos. Só depois entrou na escola.",
+   "texto": "Filho de um chefe tsonga, guardou gado até aos doze anos. Depois, estudou numa escola de missão suíça.",
    "ano": null,
-   "prompt": "A young Black African boy, about 11 years old, dark brown skin, short hair, simple cloth shirt and shorts, herding cattle with a long stick across golden savanna grassland in southern Mozambique, looking curiously toward a distant small mission school building, sunset light, space in the lower third"
+   "prompt": "A young Black African boy, about 10 years old, dark brown skin, short hair, wearing a simple cloth shirt and shorts, holding a herding stick and watching over a small herd of cattle on golden savannah grass in southern Mozambique, a small white mission school building visible in the distance, soft afternoon light, open foreground in the lower third"
   },
   {
-   "texto": "Estudava na África do Sul, mas em 1949 o regime do apartheid obrigou-o a deixar o país.",
+   "texto": "Foi para a África do Sul estudar. Em 1949, o regime do apartheid expulsou-o do país.",
    "ano": "1949",
-   "prompt": "HERO as a young man in his late twenties in a 1940s jacket, standing upright with dignity outside a stone university building in Johannesburg, holding a closed suitcase, firm calm gaze, overcast sky, students in the distant background, open space in the lower third"
+   "prompt": "HERO as a young man in his late 20s, wearing a 1940s jacket and carrying a few blank-covered books, standing with dignity and a firm gaze outside the closed iron gates of a stone university building in Johannesburg, grey overcast sky, sense of injustice but unbroken resolve, empty space in the lower third"
   },
   {
-   "texto": "Não desistiu. Passou por Lisboa e chegou aos Estados Unidos. Em 1960, tornou-se doutor.",
+   "texto": "Não desistiu. Passou por Lisboa e chegou aos Estados Unidos. Em 1960 era doutor.",
    "ano": "1960",
-   "prompt": "HERO in his late thirties wearing an academic graduation gown and cap, smiling proudly on the lawn of an American university campus with brick buildings and autumn trees, holding a rolled diploma tied with ribbon, bright light, space in the lower third"
+   "prompt": "HERO in a black academic graduation gown and cap, smiling proudly while holding a rolled diploma tied with a ribbon, on the green lawn of an American university campus with ivy-covered brick buildings, autumn trees, bright daylight, empty space in the lower third"
   },
   {
-   "texto": "Trabalhou na ONU. Mas o seu povo continuava sem liberdade.",
+   "texto": "Trabalhou nas Nações Unidas. Mas Moçambique continuava sob domínio colonial português.",
    "ano": null,
-   "prompt": "HERO in a 1960s suit standing at a large window of a modern New York office at dusk, looking out thoughtfully, in the window reflection a faint dreamlike image of Mozambican villages and Black African people with dark brown skin, contemplative mood, space in the lower third"
+   "prompt": "HERO in a suit sitting at a desk in a 1950s office with large windows overlooking a city skyline, looking thoughtfully at a framed photograph of a Mozambican village landscape, papers without readable text on the desk, pensive mood, soft window light, empty space in the lower third"
   },
   {
-   "texto": "Em 1962, em Dar es Salaam, uniu os movimentos moçambicanos na FRELIMO. Foi o seu primeiro presidente.",
+   "texto": "Em 1961 deixou a ONU. No ano seguinte, em Dar es Salaam, uniu os movimentos e foi eleito presidente da FRELIMO.",
    "ano": "1962",
-   "prompt": "HERO standing at the head of a long wooden table in a simple meeting hall in Dar es Salaam in 1962, warmly shaking hands with other Black African men with dark brown skin in shirts and suits, everyone smiling, sense of unity and hope, ceiling fans, tropical light through windows, space in the lower third"
+   "prompt": "HERO standing at the front of a modest 1960s meeting hall in Dar es Salaam, speaking passionately with an open raised hand, a crowd of Black African men and women with dark brown skin in 1960s clothing applauding and smiling, ceiling fans, warm tropical light through windows, hopeful atmosphere, empty space in the lower third"
   },
   {
-   "texto": "Em 1969, uma bomba escondida num livro tirou-lhe a vida. Mas a luta continuou.",
-   "ano": "1969",
-   "prompt": "A quiet empty wooden desk by an open window in Dar es Salaam at dusk, an empty chair, a pair of reading glasses resting beside a single lit candle, soft melancholic golden light, through the window a distant crowd of Black African people with dark brown skin walking forward together with determination, space in the lower third"
+   "texto": "Em 1964 começou a luta pela independência. Em 1969, foi assassinado. Tinha quarenta e oito anos.",
+   "ano": "1964",
+   "prompt": "HERO in a light khaki safari shirt standing on a hilltop at dusk overlooking the green forests and hills of northern Mozambique, gazing at the horizon with calm determination, dramatic orange and purple sky, a single silhouette symbolizing sacrifice, no weapons, empty space in the lower third"
   },
   {
-   "texto": "Em 1975, Moçambique tornou-se independente. Ele é lembrado como o Arquiteto da Unidade Nacional.",
+   "texto": "Seis anos depois, Moçambique era livre. Hoje, a mais antiga universidade do país tem o seu nome.",
    "ano": "1975",
-   "prompt": "Joyful crowd of Black African people with dark brown skin celebrating independence in Mozambique in 1975, dancing and raising their arms under a bright sky, fireworks, and in the sky a large luminous gentle portrait of HERO smiling over them, festive warm colours, space in the lower third"
+   "prompt": "Joyful crowd of Black African people with dark brown skin in 1970s clothing and colourful capulanas celebrating independence in a sunny Maputo square, dancing and raising their hands, then in the background a modern university campus with young Black African students with dark brown skin walking with notebooks, bright optimistic light, empty space in the lower third"
   },
   {
    "texto": "Eduardo Mondlane. Herói de África.",
    "ano": null,
-   "prompt": "Heroic portrait of HERO in a light khaki safari shirt standing on a hill above the Mozambican landscape at golden hour, the Indian Ocean coast and green fields behind him, confident warm smile, glowing rim light, space in the lower third"
+   "prompt": "Heroic portrait of HERO in a dark suit, smiling warmly with dignity, standing before a radiant sunrise over the Indian Ocean coastline of Mozambique with palm trees, golden light rays around him, majestic and proud, empty space in the lower third"
   }
  ],
- "legenda": "Largou um emprego nas Nações Unidas para libertar Moçambique. 🇲🇿\nEduardo Mondlane foi pastor até aos 12 anos, foi obrigado pelo apartheid a deixar a África do Sul e chegou a doutor nos Estados Unidos.\nEm 1962 uniu os movimentos de libertação na FRELIMO e foi o seu primeiro presidente. Foi morto em 1969, mas o sonho dele venceu em 1975.\nHoje a mais antiga universidade de Moçambique tem o seu nome.\nO que sabias sobre Eduardo Mondlane? Conta-nos nos comentários 👇\nSegue @herois_africanos para conheceres mais heróis do nosso continente.",
+ "legenda": "Tinha um doutoramento e um emprego na ONU. Largou tudo pela liberdade de Moçambique. 🇲🇿\nEduardo Mondlane foi pastor de gado em criança, foi expulso da África do Sul pelo regime do apartheid e, mesmo assim, chegou a doutor nos Estados Unidos.\nEm 1962 foi eleito o primeiro presidente da FRELIMO e uniu os moçambicanos na luta pela independência.\nPerdeu a vida em 1969, seis anos antes de ver o seu país livre. Hoje, a mais antiga universidade de Moçambique tem o seu nome.\nJá conhecias a história de Mondlane? Conta-nos nos comentários 👇\nSegue @herois_africanos para conheceres mais heróis da nossa história.",
  "hashtags": [
   "HeroisDeAfrica",
   "EduardoMondlane",
   "Mocambique",
+  "FRELIMO",
   "HistoriaAfricana",
   "PALOP",
   "Independencia",
@@ -68,13 +69,13 @@
  ],
  "fontes": [
   "https://en.wikipedia.org/wiki/Eduardo_Mondlane",
-  "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/eduardo-chivambo-mondlane",
-  "https://snl.no/Eduardo_Mondlane",
+  "https://dacb.org/stories/mozambique/mondlane-eduardo/",
   "https://www.sahistory.org.za/people/eduardo-mondlane",
-  "https://britannica.com/biography/Eduardo-Mondlane"
+  "https://www.scielo.br/j/vb/a/nGKFbbxyvXBZZ3pYGF6GRhS/?lang=en",
+  "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/eduardo-chivambo-mondlane"
  ],
  "numero": 4,
  "fila": "Eduardo Mondlane",
- "proximo": "A RAINHA-MÃE GUERREIRA ASHANTI|que liderou a guerra pelo Tamborete de Ouro",
+ "proximo": "A RAINHA-MÃE QUE FOI À GUERRA|que comandou um exército contra os britânicos",
  "thumb_ms": 96500
 }
