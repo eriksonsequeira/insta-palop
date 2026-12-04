@@ -1,0 +1,16 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Novo controlo da Google: manter o histórico de pesquisa e tirá-lo do treino da IA generativa",
+  "titulo": "Pesquisas no Google fora do treino da IA, sem perder o histórico",
+  "texto": "Abre myactivity.google.com/search-services/settings, mantém o histórico e desmarca o treino de modelos. Vale para Pesquisa, Maps e Shopping, daqui para a frente. Chega aos poucos.",
+  "destaque": null,
+  "fonte_nome": "Google",
+  "convite_seguir": "O Google aprende menos contigo. Tu aprendes mais aqui: segue @erikson_sequeira.",
+  "fontes": [
+    "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "https://www.malwarebytes.com/blog/ai/2026/12/google-will-stop-making-you-turn-off-search-history-to-opt-out-of-ai-training",
+    "https://www.techrepublic.com/article/news-google-ai-training-opt-out-search-history/",
+    "https://momenticmarketing.com/ai-updates"
+  ]
+}
