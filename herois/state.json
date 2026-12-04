@@ -22,14 +22,18 @@
    "youtube": "https://youtube.com/shorts/OhAtQtaqjmY",
    "yt_seo": 2,
    "yt_cc": true
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 3,
    "heroi": "Mansa Musa",
    "fila": "Mansa Musa",
-   "pasta": "media/ep03-mansa-musa"
+   "pasta": "media/ep03-mansa-musa",
+   "permalink": "https://www.instagram.com/reel/DgiZiXnR5l9/",
+   "data": "2026-12-04T18:57+00:00",
+   "youtube": "https://youtube.com/shorts/pPd2MfaVbzE",
+   "yt_seo": 2,
+   "yt_cc": true
   }
- ]
+ ],
+ "pendentes": []
 }
