@@ -1,0 +1,81 @@
+{
+ "heroi": "Mansa Musa",
+ "datas": "c. 1280 – c. 1337",
+ "paises": "Mali (Império do Mali)",
+ "personagem": "Black African man in his forties, dark brown skin, strong regal face, short neat black beard, calm confident eyes; wears flowing white and gold embroidered boubou robes, a large white turban wrapped with gold ornaments, golden crown-like headpiece over the turban on ceremonial occasions, heavy gold necklace and bracelets, holding a golden scepter; 14th-century West African Mali Empire emperor",
+ "titulo_ecra": "O REI QUE ABALOU O EGITO",
+ "cenas": [
+  {
+   "texto": "Este rei deu tanto ouro que abalou o Egito. Como é que um só homem fez isso?",
+   "ano": null,
+   "prompt": "Epic low-angle portrait of HERO standing tall and proud in the Sahel desert at golden sunset, holding a golden scepter, a long camel caravan glowing behind him, gold dust shimmering in the warm air, empty sandy foreground in the lower third"
+  },
+  {
+   "texto": "Chamava-se Mansa Musa. Por volta de 1312, tornou-se rei do Império do Mali, na África Ocidental.",
+   "ano": null,
+   "prompt": "HERO seated with dignity on a carved wooden throne under a royal canopy in a 14th-century Malian palace courtyard with mud-brick walls, Black African courtiers with dark brown skin in colorful robes standing respectfully around, warm morning light"
+  },
+  {
+   "texto": "O seu império ia do Atlântico ao interior de África. Controlava o ouro e o sal.",
+   "ano": null,
+   "prompt": "Wide panoramic view of the West African Sahel and Niger River, Black African traders with dark brown skin in period robes exchanging slabs of salt and gold at a busy riverside market, canoes on the river, mud-brick town in the distance"
+  },
+  {
+   "texto": "Em 1324, partiu em peregrinação a Meca. Levava milhares de pessoas e camelos carregados de ouro.",
+   "ano": "1324",
+   "prompt": "Enormous caravan crossing the Sahara dunes, HERO riding a richly decorated horse at the front, behind him hundreds of camels carrying golden chests and many Black African travelers with dark brown skin in fine robes, dramatic sky"
+  },
+  {
+   "texto": "No Cairo, gastou e ofereceu tanto ouro que, segundo os cronistas, o seu valor caiu durante anos.",
+   "ano": null,
+   "prompt": "HERO generously handing gold to smiling merchants in a bustling medieval Cairo bazaar with minarets and domes in the background, gold coins glittering, crowds in 14th-century Egyptian clothing, everyone dressed and dignified"
+  },
+  {
+   "texto": "Num mapa europeu de 1375, aparece num trono, com ouro na mão.",
+   "ano": "1375",
+   "prompt": "HERO seated on a golden throne wearing a golden crown, holding up a large shining gold nugget, in the decorative illuminated style of a medieval manuscript, ornate border patterns without any text"
+  },
+  {
+   "texto": "De volta a casa, trouxe sábios e arquitetos. Mandou erguer mesquitas em Tombuctu e Gao.",
+   "ano": null,
+   "prompt": "HERO overseeing Black African builders with dark brown skin constructing a great mud-brick mosque with wooden beams sticking out of its walls in Timbuktu, an architect in robes beside him, warm afternoon light"
+  },
+  {
+   "texto": "Tombuctu tornou-se um grande centro do saber, com manuscritos que chegam até hoje.",
+   "ano": null,
+   "prompt": "Interior courtyard of a Timbuktu mosque school, Black African scholars and students with dark brown skin in white robes reading ancient manuscripts with decorative patterns, no legible text, soft lantern and sunlight"
+  },
+  {
+   "texto": "Ensina-nos que a África já era rica em ouro, fé e saber muito antes de os europeus chegarem.",
+   "ano": null,
+   "prompt": "HERO standing on a rooftop at dusk overlooking the mud-brick city of Timbuktu, the great mosque silhouetted against an orange sky, his robes flowing in the wind, proud and serene"
+  },
+  {
+   "texto": "Mansa Musa. Herói de África.",
+   "ano": null,
+   "prompt": "Heroic close portrait of HERO wearing his golden crown over a white turban, golden light behind him like a sunrise, Timbuktu mosque silhouette in the background, solemn and majestic"
+  }
+ ],
+ "legenda": "Este rei deu tanto ouro que abalou a economia do Cairo. 👑✨\nMansa Musa governou o Império do Mali no século XIV.\nEm 1324, a sua peregrinação a Meca levou milhares de pessoas e camelos carregados de ouro.\nDe volta a casa, ajudou a fazer de Tombuctu um grande centro de saber e de fé.\nJá conhecias a história do Mansa Musa? Conta-nos nos comentários 👇\nSegue @herois_africanos para mais heróis da nossa história!",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "MansaMusa",
+  "ImperioDoMali",
+  "HistoriaAfricana",
+  "Tombuctu",
+  "PALOP",
+  "OrgulhoAfricano"
+ ],
+ "fontes": [
+  "https://www.britannica.com/question/What-happened-on-Musa-Is-pilgrimage",
+  "https://education.nationalgeographic.org/resource/mansa-musa-musa-i-mali/",
+  "https://www.worldhistory.org/Mansa_Musa_I/",
+  "https://en.wikipedia.org/wiki/Mansa_Musa",
+  "https://www.bu.edu/africa/outreach/k_o_mali",
+  "https://www.history.com/news/who-was-the-richest-man-in-history-mansa-musa"
+ ],
+ "numero": 3,
+ "fila": "Mansa Musa",
+ "proximo": "O DOUTOR QUE UNIU MOÇAMBIQUE|morto por um livro-bomba em Dar es Salaam",
+ "thumb_ms": 95300
+}
