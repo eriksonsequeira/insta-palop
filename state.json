@@ -394,6 +394,14 @@
       "pilar": "ia",
       "tema": "Lembrete do vídeo da ideia de negócio #02: lojas online para as lojas do bairro",
       "status": "publicado"
+    },
+    {
+      "id": "s20261204-1810",
+      "created": "2026-12-04T18:11+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Treinar um pitch de vendas por voz com o Gemini Live (novo modelo Gemini 4 Live, 3x mais rápido)",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -423,6 +431,7 @@
     "Olha para o pulso: está na hora de seguir @erikson_sequeira.",
     "Escreve / para chamar uma skill. Para chamar mais dicas, basta seguir @erikson_sequeira.",
     "Até 10 tarefas agendadas grátis. A 11.ª é fácil: seguir @erikson_sequeira.",
-    "O Google aprende menos contigo. Tu aprendes mais aqui: segue @erikson_sequeira."
+    "O Google aprende menos contigo. Tu aprendes mais aqui: segue @erikson_sequeira.",
+    "O Gemini responde em 0,39 s. Seguir @erikson_sequeira é ainda mais rápido."
   ]
 }
