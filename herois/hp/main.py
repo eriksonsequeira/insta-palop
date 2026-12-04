@@ -11,7 +11,7 @@ import json
 import re
 import sys
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 
@@ -162,8 +162,17 @@ def criar() -> None:
         save(st)
 
 
+HORA_PUBLICAR = (18, 0)  # hora de Lisboa; a Agenda lança às 17:30 e o vídeo fica à espera da hora exata
+
+
+def _hora_marcada() -> datetime:
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("Europe/Lisbon")).replace(hour=HORA_PUBLICAR[0], minute=HORA_PUBLICAR[1],
+                                                            second=0, microsecond=0)
+
+
 def publicar() -> None:
-    from . import ig
+    from . import ig, yt
     st = load()
     if not st["pendentes"]:
         print("nada para publicar")
@@ -178,7 +187,18 @@ def publicar() -> None:
     legenda = f"{d['legenda'].strip()}\n\n{tags}"
     url = f"https://raw.githubusercontent.com/{REPO}/main/herois/{pend['pasta']}/reel.mp4"
     thumb = int(d.get("thumb_ms") or 60000)
-    link = ig.publicar_reel(url, legenda, thumb)
+    alvo = _hora_marcada()
+    agendar = alvo > datetime.now(timezone.utc) + timedelta(minutes=4)
+    if agendar and yt.ativo():  # YouTube: envia já e agenda para a hora exata (fica público sozinho)
+        try:
+            em = alvo.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+            pend["youtube"] = yt.publicar(str(pasta / "reel.mp4"), d, publicar_em=em)
+            pend["yt_seo"], pend["yt_cc"] = yt.SEO, (pasta / "legendas.srt").exists()
+            print(f"[yt] agendado para {alvo:%H:%M}: {pend['youtube']}")
+            save(st)  # se o Instagram falhar, não volta a enviar para o YouTube
+        except Exception as e:  # noqa: BLE001 — se falhar, segue depois do Instagram como antes
+            print(f"[yt] agendamento falhou: {e}")
+    link = ig.publicar_reel(url, legenda, thumb, as_=alvo.timestamp() if agendar else None)
     print(f"[ig] publicado: {link}")
     st["publicados"].append(pend | {"permalink": link, "data": datetime.now(timezone.utc).isoformat(timespec="minutes")})
     st["pendentes"].pop(0)

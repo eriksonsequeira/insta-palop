@@ -24,7 +24,7 @@ SLOTS = [
     ("story_noite", "21:50", "stories.yml", 1.5, {"mode": "prox"}),
     # Heróis de África (@herois_africanos): o vídeo fica pronto na véspera (20:00), é revisto por um Claude agendado
     # (11:30 e 15:30) e publicado às 18:00. "criar" não faz nada se já houver um episódio pendente.
-    ("herois", "18:00", "herois.yml", 4, {"acao": "publicar"}),  # só publica o que foi revisto
+    ("herois", "17:30", "herois.yml", 4, {"acao": "publicar"}),  # prepara às 17:30, publica às 18:00 em ponto
     ("herois_criar", "20:00", "herois.yml", 3.5, {"acao": "criar"}),  # episódio de amanhã
     ("herois_refazer", "12:00", "herois.yml", 3, {"acao": "criar"}),  # se a revisão das 11:30 o rejeitou
     ("herois_semanal", "10:00", "herois.yml", 8, {"acao": "semanal", "_dias": [6]}),  # domingo: compilação longa no YouTube

@@ -19,7 +19,8 @@ def _req(method: str, path: str, **params) -> dict:
     return d
 
 
-def publicar_reel(video_url: str, legenda: str, thumb_ms: int) -> str:
+def publicar_reel(video_url: str, legenda: str, thumb_ms: int, as_: float | None = None) -> str:
+    """Prepara o Reel e, se `as_` (timestamp) for dado, só o publica a essa hora exata."""
     if not USER:
         raise RuntimeError("Falta HEROIS_IG_USER_ID")
     c = _req("POST", f"{USER}/media", media_type="REELS", video_url=video_url, caption=legenda,
@@ -33,5 +34,8 @@ def publicar_reel(video_url: str, legenda: str, thumb_ms: int) -> str:
         time.sleep(10)
     else:
         raise TimeoutError("o Instagram não processou o vídeo a tempo")
+    if as_ and as_ > time.time():
+        print(f"[ig] pronto; à espera da hora marcada ({(as_ - time.time()) / 60:.1f} min)")
+        time.sleep(as_ - time.time())
     mid = _req("POST", f"{USER}/media_publish", creation_id=c)["id"]
     return _req("GET", mid, fields="permalink").get("permalink", mid)

@@ -107,10 +107,12 @@ def atualizar(link: str, d: dict) -> None:
     _yt().videos().update(part="snippet", body={"id": vid, "snippet": _snippet(d)}).execute()
 
 
-def _enviar(video: str, snippet: dict) -> str:
-    body = {"snippet": snippet,
-            "status": {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "embeddable": True,
-                       "containsSyntheticMedia": False}}  # desenho animado estilizado (não realista)
+def _enviar(video: str, snippet: dict, publicar_em: str | None = None) -> str:
+    status = {"privacyStatus": "public", "selfDeclaredMadeForKids": False, "embeddable": True,
+              "containsSyntheticMedia": False}  # desenho animado estilizado (não realista)
+    if publicar_em:  # agendado: fica privado e o YouTube torna-o público à hora certa (ISO 8601 UTC)
+        status |= {"privacyStatus": "private", "publishAt": publicar_em}
+    body = {"snippet": snippet, "status": status}
     req = _yt().videos().insert(part="snippet,status", body=body,
                                 media_body=MediaFileUpload(video, chunksize=16 * 1024 * 1024, resumable=True,
                                                            mimetype="video/mp4"))
@@ -127,8 +129,8 @@ def _enviar(video: str, snippet: dict) -> str:
     return resp["id"]
 
 
-def publicar(video: str, d: dict) -> str:
-    vid = _enviar(video, _snippet(d))  # categoria 27 = Educação
+def publicar(video: str, d: dict, publicar_em: str | None = None) -> str:
+    vid = _enviar(video, _snippet(d), publicar_em)  # categoria 27 = Educação
     srt = os.path.join(os.path.dirname(video), "legendas.srt")
     if os.path.exists(srt):
         try:
