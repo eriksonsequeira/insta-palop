@@ -22,7 +22,7 @@ FILA = json.loads((HERE / "fila.json").read_text())
 REPO = "eriksonsequeira/insta-palop"
 
 
-RESERVA = 2  # episódios prontos (e revistos) à espera de publicação
+RESERVA = 5  # episódios prontos (e revistos) à espera de publicação
 
 
 def load() -> dict:
