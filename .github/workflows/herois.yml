@@ -1,7 +1,7 @@
 name: Heróis de África (Reel diário)
 
 on:
-  # lançado pela Agenda (ip/agenda.py, slot "herois" às 19:30 Lisboa) — o cron do GitHub quase nunca dispara
+  # lançado pela Agenda (ip/agenda.py, slot "herois" às 18:00 Lisboa) — o cron do GitHub quase nunca dispara
   workflow_dispatch:
     inputs:
       acao:
