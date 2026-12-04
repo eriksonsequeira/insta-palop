@@ -127,7 +127,12 @@ def criar() -> None:
     textos = [c.texto for c in ep.cenas]
     wav = pasta / "narracao.wav"
     for tent in range(2):
-        media.narrar("\n\n".join(textos), wav)
+        novos = media.narrar(textos, wav)
+        if novos != textos:  # frases suavizadas para o gerador de voz → o guião guardado acompanha
+            textos = novos
+            for c, t in zip(ep.cenas, textos):
+                c.texto = t
+            d["cenas"] = [c.model_dump() for c in ep.cenas]
         try:
             tempos = media.alinhar(wav, textos, pasta)
             break

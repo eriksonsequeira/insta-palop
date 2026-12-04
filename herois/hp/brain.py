@@ -68,6 +68,8 @@ GUIÃO (campo cenas):
 - Números por extenso só se forem pequenos; anos em algarismos.
 - Português de PORTUGAL (tu, "a fazer", "facto", "equipa"), nunca do Brasil.
 - Evita palavras gráficas de violência (sangue, massacre detalhado, decapitar): diz "foi morto", "caiu", "enfrentou".
+- MORTES: nunca digas a arma ou o método (bomba, tiro, balas, veneno, explosão, faca, emboscada armada) — só "perdeu a
+  vida", "foi morto", "tiraram-lhe a vida", "foi assassinado". O gerador de voz recusa textos com detalhes violentos.
 - Só factos confirmados em fontes fiáveis (pesquisa SEMPRE na web). Se uma data é incerta usa "por volta de".
 
 ILUSTRAÇÕES (campo prompt de cada cena, em INGLÊS, só o conteúdo, sem estilo):
@@ -163,6 +165,26 @@ def aplicar_correcoes(ep: Episodio, gancho: str, correcoes: list[Correcao]) -> s
             t, sub = c.texto.split("|", 1)
             gancho = f"{t.strip().upper()[:40]}|{sub.strip()[:60]}"
     return gancho
+
+
+def suavizar(textos: list[str]) -> list[str]:
+    """O gerador de voz recusou o guião por 'conteúdo violento': reescreve SÓ as frases com detalhes de violência
+    (armas, método da morte), mantendo os factos, o número de cenas e a última cena intacta."""
+    class S(BaseModel):
+        cenas: list[str] = Field(description=f"Exatamente {len(textos)} textos, pela mesma ordem")
+    numeradas = "\n".join(f"{i + 1}. {t}" for i, t in enumerate(textos))
+    r = _claude("Um gerador de voz recusou esta narração de uma série histórica educativa por conter detalhes violentos. "
+                "Reescreve APENAS as frases com armas, explosões, tiros, sangue ou o método de uma morte, de forma sóbria "
+                "('perdeu a vida', 'foi morto', 'tiraram-lhe a vida'), em português de Portugal, sem acrescentar nem "
+                "inventar factos e com um número de palavras parecido. Todas as outras cenas ficam EXATAMENTE iguais, "
+                f"incluindo a última.\n\n{numeradas}", S, tools="", timeout=300)
+    if len(r.cenas) != len(textos):
+        raise RuntimeError("suavizar devolveu outro número de cenas")
+    r.cenas[-1] = textos[-1]
+    for a, b in zip(textos, r.cenas):
+        if a != b:
+            print(f"[suavizar] {a!r} → {b!r}")
+    return [x.strip() for x in r.cenas]
 
 
 def rever_imagens(ep: Episodio, pasta) -> RevisaoImagens:

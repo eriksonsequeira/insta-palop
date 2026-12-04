@@ -135,14 +135,18 @@ def _tts(texto: str) -> tuple[bytes, str] | None:
     raise RuntimeError(f"Gemini TTS ({MODELO_VOZ}) falhou: {last}")
 
 
-def narrar(texto: str, out_wav: Path) -> None:
-    """Narração SEMPRE com a voz fixa (Orus, 3.1, etiqueta A). Se o modelo recusar o guião inteiro (acontece com temas
-    de morte), divide em partes cada vez mais pequenas — nunca troca de modelo/voz."""
-    cenas = [c for c in texto.split("\n\n") if c.strip()]
-    partes_wav = []
-    for n in (1, 3, len(cenas)):  # guião inteiro → 3 partes → cena a cena
-        k = max(1, -(-len(cenas) // n))
-        grupos = ["\n\n".join(cenas[i:i + k]) for i in range(0, len(cenas), k)]
+def narrar(textos: list[str], out_wav: Path) -> list[str]:
+    """Narração SEMPRE com a voz fixa (Orus, 3.1, etiqueta A). Poupa a quota (poucos pedidos por dia):
+    1) guião inteiro; 2) se recusado por conteúdo, o Claude suaviza as frases violentas e tenta de novo;
+    3) ainda recusado → 2 metades. Nunca troca de modelo/voz. Devolve os textos usados (para legendas/alinhamento)."""
+    from . import brain
+    tentativas = [("inteiro", 1), ("suavizado", 1), ("suavizado em 2 partes", 2)]
+    partes_wav: list[Path] = []
+    for nome, n in tentativas:
+        if nome == "suavizado":
+            textos = brain.suavizar(textos)
+        k = -(-len(textos) // n)
+        grupos = ["\n\n".join(textos[i:i + k]) for i in range(0, len(textos), k)]
         partes_wav = []
         for gi, g in enumerate(grupos):
             res = _tts(g)
@@ -156,15 +160,15 @@ def narrar(texto: str, out_wav: Path) -> None:
             out_wav.with_suffix(".pcm").unlink()
             partes_wav.append(w)
         if len(partes_wav) == len(grupos):
-            print(f"[voz] {MODELO_VOZ} ok em {len(grupos)} pedido(s)")
+            print(f"[voz] {MODELO_VOZ} ok ({nome})")
             break
     else:
-        raise RuntimeError("o modelo da voz recusou o guião mesmo cena a cena — reescrever com linguagem mais suave")
+        raise RuntimeError("o modelo da voz recusou o guião mesmo suavizado")
     lista = out_wav.with_name("partes.txt")
     lista.write_text("".join(f"file '{w.name}'\n" for w in partes_wav))
     junto = out_wav.with_name("junto.wav")
     run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lista, "-c", "copy", junto])
-    palavras = len(texto.split())
+    palavras = len(" ".join(textos).split())
     ritmo = palavras / dur(junto)
     if ritmo > RITMO_MAX:
         f = max(RITMO_MAX / ritmo, 0.8)
@@ -175,6 +179,7 @@ def narrar(texto: str, out_wav: Path) -> None:
     for x in partes_wav + [lista, junto]:
         x.unlink(missing_ok=True)
     print(f"[voz] final {dur(out_wav):.1f} s ({palavras / dur(out_wav):.2f} palavras/s)")
+    return textos
 
 
 def _norm(w: str) -> str:
