@@ -98,78 +98,83 @@ def ilustrar(prompt: str, personagem: str, out: Path) -> None:
 
 
 # ---------------------------------------------------------------- voz
-VOZ = os.environ.get("HEROIS_VOZ", "Orus")
-TOM = ("[deep, grave and solemn voice of a historical documentary narrator telling an epic legend, SLOW measured pace (about 85 words per minute, never rushed), "
+# VOZ FIXA da série — escolhida pelo Erikson: amostras-voz/10-Orus-CV-A.mp3. NÃO MUDAR voz, modelo nem etiqueta:
+# foi gerada com gemini-3.1-flash-tts-preview + esta etiqueta exata. Outro modelo (2.5) soa a outra pessoa.
+VOZ = "Orus"
+MODELO_VOZ = "gemini-3.1-flash-tts-preview"
+TOM = ("[deep, grave and solemn voice of a historical documentary narrator telling an epic legend, measured pace, "
        "dramatic pauses, warm Cape Verdean accent from Praia with Kriolu rhythm; pronounce like African and European "
        "Portuguese, NEVER Brazilian: 'te' and 'de' never become 'tchi' or 'dji', final 's' sounds like 'sh', unstressed "
-       "vowels are closed and short, final 'e' almost silent; pause clearly between paragraphs] ")
-TTS_MODELS = ["gemini-2.5-flash-preview-tts", "gemini-3.1-flash-tts-preview", "gemini-2.5-pro-preview-tts"]
+       "vowels are closed and short, final 'e' almost silent] ")
+RITMO_MAX = 1.6  # palavras por segundo; acima disto abranda com atempo (mantém o timbre)
 
 
-RITMO_MAX = 1.55   # palavras por segundo (a Nzinga, o tom escolhido, ficou em ~1,4)
-RITMO_REFAZER = 1.75
+def _tts(texto: str) -> tuple[bytes, str] | None:
+    """Um pedido ao Gemini TTS com a voz fixa. Devolve (pcm, rate) ou None se o modelo recusar o conteúdo."""
+    key = os.environ["GEMINI_API_KEY"]
+    last = ""
+    for attempt in range(4):
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{MODELO_VOZ}:generateContent",
+                          headers={"x-goog-api-key": key}, timeout=600,
+                          json={"contents": [{"parts": [{"text": TOM + texto}]}],
+                                "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
+                                    "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOZ}}}}})
+        if r.status_code == 200:
+            cand = (r.json().get("candidates") or [{}])[0]
+            if "content" in cand:
+                p = cand["content"]["parts"][0]["inlineData"]
+                rate = (re.search(r"rate=(\d+)", p.get("mimeType", "")) or [0, "24000"])[1]
+                return base64.b64decode(p["data"]), rate
+            print(f"[voz] recusado ({cand.get('finishReason')}) — {len(texto.split())} palavras")
+            return None
+        last = f"{r.status_code} {r.text[:200]}"
+        print(f"[voz] {last}")
+        if r.status_code in (400, 404) or (r.status_code == 429 and "day" in r.text.lower()):
+            break
+        time.sleep(20 * (attempt + 1))
+    raise RuntimeError(f"Gemini TTS ({MODELO_VOZ}) falhou: {last}")
 
 
 def narrar(texto: str, out_wav: Path) -> None:
-    """Narração com o tom escolhido (Orus, solene). O Gemini varia de take para take: se vier apressada, grava outra
-    vez (1x) e fica com a mais lenta; no fim abranda com atempo (mantém o tom de voz) até ao ritmo da série."""
-    palavras = len(texto.split())
-    melhor = None
-    for take in range(2):
-        tmp = out_wav.with_name(f"take{take}.wav")
-        try:
-            _narrar(texto, tmp)
-        except RuntimeError:
-            if melhor:
+    """Narração SEMPRE com a voz fixa (Orus, 3.1, etiqueta A). Se o modelo recusar o guião inteiro (acontece com temas
+    de morte), divide em partes cada vez mais pequenas — nunca troca de modelo/voz."""
+    cenas = [c for c in texto.split("\n\n") if c.strip()]
+    partes_wav = []
+    for n in (1, 3, len(cenas)):  # guião inteiro → 3 partes → cena a cena
+        k = max(1, -(-len(cenas) // n))
+        grupos = ["\n\n".join(cenas[i:i + k]) for i in range(0, len(cenas), k)]
+        partes_wav = []
+        for gi, g in enumerate(grupos):
+            res = _tts(g)
+            if res is None:
                 break
-            raise
-        ritmo = palavras / dur(tmp)
-        print(f"[voz] take {take + 1}: {ritmo:.2f} palavras/s")
-        if not melhor or ritmo < melhor[0]:
-            melhor = (ritmo, tmp)
-        if ritmo <= RITMO_REFAZER:
+            pcm, rate = res
+            w = out_wav.with_name(f"parte{gi}.wav")
+            out_wav.with_suffix(".pcm").write_bytes(pcm)
+            run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", rate, "-ac", "1", "-i", out_wav.with_suffix(".pcm"),
+                 "-ar", "48000", "-af", "apad=pad_dur=0.7", w])
+            out_wav.with_suffix(".pcm").unlink()
+            partes_wav.append(w)
+        if len(partes_wav) == len(grupos):
+            print(f"[voz] {MODELO_VOZ} ok em {len(grupos)} pedido(s)")
             break
-    ritmo, tmp = melhor
-    if ritmo > RITMO_MAX:
-        f = max(RITMO_MAX / ritmo, 0.78)
-        print(f"[voz] a abrandar x{f:.2f}")
-        run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af", f"atempo={f:.3f}", "-ar", "48000", out_wav])
     else:
-        shutil.copy(tmp, out_wav)
-    for x in out_wav.parent.glob("take*.wav"):
-        x.unlink()
+        raise RuntimeError("o modelo da voz recusou o guião mesmo cena a cena — reescrever com linguagem mais suave")
+    lista = out_wav.with_name("partes.txt")
+    lista.write_text("".join(f"file '{w.name}'\n" for w in partes_wav))
+    junto = out_wav.with_name("junto.wav")
+    run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lista, "-c", "copy", junto])
+    palavras = len(texto.split())
+    ritmo = palavras / dur(junto)
+    if ritmo > RITMO_MAX:
+        f = max(RITMO_MAX / ritmo, 0.8)
+        print(f"[voz] {ritmo:.2f} palavras/s — a abrandar x{f:.2f}")
+        run(["ffmpeg", "-v", "error", "-y", "-i", junto, "-af", f"atempo={f:.3f}", "-ar", "48000", out_wav])
+    else:
+        shutil.copy(junto, out_wav)
+    for x in partes_wav + [lista, junto]:
+        x.unlink(missing_ok=True)
     print(f"[voz] final {dur(out_wav):.1f} s ({palavras / dur(out_wav):.2f} palavras/s)")
-
-
-def _narrar(texto: str, out_wav: Path) -> None:
-    key = os.environ["GEMINI_API_KEY"]
-    last = ""
-    for model in TTS_MODELS:
-        for attempt in range(3):
-            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                              headers={"x-goog-api-key": key}, timeout=600,
-                              json={"contents": [{"parts": [{"text": TOM + texto}]}],
-                                    "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
-                                        "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOZ}}}}})
-            if r.status_code == 200:
-                cand = (r.json().get("candidates") or [{}])[0]
-                if "content" in cand:
-                    p = cand["content"]["parts"][0]["inlineData"]
-                    rate = (re.search(r"rate=(\d+)", p.get("mimeType", "")) or [0, "24000"])[1]
-                    pcm = out_wav.with_suffix(".pcm")
-                    pcm.write_bytes(base64.b64decode(p["data"]))
-                    run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", rate, "-ac", "1", "-i", pcm, "-ar", "48000", out_wav])
-                    pcm.unlink()
-                    print(f"[voz] {model} ok ({dur(out_wav):.1f} s)")
-                    return
-                last = f"{model}: {cand.get('finishReason')}"
-            else:
-                last = f"{model}: {r.status_code} {r.text[:200]}"
-                if r.status_code in (400, 404) or (r.status_code == 429 and "day" in r.text.lower()):
-                    break
-            print(f"[voz] {last}")
-            time.sleep(20 * (attempt + 1))
-    raise RuntimeError(f"Gemini TTS falhou: {last}")
 
 
 def _norm(w: str) -> str:
