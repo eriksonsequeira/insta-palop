@@ -410,6 +410,14 @@
       "pilar": "ia",
       "tema": "Dica complementar ao vídeo dos assistentes para restaurantes: passar alergias e reclamações a uma pessoa",
       "status": "publicado"
+    },
+    {
+      "id": "s20261205-0941",
+      "created": "2026-12-05T09:42+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Gemini no Android Auto: resumir emails longos, marcar os importantes e reagendar eventos por voz a conduzir",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -440,6 +448,7 @@
     "Escreve / para chamar uma skill. Para chamar mais dicas, basta seguir @erikson_sequeira.",
     "Até 10 tarefas agendadas grátis. A 11.ª é fácil: seguir @erikson_sequeira.",
     "O Google aprende menos contigo. Tu aprendes mais aqui: segue @erikson_sequeira.",
-    "O Gemini responde em 0,39 s. Seguir @erikson_sequeira é ainda mais rápido."
+    "O Gemini responde em 0,39 s. Seguir @erikson_sequeira é ainda mais rápido.",
+    "Estaciona primeiro. Depois segue @erikson_sequeira para mais boleias de IA."
   ]
 }
