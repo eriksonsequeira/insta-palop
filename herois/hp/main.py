@@ -109,22 +109,34 @@ def criar() -> None:
     d["proximo"] = gancho
     (pasta / "episodio.json").write_text(json.dumps(d, ensure_ascii=False, indent=1))
 
-    # 2) ilustrações + revisão (refaz as más 1x)
+    # 2) ilustrações + revisão: até 3 rondas (revê de novo as refeitas) — para passar à primeira na revisão das 11:30
     for i, c in enumerate(ep.cenas):
         media.ilustrar(c.prompt, ep.personagem, pasta / "cenas" / f"c{i + 1:02d}.jpg")
-    try:
-        rev = brain.rever_imagens(ep, pasta / "cenas")
+    for ronda in range(3):
+        try:
+            rev = brain.rever_imagens(ep, pasta / "cenas")
+        except Exception as e:  # noqa: BLE001
+            print(f"[rever] revisão das imagens falhou ({e}); sigo com as que há")
+            break
+        if not rev.refazer:
+            print(f"[rever] imagens aprovadas (ronda {ronda + 1})")
+            break
         for nome, motivo in zip(rev.refazer, rev.motivos + [""] * len(rev.refazer)):
             i = int(re.sub(r"\D", "", nome) or 0) - 1
             if 0 <= i < len(ep.cenas):
-                print(f"[rever] refazer c{i + 1:02d}: {motivo}")
-                media.ilustrar(f"2D cartoon illustration, same flat animated style. {ep.cenas[i].prompt}. Fix: {motivo}", ep.personagem,
-                               pasta / "cenas" / f"c{i + 1:02d}.jpg")
-    except Exception as e:  # noqa: BLE001
-        print(f"[rever] revisão das imagens falhou ({e}); sigo com as que há")
+                print(f"[rever] ronda {ronda + 1}: refazer c{i + 1:02d}: {motivo}")
+                media.ilustrar(f"2D cartoon illustration, same flat animated style. {ep.cenas[i].prompt}. Fix: {motivo}",
+                               ep.personagem, pasta / "cenas" / f"c{i + 1:02d}.jpg")
 
     # 3) narração + alinhamento (gera de novo se não corresponder ao texto)
     textos = [c.texto for c in ep.cenas]
+    try:  # prepara já as frases sobre mortes para o gerador de voz não recusar (poupa a quota da voz)
+        textos = brain.suavizar(textos)
+        for c, t in zip(ep.cenas, textos):
+            c.texto = t
+        d["cenas"] = [c.model_dump() for c in ep.cenas]
+    except Exception as e:  # noqa: BLE001
+        print(f"[suavizar] falhou ({e}); sigo com o texto original")
     wav = pasta / "narracao.wav"
     for tent in range(2):
         novos = media.narrar(textos, wav)

@@ -173,7 +173,7 @@ def suavizar(textos: list[str]) -> list[str]:
     class S(BaseModel):
         cenas: list[str] = Field(description=f"Exatamente {len(textos)} textos, pela mesma ordem")
     numeradas = "\n".join(f"{i + 1}. {t}" for i, t in enumerate(textos))
-    r = _claude("Um gerador de voz recusou esta narração de uma série histórica educativa por conter detalhes violentos. "
+    r = _claude("Um gerador de voz recusa narrações com detalhes violentos (esta é de uma série histórica educativa). "
                 "Reescreve APENAS as frases com armas, explosões, tiros, sangue ou o método de uma morte, de forma sóbria "
                 "('perdeu a vida', 'foi morto', 'tiraram-lhe a vida'), em português de Portugal, sem acrescentar nem "
                 "inventar factos e com um número de palavras parecido. Todas as outras cenas ficam EXATAMENTE iguais, "
