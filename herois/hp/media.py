@@ -107,6 +107,8 @@ TOM = ("[deep, grave and solemn voice of a historical documentary narrator telli
        "Portuguese, NEVER Brazilian: 'te' and 'de' never become 'tchi' or 'dji', final 's' sounds like 'sh', unstressed "
        "vowels are closed and short, final 'e' almost silent] ")
 RITMO_MAX = 1.6  # palavras por segundo; acima disto abranda com atempo (mantém o timbre)
+# volume da voz sempre igual: o fim das frases e as pausas dramáticas não ficam mais baixos do que o resto
+NIVELAR_VOZ = "speechnorm=e=8:r=0.00005:l=1,dynaudnorm=f=150:g=9:p=0.9:m=8"
 
 
 def _tts(texto: str) -> tuple[bytes, str] | None:
@@ -173,9 +175,10 @@ def narrar(textos: list[str], out_wav: Path) -> list[str]:
     if ritmo > RITMO_MAX:
         f = max(RITMO_MAX / ritmo, 0.8)
         print(f"[voz] {ritmo:.2f} palavras/s — a abrandar x{f:.2f}")
-        run(["ffmpeg", "-v", "error", "-y", "-i", junto, "-af", f"atempo={f:.3f}", "-ar", "48000", out_wav])
+        filtro = f"atempo={f:.3f},{NIVELAR_VOZ}"
     else:
-        shutil.copy(junto, out_wav)
+        filtro = NIVELAR_VOZ
+    run(["ffmpeg", "-v", "error", "-y", "-i", junto, "-af", filtro, "-ar", "48000", out_wav])
     for x in partes_wav + [lista, junto]:
         x.unlink(missing_ok=True)
     print(f"[voz] final {dur(out_wav):.1f} s ({palavras / dur(out_wav):.2f} palavras/s)")
@@ -239,7 +242,7 @@ def render(pasta: Path, ep: dict, tempos: list[list[dict]], out_mp4: Path) -> No
     pub.mkdir(parents=True)
     musicas = sorted((HERE / "assets" / "music").glob("*.mp3"))
     mus = random.choice(musicas)
-    run(["ffmpeg", "-v", "error", "-y", "-i", mus, "-t", "120", "-af", "loudnorm=I=-20:TP=-2,afade=t=in:d=1.5",
+    run(["ffmpeg", "-v", "error", "-y", "-i", mus, "-t", "120", "-af", "acompressor=threshold=-26dB:ratio=4:attack=50:release=400,loudnorm=I=-22:TP=-3:LRA=5,afade=t=in:d=1.5",
          "-b:a", "192k", pub / "musica.mp3"])
     shutil.copy(HERE / "assets" / "cta-seguir.mp3", pub / "cta.mp3")
     cenas, t = [], 0
