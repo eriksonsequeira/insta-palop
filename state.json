@@ -451,6 +451,14 @@
       "pilar": "ia",
       "tema": "Google Favoritos: escolher as fontes de notícias preferidas que aparecem mais no Modo IA, Notícias principais e Discover",
       "status": "publicado"
+    },
+    {
+      "id": "s20261205-2157",
+      "created": "2026-12-05T21:58+00:00",
+      "tipo": "pergunta",
+      "pilar": "ia",
+      "tema": "Pergunta aos seguidores: qual das duas ideias de negócio com IA começariam (restaurantes ou lojas do bairro)",
+      "status": "rascunho"
     }
   ],
   "convites": [
