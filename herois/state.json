@@ -33,15 +33,19 @@
    "youtube": "https://youtube.com/shorts/pPd2MfaVbzE",
    "yt_seo": 2,
    "yt_cc": true
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 4,
    "heroi": "Eduardo Mondlane",
    "fila": "Eduardo Mondlane",
    "pasta": "media/ep04-eduardo-mondlane",
-   "revisto": true
+   "revisto": true,
+   "youtube": "https://youtube.com/shorts/BPBfW4DC-PU",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/Dgk2VYQK9i_/",
+   "data": "2026-12-05T18:00+00:00"
   }
- ]
+ ],
+ "pendentes": []
 }
