@@ -1,0 +1,14 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "GPTs personalizados do ChatGPT acabam a 11/12/2026: migrar para plugin em My GPTs > Migrate to plugin",
+  "titulo": "Tens GPTs no ChatGPT? Salva-os antes de 11 de dezembro",
+  "texto": "Os GPTs personalizados acabam a 11/12. Vai a My GPTs > Migrate to plugin: instruções e ficheiros passam, as ações personalizadas não. Copia já as instruções para um documento.",
+  "destaque": "11/12",
+  "fonte_nome": "OpenAI",
+  "convite_seguir": "Os GPTs reformam-se a 11/12. Esta página não: segue @erikson_sequeira.",
+  "fontes": [
+    "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq",
+    "https://help.openai.com/en/articles/8554407-gpts-in-chatgpt"
+  ]
+}

@@ -427,6 +427,14 @@
       "pilar": "ia",
       "tema": "Gemini no Android Auto: resumir emails longos, marcar os importantes e reagendar eventos por voz a conduzir",
       "status": "publicado"
+    },
+    {
+      "id": "s20261205-1307",
+      "created": "2026-12-05T13:07+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "GPTs personalizados do ChatGPT acabam a 11/12/2026: migrar para plugin em My GPTs > Migrate to plugin",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -458,6 +466,7 @@
     "Até 10 tarefas agendadas grátis. A 11.ª é fácil: seguir @erikson_sequeira.",
     "O Google aprende menos contigo. Tu aprendes mais aqui: segue @erikson_sequeira.",
     "O Gemini responde em 0,39 s. Seguir @erikson_sequeira é ainda mais rápido.",
-    "Estaciona primeiro. Depois segue @erikson_sequeira para mais boleias de IA."
+    "Estaciona primeiro. Depois segue @erikson_sequeira para mais boleias de IA.",
+    "Os GPTs reformam-se a 11/12. Esta página não: segue @erikson_sequeira."
   ]
 }
