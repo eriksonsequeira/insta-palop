@@ -1,0 +1,112 @@
+{
+  "id": "20261205-1154",
+  "pilar": "ia",
+  "formato": "v2-dicas",
+  "tema": "Pôr um pequeno negócio no Google Maps e no WhatsApp em menos de 30 min por passo, sem loja online (Perfil da Empresa no Google, catálogo, link wa.me, QR de avaliações)",
+  "legenda": "Negócio no Google Maps: se o cliente te procura no telemóvel e não te encontra, compra a outro.\n\nNem todo o pequeno negócio precisa já de uma loja online. Muitas vezes falta só o básico: aparecer no Google Maps e ter um caminho rápido até ao WhatsApp. São ferramentas grátis e fazes cada passo numa pausa de almoço.\n\nTrês notas que não couberam nos slides:\n📍 O Perfil da Empresa no Google é para negócios que atendem clientes cara a cara (loja, salão, oficina, restaurante). Se já existe uma ficha com o teu nome no Maps, não cries outra: usa \"Reivindicar esta empresa\".\n🔗 No link wa.me, o número vai em formato internacional, sem zeros, parênteses ou traços. Os espaços da mensagem escrevem-se %20. O cliente só tem de carregar em enviar.\n⭐ O QR code das avaliações só se gera no computador, não no telemóvel. O link, esse, podes mandá-lo por WhatsApp a quem já te comprou.\n\nComo empreendedor cabo-verdiano, vejo muitos negócios com bom produto e clientes fiéis que simplesmente não existem quando alguém pesquisa. Pequenas empresas que tratam disto ganham uma vantagem que não custa nada.\n\nQual destes passos já tens feito no teu negócio?\n\nGuarda este post para fazeres um passo por dia e comenta MAPS se queres um guia para responder a avaliações no Google.\n\nFonte: Ajuda do Perfil da Empresa no Google e Centro de Ajuda do WhatsApp",
+  "hashtags": [
+    "googlemaps",
+    "whatsappbusiness",
+    "pequenosnegocios",
+    "marketinglocal",
+    "empreendedorismo"
+  ],
+  "fontes": [
+    "https://support.google.com/business/answer/2911778?hl=en-GB",
+    "https://support.google.com/business/answer/7039811?hl=en",
+    "https://support.google.com/maps/answer/9323250",
+    "https://support.google.com/business/answer/16816815?hl=en",
+    "https://support.google.com/business/answer/7035772",
+    "https://faq.whatsapp.com/405903568419894/",
+    "https://faq.whatsapp.com/5913398998672934/",
+    "https://faq.whatsapp.com/502291734918768/?cms_platform=android"
+  ],
+  "alt_text": "Negócio no Google Maps: 5 dicas grátis para hoje — Para quem te procura no telemóvel te encontrar e te escrever logo",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "v2": {
+    "formato": "dicas",
+    "tema": "Pôr um pequeno negócio no Google Maps e no WhatsApp em menos de 30 min por passo, sem loja online (Perfil da Empresa no Google, catálogo, link wa.me, QR de avaliações)",
+    "capa_titulo": "Negócio no Google Maps: 5 dicas grátis para hoje",
+    "capa_sub": "Para quem te procura no telemóvel te encontrar e te escrever logo",
+    "slides": [
+      {
+        "tipo": "dica",
+        "titulo": "Cria o Perfil da Empresa no Google",
+        "texto": "Vai a business.google.com/add. Preenche nome, categoria, morada e horário. Ex.: 'Perfumaria Nha Terra, Praia'. É grátis. No fim, escolhe como verificar.",
+        "extra": "",
+        "url": "",
+        "chip": "20 min",
+        "resultado": "O 1.º passo para apareceres no Maps",
+        "icone": "📍"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Põe 5 produtos no catálogo do WhatsApp",
+        "texto": "No WhatsApp Business, abre o Catálogo e adiciona itens: título, foto, origem e preço (onde disponível). Começa pelos 5 mais vendidos, ex.: 'Óleo de palma 1 L'.",
+        "extra": "",
+        "url": "",
+        "chip": "25 min",
+        "resultado": "O cliente vê o produto sem te perguntar",
+        "icone": "🛍️"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Cria um link que abre conversa contigo",
+        "texto": "Escreve wa.me/ + o teu número com indicativo, sem '+' nem espaços, e junta ?text= e a mensagem. Ex.: wa.me/2389XXXXXX?text=Quero%20encomendar. Põe-no na bio.",
+        "extra": "",
+        "url": "",
+        "chip": "5 min",
+        "resultado": "O cliente chega com a mensagem já escrita",
+        "icone": "🔗"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Cola um QR code de avaliações no balcão",
+        "texto": "No computador, abre o teu perfil no Google: Ler avaliações > Obter mais avaliações > Partilhar. Guarda o QR code e põe-no no balcão ou no recibo.",
+        "extra": "",
+        "url": "",
+        "chip": "15 min",
+        "resultado": "Mais avaliações reais, mais confiança",
+        "icone": "⭐"
+      },
+      {
+        "tipo": "erro",
+        "titulo": "Dar desconto em troca de avaliações",
+        "texto": "Parece inofensivo, mas o Google chama-lhe interação falsa e proíbe-o. Nada de prémios nem avaliações compradas. Pede só a clientes reais, depois de comprarem.",
+        "extra": "",
+        "url": "",
+        "chip": "",
+        "resultado": "Um perfil limpo e dentro das regras",
+        "icone": "🚫"
+      }
+    ],
+    "cta_titulo": "Guarda e faz os 4 passos ainda esta semana",
+    "cta_comentario": "MAPS",
+    "legenda": "Negócio no Google Maps: se o cliente te procura no telemóvel e não te encontra, compra a outro.\n\nNem todo o pequeno negócio precisa já de uma loja online. Muitas vezes falta só o básico: aparecer no Google Maps e ter um caminho rápido até ao WhatsApp. São ferramentas grátis e fazes cada passo numa pausa de almoço.\n\nTrês notas que não couberam nos slides:\n📍 O Perfil da Empresa no Google é para negócios que atendem clientes cara a cara (loja, salão, oficina, restaurante). Se já existe uma ficha com o teu nome no Maps, não cries outra: usa \"Reivindicar esta empresa\".\n🔗 No link wa.me, o número vai em formato internacional, sem zeros, parênteses ou traços. Os espaços da mensagem escrevem-se %20. O cliente só tem de carregar em enviar.\n⭐ O QR code das avaliações só se gera no computador, não no telemóvel. O link, esse, podes mandá-lo por WhatsApp a quem já te comprou.\n\nComo empreendedor cabo-verdiano, vejo muitos negócios com bom produto e clientes fiéis que simplesmente não existem quando alguém pesquisa. Pequenas empresas que tratam disto ganham uma vantagem que não custa nada.\n\nQual destes passos já tens feito no teu negócio?\n\nGuarda este post para fazeres um passo por dia e comenta MAPS se queres um guia para responder a avaliações no Google.\n\nFonte: Ajuda do Perfil da Empresa no Google e Centro de Ajuda do WhatsApp",
+    "hashtags": [
+      "googlemaps",
+      "whatsappbusiness",
+      "pequenosnegocios",
+      "marketinglocal",
+      "empreendedorismo"
+    ],
+    "fontes": [
+      "https://support.google.com/business/answer/2911778?hl=en-GB",
+      "https://support.google.com/business/answer/7039811?hl=en",
+      "https://support.google.com/maps/answer/9323250",
+      "https://support.google.com/business/answer/16816815?hl=en",
+      "https://support.google.com/business/answer/7035772",
+      "https://faq.whatsapp.com/405903568419894/",
+      "https://faq.whatsapp.com/5913398998672934/",
+      "https://faq.whatsapp.com/502291734918768/?cms_platform=android"
+    ]
+  }
+}
