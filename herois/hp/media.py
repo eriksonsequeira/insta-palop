@@ -220,6 +220,7 @@ def alinhar(wav: Path, textos: list[str], pasta: Path) -> list[list[dict]]:
         a0, a1 = cuts[c], cuts[c + 1]
         if c == n - 1:  # a narração acaba em "… de África." — corta o que vier depois
             a1 = min(a1, tim[last[c]][1] + 0.35)
+        a1 = max(a1, min(a0 + 1.5, total))  # alinhamento torto no fim nunca dá um corte negativo
         run(["ffmpeg", "-v", "error", "-y", "-i", wav, "-ss", f"{a0:.3f}", "-to", f"{a1:.3f}",
              "-af", "loudnorm=I=-16:TP=-1.5", "-ar", "48000", "-b:a", "192k", pasta / f"voz_{c:02d}.mp3"])
         words = []

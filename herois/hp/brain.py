@@ -198,6 +198,8 @@ def rever_imagens(ep: Episodio, pasta) -> RevisaoImagens:
          "- anatomia muito deformada (mãos/caras monstruosas) ou cena que não corresponde de todo ao pedido;\n"
          "- anacronismos gritantes (carros numa cena do séc. XVI, fatos e gravatas modernos, capacetes do séc. XX, etc.);\n"
          "- imagem fotorrealista ou 3D em vez de desenho animado 2D (todas têm de ter o mesmo estilo cartoon);\n"
+         "- símbolos religiosos errados para o lugar (cruzes cristãs em mesquitas, cúpulas ou minaretes; Cairo, Tombuctu e "
+         "Mali medievais eram muçulmanos) — vê com atenção o TOPO de cúpulas e torres;\n"
          "- nudez ou roupa reveladora;\n"
          "- pessoas humilhadas, escravizadas, acorrentadas, a servir de assento/mobília ou ajoelhadas em submissão.\n"
          "Pequenas imperfeições NÃO contam.\n\nIMAGENS E O QUE DEVIAM MOSTRAR:\n" + lista)
