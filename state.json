@@ -443,6 +443,14 @@
       "pilar": "ia",
       "tema": "Opinião: nas ideias de negócio com IA, o mais difícil não é a tecnologia, é conquistar o primeiro cliente",
       "status": "publicado"
+    },
+    {
+      "id": "s20261205-1816",
+      "created": "2026-12-05T18:16+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Google Favoritos: escolher as fontes de notícias preferidas que aparecem mais no Modo IA, Notícias principais e Discover",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -475,6 +483,7 @@
     "O Google aprende menos contigo. Tu aprendes mais aqui: segue @erikson_sequeira.",
     "O Gemini responde em 0,39 s. Seguir @erikson_sequeira é ainda mais rápido.",
     "Estaciona primeiro. Depois segue @erikson_sequeira para mais boleias de IA.",
-    "Os GPTs reformam-se a 11/12. Esta página não: segue @erikson_sequeira."
+    "Os GPTs reformam-se a 11/12. Esta página não: segue @erikson_sequeira.",
+    "Já tens fontes favoritas. Falta a página favorita: segue @erikson_sequeira."
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Google Favoritos: escolher as fontes de notícias preferidas que aparecem mais no Modo IA, Notícias principais e Discover",
+  "titulo": "Escolhe tu as fontes que a IA da Google te mostra",
+  "texto": "Abre google.com/preferences/favorites e adiciona os sites em que confias. A Google mostra-os mais nas Notícias principais, no Modo IA e no Discover.",
+  "destaque": "Favoritos",
+  "fonte_nome": "Search Engine Journal",
+  "convite_seguir": "Já tens fontes favoritas. Falta a página favorita: segue @erikson_sequeira.",
+  "fontes": [
+    "https://www.searchenginejournal.com/google-merges-preferred-sources-discover-follows-favorites/599557/",
+    "https://www.androidheadlines.com/2026/12/google-favorites-replaces-preferred-sources-and-discover-follow-search-profiles-go-global.html",
+    "https://www.chromegeek.com/google-search-favorites/",
+    "https://momenticmarketing.com/ai-updates"
+  ]
+}
