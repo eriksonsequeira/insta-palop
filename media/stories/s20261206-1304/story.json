@@ -1,0 +1,15 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "ChatGPT retira as vozes Avançada e Standard a 11/12/2026: mudar já para a voz Live (GPT-Live)",
+  "titulo": "ChatGPT: a voz antiga sai a 11/12. Muda já para a Live",
+  "texto": "Vai a Definições > Voz e escolhe a voz Live (GPT-Live). As vozes Avançada e Standard saem a 11/12. Ouvir respostas escritas em voz alta continua igual.",
+  "destaque": "11/12",
+  "fonte_nome": "OpenAI",
+  "convite_seguir": "Muda de voz, não de página: segue @erikson_sequeira.",
+  "fontes": [
+    "https://help.openai.com/en/articles/20001638-retiring-advanced-and-standard-voice-in-chatgpt",
+    "https://www.androidauthority.com/openai-retiring-chatgpt-advanced-standard-voice-3733978/",
+    "https://interestingengineering.com/ai-robotics/chatgpt-drops-two-voice-modes-december-2026"
+  ]
+}
