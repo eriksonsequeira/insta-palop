@@ -1,12 +1,4 @@
 {
- "2026-11-28": [
-  "estatisticas",
-  "reel_manha",
-  "carrossel",
-  "story_tarde",
-  "reel_noite",
-  "story_noite"
- ],
  "2026-11-29": [
   "estatisticas",
   "reel_manha",
@@ -120,5 +112,6 @@
   "story_fim_tarde_info",
   "herois_criar",
   "story_noite"
- ]
+ ],
+ "2026-12-06": []
 }
