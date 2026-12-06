@@ -459,6 +459,14 @@
       "pilar": "ia",
       "tema": "Pergunta aos seguidores: qual das duas ideias de negócio com IA começariam (restaurantes ou lojas do bairro)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261206-0936",
+      "created": "2026-12-06T09:36+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Rotular imagens realistas feitas com IA no Instagram/Facebook para não perder recomendações (regra Meta de 2/12/2026)",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -492,6 +500,7 @@
     "O Gemini responde em 0,39 s. Seguir @erikson_sequeira é ainda mais rápido.",
     "Estaciona primeiro. Depois segue @erikson_sequeira para mais boleias de IA.",
     "Os GPTs reformam-se a 11/12. Esta página não: segue @erikson_sequeira.",
-    "Já tens fontes favoritas. Falta a página favorita: segue @erikson_sequeira."
+    "Já tens fontes favoritas. Falta a página favorita: segue @erikson_sequeira.",
+    "Rótulo desta página: dicas reais, zero alcance perdido. Segue @erikson_sequeira."
   ]
 }
