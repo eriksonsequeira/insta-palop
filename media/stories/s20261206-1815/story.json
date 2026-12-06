@@ -1,0 +1,14 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Search Console: ver os cliques e o CTR vindos das Vistas gerais de IA e do Modo IA da Google (novo desde 1/12/2026)",
+  "titulo": "Descobre quantos cliques a IA da Google te manda",
+  "texto": "No Search Console, abre os relatórios de IA generativa e ativa Cliques e CTR. Desde 1/12 vês o que vem das Vistas gerais de IA e do Modo IA. Já inclui Instagram verificado.",
+  "destaque": "Cliques + CTR",
+  "fonte_nome": "Google Search Central",
+  "convite_seguir": "A Google mede os teus cliques. Aqui medes a tua evolução: segue @erikson_sequeira.",
+  "fontes": [
+    "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+    "https://momenticmarketing.com/ai-updates/gemini-in-search-console-ai-reports-2026-12"
+  ]
+}

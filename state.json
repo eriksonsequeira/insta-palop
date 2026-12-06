@@ -483,6 +483,14 @@
       "pilar": "ia",
       "tema": "Pergunta aos seguidores: o que os impede de começar uma das ideias de negócio com IA",
       "status": "publicado"
+    },
+    {
+      "id": "s20261206-1815",
+      "created": "2026-12-06T18:16+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Search Console: ver os cliques e o CTR vindos das Vistas gerais de IA e do Modo IA da Google (novo desde 1/12/2026)",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -518,6 +526,7 @@
     "Os GPTs reformam-se a 11/12. Esta página não: segue @erikson_sequeira.",
     "Já tens fontes favoritas. Falta a página favorita: segue @erikson_sequeira.",
     "Rótulo desta página: dicas reais, zero alcance perdido. Segue @erikson_sequeira.",
-    "Muda de voz, não de página: segue @erikson_sequeira."
+    "Muda de voz, não de página: segue @erikson_sequeira.",
+    "A Google mede os teus cliques. Aqui medes a tua evolução: segue @erikson_sequeira."
   ]
 }
