@@ -45,14 +45,18 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/Dgk2VYQK9i_/",
    "data": "2026-12-05T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 5,
    "heroi": "Yaa Asantewaa",
    "fila": "Yaa Asantewaa",
-   "pasta": "media/ep05-yaa-asantewaa"
+   "pasta": "media/ep05-yaa-asantewaa",
+   "youtube": "https://youtube.com/shorts/Ub4kRrppE74",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/Dgna3IvOewP/",
+   "data": "2026-12-06T18:00+00:00"
   }
- ]
+ ],
+ "pendentes": []
 }
