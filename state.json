@@ -499,6 +499,14 @@
       "pilar": "ia",
       "tema": "Lembrete conjunto das duas ideias de negócio com IA da série (#01 restaurantes e #02 lojas do bairro)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261207-0936",
+      "created": "2026-12-07T09:36+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Claude Design passa para dentro do Claude: mover ou descarregar projetos antes de o site fechar a 14/12/2026",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -535,6 +543,7 @@
     "Já tens fontes favoritas. Falta a página favorita: segue @erikson_sequeira.",
     "Rótulo desta página: dicas reais, zero alcance perdido. Segue @erikson_sequeira.",
     "Muda de voz, não de página: segue @erikson_sequeira.",
-    "A Google mede os teus cliques. Aqui medes a tua evolução: segue @erikson_sequeira."
+    "A Google mede os teus cliques. Aqui medes a tua evolução: segue @erikson_sequeira.",
+    "Move os projetos para o Claude. E o polegar para Seguir: @erikson_sequeira."
   ]
 }

@@ -1,0 +1,14 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Claude Design passa para dentro do Claude: mover ou descarregar projetos antes de o site fechar a 14/12/2026",
+  "titulo": "Usas o Claude Design? Salva os teus projetos até 14/12",
+  "texto": "O site claude.ai/design fecha. Abre cada projeto e escolhe «Move to Claude» ou descarrega o ZIP. Atenção: chats e comentários não passam e a mudança não se desfaz.",
+  "destaque": "14/12",
+  "fonte_nome": "Anthropic",
+  "convite_seguir": "Move os projetos para o Claude. E o polegar para Seguir: @erikson_sequeira.",
+  "fontes": [
+    "https://claude.com/changelog",
+    "https://claude.com/changelog/claude-design-has-moved-into-claude"
+  ]
+}
