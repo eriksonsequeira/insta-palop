@@ -1,0 +1,15 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Ver no Claude a estimativa do tempo que passas na app (Reflect > Time spent)",
+  "titulo": "Quanto tempo passas com a IA? O Claude já te diz",
+  "texto": "No Claude: Definições > Wellbeing > Reflect > Time spent. Vês uma estimativa do teu tempo na app, em todos os dispositivos. Grátis, com a memória ligada. Está a chegar aos poucos.",
+  "destaque": "Grátis",
+  "fonte_nome": "Anthropic (Centro de Ajuda do Claude)",
+  "convite_seguir": "O Reflect mostra onde vai o teu tempo. Investe-o bem: segue @erikson_sequeira.",
+  "fontes": [
+    "https://support.claude.com/en/articles/15672559-see-your-monthly-recap",
+    "https://releasebot.io/updates/anthropic/claude",
+    "https://claude.com/changelog/monthly-recap-and-break-reminders"
+  ]
+}

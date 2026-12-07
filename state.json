@@ -523,6 +523,14 @@
       "pilar": "ia",
       "tema": "Bastidores: porque a série de ideias de negócio com IA começou por restaurantes e lojas do bairro",
       "status": "publicado"
+    },
+    {
+      "id": "s20261207-1825",
+      "created": "2026-12-07T18:25+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Ver no Claude a estimativa do tempo que passas na app (Reflect > Time spent)",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -561,6 +569,7 @@
     "Muda de voz, não de página: segue @erikson_sequeira.",
     "A Google mede os teus cliques. Aqui medes a tua evolução: segue @erikson_sequeira.",
     "Move os projetos para o Claude. E o polegar para Seguir: @erikson_sequeira.",
-    "Os cortes acertam no ritmo. Acerta tu no botão Seguir: @erikson_sequeira."
+    "Os cortes acertam no ritmo. Acerta tu no botão Seguir: @erikson_sequeira.",
+    "O Reflect mostra onde vai o teu tempo. Investe-o bem: segue @erikson_sequeira."
   ]
 }
