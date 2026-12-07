@@ -507,6 +507,14 @@
       "pilar": "ia",
       "tema": "Claude Design passa para dentro do Claude: mover ou descarregar projetos antes de o site fechar a 14/12/2026",
       "status": "publicado"
+    },
+    {
+      "id": "s20261207-1305",
+      "created": "2026-12-07T13:05+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Video maker do Google Fotos: descrever o vídeo, receber sugestões de fotos e cortes ao ritmo da música para um Reel do negócio",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -544,6 +552,7 @@
     "Rótulo desta página: dicas reais, zero alcance perdido. Segue @erikson_sequeira.",
     "Muda de voz, não de página: segue @erikson_sequeira.",
     "A Google mede os teus cliques. Aqui medes a tua evolução: segue @erikson_sequeira.",
-    "Move os projetos para o Claude. E o polegar para Seguir: @erikson_sequeira."
+    "Move os projetos para o Claude. E o polegar para Seguir: @erikson_sequeira.",
+    "Os cortes acertam no ritmo. Acerta tu no botão Seguir: @erikson_sequeira."
   ]
 }
