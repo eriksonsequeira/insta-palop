@@ -56,14 +56,18 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/Dgna3IvOewP/",
    "data": "2026-12-06T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 6,
    "heroi": "Cesária Évora",
    "fila": "Cesária Évora",
-   "pasta": "media/ep06-cesaria-evora"
+   "pasta": "media/ep06-cesaria-evora",
+   "permalink": "https://www.instagram.com/reel/DgqITupoUmZ/",
+   "data": "2026-12-07T19:00+00:00",
+   "youtube": "https://youtube.com/shorts/JpGcRB-p6VY",
+   "yt_seo": 2,
+   "yt_cc": true
   }
- ]
+ ],
+ "pendentes": []
 }
