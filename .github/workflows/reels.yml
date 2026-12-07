@@ -12,6 +12,9 @@ on:
       dry_run:
         description: "1 = gerar sem publicar (fica como artefacto para ver)"
         default: "0"
+      avatar:
+        description: "1 = só descarregar a foto de perfil para testes/avatar.jpg (ramos de teste)"
+        default: "0"
 
 concurrency:
   group: ip-state
@@ -22,7 +25,24 @@ permissions:
   issues: write
 
 jobs:
+  avatar:
+    if: inputs.avatar == '1' && github.ref_name != 'main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: |
+          pip install pydantic requests -q
+          url=$(python -c "from ip import instagram; from ip.config import IG_USER_ID; print(instagram._req('GET', IG_USER_ID, fields='profile_picture_url')['profile_picture_url'])")
+          mkdir -p testes && curl -sfL "$url" -o testes/avatar.jpg && file testes/avatar.jpg
+          git config user.name "insta-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add testes/avatar.jpg && git commit -m "foto de perfil" && bash scripts/push.sh
   reel:
+    if: inputs.avatar != '1'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
