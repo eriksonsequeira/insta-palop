@@ -167,24 +167,42 @@ def aplicar_correcoes(ep: Episodio, gancho: str, correcoes: list[Correcao]) -> s
     return gancho
 
 
-def suavizar(textos: list[str]) -> list[str]:
+def suavizar(textos: list[str], forte: bool = False) -> list[str]:
     """O gerador de voz recusou o guião por 'conteúdo violento': reescreve SÓ as frases com detalhes de violência
-    (armas, método da morte), mantendo os factos, o número de cenas e a última cena intacta."""
+    (armas, método da morte), mantendo os factos, o número de cenas e a última cena intacta.
+    forte=True: também tira as palavras sobre a morte (matar, executar, assassinar…) — fala do fim de forma indireta.
+    Nunca rebenta: se a resposta não servir, devolve os textos como estavam."""
+    n = len(textos)
+
     class S(BaseModel):
-        cenas: list[str] = Field(description=f"Exatamente {len(textos)} textos, pela mesma ordem")
+        cenas: list[str] = Field(min_length=n, max_length=n, description=f"Exatamente {n} textos, pela mesma ordem")
     numeradas = "\n".join(f"{i + 1}. {t}" for i, t in enumerate(textos))
-    r = _claude("Um gerador de voz recusa narrações com detalhes violentos (esta é de uma série histórica educativa). "
-                "Reescreve APENAS as frases com armas, explosões, tiros, sangue ou o método de uma morte, de forma sóbria "
-                "('perdeu a vida', 'foi morto', 'tiraram-lhe a vida'), em português de Portugal, sem acrescentar nem "
-                "inventar factos e com um número de palavras parecido. Todas as outras cenas ficam EXATAMENTE iguais, "
-                f"incluindo a última.\n\n{numeradas}", S, tools="", timeout=300)
-    if len(r.cenas) != len(textos):
-        raise RuntimeError("suavizar devolveu outro número de cenas")
-    r.cenas[-1] = textos[-1]
-    for a, b in zip(textos, r.cenas):
-        if a != b:
-            print(f"[suavizar] {a!r} → {b!r}")
-    return [x.strip() for x in r.cenas]
+    pedido = ("Um gerador de voz recusa narrações com detalhes violentos (esta é de uma série histórica educativa). "
+              "Reescreve APENAS as frases com armas, explosões, tiros, sangue ou o método de uma morte, de forma sóbria "
+              "('perdeu a vida', 'foi morto', 'tiraram-lhe a vida'), em português de Portugal, sem acrescentar nem "
+              "inventar factos e com um número de palavras parecido. Todas as outras cenas ficam EXATAMENTE iguais, "
+              "incluindo a última.")
+    if forte:
+        pedido += (" O gerador JÁ RECUSOU a versão sóbria: evita também as palavras morte, morto, matar, assassinar, "
+                   "executar, fuzilar, prisão violenta, tortura e corpo. Diz o fim de forma indireta e digna "
+                   "('a sua vida foi interrompida', 'não voltou a ser visto', 'partiu cedo demais').")
+    pedido += f" Devolve exatamente {n} textos, um por cena, pela mesma ordem.\n\n{numeradas}"
+    for tent in range(2):
+        try:
+            r = _claude(pedido, S, tools="", timeout=300)
+        except Exception as e:  # noqa: BLE001
+            print(f"[suavizar] falhou ({e})")
+            continue
+        if len(r.cenas) != n:
+            print(f"[suavizar] devolveu {len(r.cenas)} cenas em vez de {n} — tento de novo")
+            continue
+        r.cenas[-1] = textos[-1]
+        for a, b in zip(textos, r.cenas):
+            if a != b:
+                print(f"[suavizar] {a!r} → {b!r}")
+        return [x.strip() or a for x, a in zip(r.cenas, textos)]
+    print("[suavizar] sem resultado utilizável — sigo com o texto como estava")
+    return textos
 
 
 def rever_imagens(ep: Episodio, pasta) -> RevisaoImagens:

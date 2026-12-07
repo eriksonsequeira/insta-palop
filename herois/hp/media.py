@@ -140,13 +140,13 @@ def _tts(texto: str) -> tuple[bytes, str] | None:
 def narrar(textos: list[str], out_wav: Path) -> list[str]:
     """Narração SEMPRE com a voz fixa (Orus, 3.1, etiqueta A). Poupa a quota (poucos pedidos por dia):
     1) guião inteiro; 2) se recusado por conteúdo, o Claude suaviza as frases violentas e tenta de novo;
-    3) ainda recusado → 2 metades. Nunca troca de modelo/voz. Devolve os textos usados (para legendas/alinhamento)."""
+    3) ainda recusado → suaviza mais (sem palavras sobre a morte); 4) → 2 metades. Nunca troca de modelo/voz. Devolve os textos usados (para legendas/alinhamento)."""
     from . import brain
-    tentativas = [("inteiro", 1), ("suavizado", 1), ("suavizado em 2 partes", 2)]
+    tentativas = [("inteiro", 1), ("suavizado", 1), ("muito suavizado", 1), ("muito suavizado em 2 partes", 2)]
     partes_wav: list[Path] = []
     for nome, n in tentativas:
-        if nome == "suavizado":
-            textos = brain.suavizar(textos)
+        if nome in ("suavizado", "muito suavizado"):
+            textos = brain.suavizar(textos, forte=nome == "muito suavizado")
         k = -(-len(textos) // n)
         grupos = ["\n\n".join(textos[i:i + k]) for i in range(0, len(textos), k)]
         partes_wav = []
