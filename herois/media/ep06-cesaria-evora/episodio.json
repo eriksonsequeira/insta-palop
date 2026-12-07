@@ -1,0 +1,83 @@
+{
+ "heroi": "Cesária Évora",
+ "datas": "1941 – 2011",
+ "paises": "Cabo Verde",
+ "personagem": "Cape Verdean woman in her fifties, Black African, dark brown skin, full round face, warm heavy-lidded dark eyes, calm melancholic gentle smile, short natural curly black hair with a few grey strands, sturdy full-figured build, small gold hoop earrings and a thin gold necklace, simple loose colorful printed cotton dress in warm ochre and deep blue tones, always barefoot",
+ "titulo_ecra": "AOS 47 ANOS, PARTIU À CONQUISTA DO MUNDO",
+ "cenas": [
+  {
+   "texto": "Aos 47 anos, quase ninguém a conhecia fora de Cabo Verde. Depois, conquistou o mundo. Descalça.",
+   "ano": null,
+   "prompt": "HERO standing barefoot center stage on a large concert stage, eyes half closed, singing into a vintage microphone, warm golden spotlight from above, a vast dark audience silhouetted far behind her with soft lights, her bare feet clearly visible on the wooden stage, epic cinematic low angle, empty dark stage floor in the lower third"
+  },
+  {
+   "texto": "Chamava-se Cesária Évora. Nasceu em 1941, no Mindelo, ilha de São Vicente, Cabo Verde.",
+   "ano": "1941",
+   "prompt": "Wide view of the port town of Mindelo in the 1940s at golden hour, colorful colonial-era two-storey houses in pastel colors, a calm turquoise bay with small wooden fishing boats, dry brown volcanic mountains behind, Black African townspeople with dark brown skin in simple 1940s clothes walking along the waterfront, calm sea in the lower third"
+  },
+  {
+   "texto": "Perdeu o pai quando era criança. Cresceu pobre e, por volta dos dez anos, foi para um orfanato.",
+   "ano": null,
+   "prompt": "A small Black African girl about ten years old with dark brown skin, short curly black hair, wearing a simple clean white cotton dress, singing with eyes closed among a choir of other neatly dressed Black African girls with dark brown skin in a modest whitewashed room with soft light through a wooden window, tender hopeful mood, plain floor in the lower third"
+  },
+  {
+   "texto": "Aos 16 anos, já cantava mornas nos bares do porto.",
+   "ano": null,
+   "prompt": "Young HERO as a slim teenager of sixteen with the same face, in a simple 1950s cotton dress, singing in a small lamplit harbor café in Mindelo at night, Black African musicians with dark brown skin playing a violin, an acoustic guitar and a small cavaquinho beside her, ships' lights glowing through the open door, warm intimate atmosphere, wooden floor in the lower third"
+  },
+  {
+   "texto": "Mas cantar não pagava as contas. Nos anos 70, calou-se durante dez anos.",
+   "ano": null,
+   "prompt": "HERO in her thirties sitting quietly alone at an open window of a modest house in Mindelo, looking out at the grey evening sea, a silent acoustic guitar leaning against the wall, muted blue twilight tones, reflective and melancholic but dignified mood, simple tiled floor in the lower third"
+  },
+  {
+   "texto": "Voltou a cantar. Em 1988, em França, gravou o primeiro álbum: «La Diva aux Pieds Nus», a diva dos pés descalços.",
+   "ano": "1988",
+   "prompt": "HERO in a 1980s recording studio in Paris, barefoot, singing with emotion into a studio microphone with large headphones, Black African musicians with dark brown skin playing guitar and cavaquinho behind a glass window, warm studio lights, vinyl records on shelves without any readable text, studio floor in the lower third"
+  },
+  {
+   "texto": "Em 1992, o disco «Miss Perfumado», com a canção «Sodade», levou a morna de Cabo Verde ao mundo inteiro.",
+   "ano": "1992",
+   "prompt": "HERO singing barefoot on a grand European concert hall stage, rich red velvet curtains and golden balconies full of applauding audience, soft blue and gold lights, a vision of ocean waves and seagulls subtly blending into the air above the stage evoking longing and the sea, open stage floor in the lower third"
+  },
+  {
+   "texto": "Em 2004, ganhou um Grammy. No palco, cantava sempre descalça. Diz-se que era em homenagem à gente humilde da sua terra.",
+   "ano": "2004",
+   "prompt": "HERO standing proudly in an elegant ochre dress, barefoot, holding a shiny golden music award trophy, smiling warmly with quiet pride under bright ceremony lights, glamorous dark background with soft bokeh, empty space in the lower third"
+  },
+  {
+   "texto": "Partiu em 2011, na sua ilha. Em 2019, a UNESCO declarou a morna património da Humanidade. O aeroporto de São Vicente tem o seu nome.",
+   "ano": "2019",
+   "prompt": "Sunset over the bay of Mindelo, a crowd of Black African Cape Verdeans with dark brown skin of all ages in colorful clothes singing together on the waterfront, musicians with guitars and violins, a modern airplane flying across the orange sky above the island mountains, a large luminous portrait of HERO smiling softly in the clouds, emotional and proud mood, calm water in the lower third"
+  },
+  {
+   "texto": "Cesária Évora. Heroína de África.",
+   "ano": null,
+   "prompt": "Iconic portrait of HERO standing barefoot on black volcanic rocks by the Atlantic ocean at golden sunset, wind gently moving her dress, eyes closed in serene pride, glowing warm light around her, majestic and timeless composition, open ocean surface in the lower third"
+  }
+ ],
+ "legenda": "Aos 47 anos, quase ninguém a conhecia. Depois, o mundo inteiro cantou com ela. 🇨🇻\nCesária Évora nasceu no Mindelo em 1941, cresceu pobre e passou anos num orfanato.\nCalou-se durante uma década, voltou e levou a morna de Cabo Verde aos maiores palcos do mundo — sempre descalça.\nGanhou um Grammy em 2004 e hoje a morna é Património da Humanidade.\nQual é a tua morna preferida da Cesária? Diz-nos nos comentários 👇\nSegue @herois_africanos para conheceres mais heróis da nossa história.",
+ "hashtags": [
+  "CesariaEvora",
+  "CaboVerde",
+  "Morna",
+  "Sodade",
+  "HeroisDeAfrica",
+  "PALOP",
+  "HistoriaAfricana",
+  "DivaDosPesDescalcos"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Ces%C3%A1ria_%C3%89vora",
+  "https://www.britannica.com/biography/Cesaria-Evora",
+  "https://www.npr.org/sections/therecord/2011/12/17/143893835/ces-ria-vora-grammy-winning-cape-verdean-singer-has-died",
+  "https://www.infopedia.pt/artigos/$cesaria-evora",
+  "https://ich.unesco.org/en/RL/morna-musical-practice-of-cabo-verde-01469",
+  "https://observador.pt/2019/12/11/a-morna-e-oficialmente-patrimonio-imaterial-da-humanidade/",
+  "https://globalvoices.org/2019/12/09/morna-a-music-style-from-cabo-verde-recognized-as-world-heritage/"
+ ],
+ "numero": 6,
+ "fila": "Cesária Évora",
+ "proximo": "A VOZ DA INDEPENDÊNCIA DO CONGO|de quem a Bélgica devolveu só um dente em 2022",
+ "thumb_ms": 105200
+}

@@ -58,5 +58,12 @@
    "data": "2026-12-06T18:00+00:00"
   }
  ],
- "pendentes": []
+ "pendentes": [
+  {
+   "numero": 6,
+   "heroi": "Cesária Évora",
+   "fila": "Cesária Évora",
+   "pasta": "media/ep06-cesaria-evora"
+  }
+ ]
 }
