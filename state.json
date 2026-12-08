@@ -564,6 +564,14 @@
       "pilar": "ia",
       "tema": "Pergunta aos seguidores: há alguém na família com um negócio que precisava de um assistente de IA ou de uma loja online",
       "status": "publicado"
+    },
+    {
+      "id": "s20261208-1816",
+      "created": "2026-12-08T18:16+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Nano Banana 3 na app Gemini: tirar o fundo de uma foto de produto ou logótipo (fundo transparente) para catálogo e stickers",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -605,6 +613,7 @@
     "Os cortes acertam no ritmo. Acerta tu no botão Seguir: @erikson_sequeira.",
     "O Reflect mostra onde vai o teu tempo. Investe-o bem: segue @erikson_sequeira.",
     "15 segundos chegam para um anúncio. Basta 1 para seguires @erikson_sequeira.",
-    "Pergunta em voz alta onde há dicas destas. Resposta: segue @erikson_sequeira."
+    "Pergunta em voz alta onde há dicas destas. Resposta: segue @erikson_sequeira.",
+    "O fundo sai da foto. Tu ficas em primeiro plano: segue @erikson_sequeira."
   ]
 }
