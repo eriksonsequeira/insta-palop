@@ -556,6 +556,14 @@
       "pilar": "ia",
       "tema": "Pesquisa Live da Google: apontar a câmara e perguntar em voz alta (agora com Gemini 4 Live)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261208-1524",
+      "created": "2026-12-08T15:24+00:00",
+      "tipo": "pergunta",
+      "pilar": "ia",
+      "tema": "Pergunta aos seguidores: há alguém na família com um negócio que precisava de um assistente de IA ou de uma loja online",
+      "status": "rascunho"
     }
   ],
   "convites": [
