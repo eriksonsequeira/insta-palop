@@ -67,14 +67,18 @@
    "youtube": "https://youtube.com/shorts/JpGcRB-p6VY",
    "yt_seo": 2,
    "yt_cc": true
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 7,
    "heroi": "Patrice Lumumba",
    "fila": "Patrice Lumumba",
-   "pasta": "media/ep07-patrice-lumumba"
+   "pasta": "media/ep07-patrice-lumumba",
+   "youtube": "https://youtube.com/shorts/YWJbgguTR5A",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DgskKrdKW9v/",
+   "data": "2026-12-08T18:00+00:00"
   }
- ]
+ ],
+ "pendentes": []
 }
