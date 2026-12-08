@@ -80,5 +80,12 @@
    "data": "2026-12-08T18:00+00:00"
   }
  ],
- "pendentes": []
+ "pendentes": [
+  {
+   "numero": 8,
+   "heroi": "Shaka Zulu",
+   "fila": "Shaka Zulu",
+   "pasta": "media/ep08-shaka-zulu"
+  }
+ ]
 }
