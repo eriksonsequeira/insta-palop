@@ -69,5 +69,12 @@
    "yt_cc": true
   }
  ],
- "pendentes": []
+ "pendentes": [
+  {
+   "numero": 7,
+   "heroi": "Patrice Lumumba",
+   "fila": "Patrice Lumumba",
+   "pasta": "media/ep07-patrice-lumumba"
+  }
+ ]
 }
