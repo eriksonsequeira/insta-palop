@@ -40,15 +40,6 @@
    "substitui": "reel_manha"
   }
  ],
- "2026-11-30": [
-  "estatisticas",
-  "reel_pessoal_app_ia",
-  "story_manha_info",
-  "story_almoco_info",
-  "story_tarde",
-  "story_fim_tarde_info",
-  "story_noite"
- ],
  "2026-12-01": [
   "estatisticas",
   "story_manha_info",
@@ -126,5 +117,8 @@
   "story_tarde",
   "herois",
   "story_fim_tarde_info"
+ ],
+ "2026-12-08": [
+  "estatisticas"
  ]
 }
