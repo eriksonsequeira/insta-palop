@@ -531,6 +531,14 @@
       "pilar": "ia",
       "tema": "Ver no Claude a estimativa do tempo que passas na app (Reflect > Time spent)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261208-0934",
+      "created": "2026-12-08T09:34+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Google Vids: criar grátis até 3 vídeos de IA de 15 s por mês para anunciar o negócio (Gemini Omni 1.2 Flash)",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -570,6 +578,7 @@
     "A Google mede os teus cliques. Aqui medes a tua evolução: segue @erikson_sequeira.",
     "Move os projetos para o Claude. E o polegar para Seguir: @erikson_sequeira.",
     "Os cortes acertam no ritmo. Acerta tu no botão Seguir: @erikson_sequeira.",
-    "O Reflect mostra onde vai o teu tempo. Investe-o bem: segue @erikson_sequeira."
+    "O Reflect mostra onde vai o teu tempo. Investe-o bem: segue @erikson_sequeira.",
+    "15 segundos chegam para um anúncio. Basta 1 para seguires @erikson_sequeira."
   ]
 }
