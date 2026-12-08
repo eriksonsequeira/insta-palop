@@ -1,0 +1,121 @@
+{
+  "id": "20261208-1150",
+  "pilar": "ia",
+  "formato": "v2-ferramentas",
+  "tema": "5 ferramentas de IA com plano grátis para criar o marketing de um pequeno negócio (posts, Reels, propostas, gráficos e voz-off) sem designer",
+  "legenda": "Ferramentas de IA grátis para marketing: o teu pequeno negócio já pode ter posts, Reels e propostas com ar profissional, sem contratar um designer.\n\nO problema da maioria dos empreendedores não é falta de produto. É falta de tempo para mostrar o produto. Estas 5 ferramentas de inteligência artificial tratam da parte técnica: tu dás a ideia, elas dão o formato.\n\nComo tirar partido disto sem te perderes:\n1. Faz primeiro o texto. Escreve em 3 linhas o que vendes, a quem e porquê. Serve para todas as ferramentas.\n2. Cria um modelo e repete. Um modelo de post no Canva com as tuas cores poupa-te horas todas as semanas.\n3. Vídeo curto vende mais. Um Reel legendado no CapCut é visto mesmo sem som, como acontece muito com quem poupa dados móveis.\n4. Lê as letras pequenas. Em alguns planos grátis os ficheiros saem com a marca da ferramenta ou não podem ser usados para fins comerciais, como no ElevenLabs. Confirma antes de pôr em anúncios.\n5. Mede. Publica durante 2 semanas e vê o que gera mensagens no WhatsApp. Fica com essa ferramenta e larga o resto.\n\nComo empreendedor cabo-verdiano, vejo que um pequeno negócio da Praia, de Luanda ou de Lisboa pode hoje competir em imagem com uma marca grande. A diferença está na constância, não no orçamento.\n\nOs preços mudam e variam por país. Confirma sempre no site oficial antes de pagares.\n\nQual destas vais experimentar primeiro? Guarda este post e comenta IA para eu partilhar mais ferramentas para automatizar o teu negócio.\n\nFonte: sites oficiais da Canva, CapCut, Gamma, Napkin AI e ElevenLabs",
+  "hashtags": [
+    "ferramentasdeia",
+    "iaparanegocios",
+    "marketingdigital",
+    "pequenasempresas",
+    "empreendedorismo"
+  ],
+  "fontes": [
+    "https://www.capcut.com/pricing",
+    "https://www.napkin.ai/pricing",
+    "https://elevenlabs.io/pricing",
+    "https://help.gamma.app/en/articles/7834324-how-much-does-gamma-cost",
+    "https://help.gamma.app/en/articles/8022861-how-do-i-upgrade-my-gamma-plan",
+    "https://www.canva.com/learn/everything-about-canvas-new-pricing/",
+    "https://www.canva.com/magic-write/"
+  ],
+  "alt_text": "Ferramentas de IA grátis: marketing sem designer — 5 apps para criar posts, vídeos e propostas do teu negócio",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ],
+  "v2": {
+    "formato": "ferramentas",
+    "tema": "5 ferramentas de IA com plano grátis para criar o marketing de um pequeno negócio (posts, Reels, propostas, gráficos e voz-off) sem designer",
+    "capa_titulo": "Ferramentas de IA grátis: marketing sem designer",
+    "capa_sub": "5 apps para criar posts, vídeos e propostas do teu negócio",
+    "slides": [
+      {
+        "tipo": "ferramenta",
+        "titulo": "Canva",
+        "texto": "Crias posts, flyers e menus a partir de modelos prontos, com IA para escrever textos. Ex.: o cartaz da promoção de sexta da tua loja em 10 minutos.",
+        "extra": "Grátis (IA limitada) · planos pagos",
+        "url": "https://www.canva.com",
+        "chip": "Melhor para: posts e flyers",
+        "resultado": "",
+        "icone": "🎨"
+      },
+      {
+        "tipo": "ferramenta",
+        "titulo": "CapCut",
+        "texto": "Editas vídeos no telemóvel e geras legendas automáticas. Ex.: gravas 30 segundos a mostrar um prato e sai um Reel legendado, pronto a publicar.",
+        "extra": "Grátis · Pro 19,99 $/mês",
+        "url": "https://www.capcut.com",
+        "chip": "Melhor para: Reels com legendas",
+        "resultado": "",
+        "icone": "🎬"
+      },
+      {
+        "tipo": "ferramenta",
+        "titulo": "Gamma",
+        "texto": "Escreves o que queres e a IA monta uma apresentação ou página. Ex.: uma proposta comercial para um hotel ou o portefólio do teu serviço.",
+        "extra": "Grátis: 400 créditos · Plus/Pro pagos",
+        "url": "https://gamma.app",
+        "chip": "Melhor para: propostas comerciais",
+        "resultado": "",
+        "icone": "📊"
+      },
+      {
+        "tipo": "ferramenta",
+        "titulo": "Napkin AI",
+        "texto": "Colas um texto e transforma-o em esquema ou gráfico visual. Ex.: explicar em 1 imagem como funciona a tua entrega ou o teu processo de encomenda.",
+        "extra": "Grátis: 500 créditos/semana · Plus 9 $/mês",
+        "url": "https://www.napkin.ai",
+        "chip": "Melhor para: gráficos simples",
+        "resultado": "",
+        "icone": "🧩"
+      },
+      {
+        "tipo": "ferramenta",
+        "titulo": "ElevenLabs",
+        "texto": "Transforma texto em voz natural. Ex.: a narração de um vídeo do teu produto, sem gravares a tua voz nem alugares estúdio.",
+        "extra": "Grátis: 10k créditos/mês · Starter 6 $/mês",
+        "url": "https://elevenlabs.io",
+        "chip": "Melhor para: voz-off em vídeos",
+        "resultado": "",
+        "icone": "🎙️"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Começa por uma, não pelas cinco",
+        "texto": "Escolhe a ferramenta do formato que mais vende: posts, vídeo ou proposta. Usa o plano grátis 2 semanas. Antes de anunciar, vê se o plano permite uso comercial.",
+        "extra": "",
+        "url": "",
+        "chip": "15 min",
+        "resultado": "Conteúdo semanal sem pagar designer",
+        "icone": "✅"
+      }
+    ],
+    "cta_titulo": "Guarda para criares o próximo post do teu negócio",
+    "cta_comentario": "IA",
+    "legenda": "Ferramentas de IA grátis para marketing: o teu pequeno negócio já pode ter posts, Reels e propostas com ar profissional, sem contratar um designer.\n\nO problema da maioria dos empreendedores não é falta de produto. É falta de tempo para mostrar o produto. Estas 5 ferramentas de inteligência artificial tratam da parte técnica: tu dás a ideia, elas dão o formato.\n\nComo tirar partido disto sem te perderes:\n1. Faz primeiro o texto. Escreve em 3 linhas o que vendes, a quem e porquê. Serve para todas as ferramentas.\n2. Cria um modelo e repete. Um modelo de post no Canva com as tuas cores poupa-te horas todas as semanas.\n3. Vídeo curto vende mais. Um Reel legendado no CapCut é visto mesmo sem som, como acontece muito com quem poupa dados móveis.\n4. Lê as letras pequenas. Em alguns planos grátis os ficheiros saem com a marca da ferramenta ou não podem ser usados para fins comerciais, como no ElevenLabs. Confirma antes de pôr em anúncios.\n5. Mede. Publica durante 2 semanas e vê o que gera mensagens no WhatsApp. Fica com essa ferramenta e larga o resto.\n\nComo empreendedor cabo-verdiano, vejo que um pequeno negócio da Praia, de Luanda ou de Lisboa pode hoje competir em imagem com uma marca grande. A diferença está na constância, não no orçamento.\n\nOs preços mudam e variam por país. Confirma sempre no site oficial antes de pagares.\n\nQual destas vais experimentar primeiro? Guarda este post e comenta IA para eu partilhar mais ferramentas para automatizar o teu negócio.\n\nFonte: sites oficiais da Canva, CapCut, Gamma, Napkin AI e ElevenLabs",
+    "hashtags": [
+      "ferramentasdeia",
+      "iaparanegocios",
+      "marketingdigital",
+      "pequenasempresas",
+      "empreendedorismo"
+    ],
+    "fontes": [
+      "https://www.capcut.com/pricing",
+      "https://www.napkin.ai/pricing",
+      "https://elevenlabs.io/pricing",
+      "https://help.gamma.app/en/articles/7834324-how-much-does-gamma-cost",
+      "https://help.gamma.app/en/articles/8022861-how-do-i-upgrade-my-gamma-plan",
+      "https://www.canva.com/learn/everything-about-canvas-new-pricing/",
+      "https://www.canva.com/magic-write/"
+    ]
+  }
+}
