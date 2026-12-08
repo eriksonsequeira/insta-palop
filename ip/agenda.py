@@ -26,7 +26,9 @@ SLOTS = [
     # (11:30 e 15:30) e publicado às 18:00. "criar" não faz nada se já houver um episódio pendente.
     ("herois", "17:30", "herois.yml", 4, {"acao": "publicar"}),  # prepara às 17:30, publica às 18:00 em ponto
     ("herois_criar", "20:00", "herois.yml", 3.5, {"acao": "criar"}),  # episódio de amanhã
-    ("herois_refazer", "12:00", "herois.yml", 3, {"acao": "criar"}),  # se a revisão das 11:30 o rejeitou
+    ("herois_madrugada", "01:30", "herois.yml", 5, {"acao": "criar"}),  # quota de imagens renovada à meia-noite UTC
+    ("herois_manha", "09:00", "herois.yml", 3, {"acao": "criar"}),  # quota da voz renovada às 08:00 UTC
+    ("herois_refazer", "12:00", "herois.yml", 5, {"acao": "criar"}),  # mais uma tentativa (a reserva cheia não gasta nada)
     ("herois_semanal", "10:00", "herois.yml", 8, {"acao": "semanal", "_dias": [6]}),  # domingo: compilação longa no YouTube
     ("herois_relatorio", "09:00", "herois.yml", 10, {"acao": "relatorio", "_dias": [0]}),  # segunda: relatório semanal
 ]

@@ -49,16 +49,18 @@ jobs:
       - name: Ver se há episódio pendente
         id: st
         # pendente=1 quando a reserva está cheia (2 episódios prontos); com o formato antigo conta o "pendente" único
-        run: echo "pendente=$(python -c "import json;s=json.load(open('state.json'));n=len(s.get('pendentes') or ([1] if s.get('pendente') else []));print(1 if n>=2 else 0)")" >> "$GITHUB_OUTPUT"
+        run: |
+          echo "pendente=$(python -c "import json;s=json.load(open('state.json'));n=len(s.get('pendentes') or ([1] if s.get('pendente') else []));print(1 if n>=2 else 0)")" >> "$GITHUB_OUTPUT"
+          echo "vazio=$(python -c "import json;s=json.load(open('state.json'));print(0 if s.get('pendentes') else 1)")" >> "$GITHUB_OUTPUT"
       - name: Instalar dependências
-        if: (steps.st.outputs.pendente == '0' && inputs.acao == 'auto') || inputs.acao == 'criar' || inputs.dry_run == '1'
+        if: (steps.st.outputs.pendente == '0' && inputs.acao == 'auto') || inputs.acao == 'criar' || inputs.dry_run == '1' || (inputs.acao == 'publicar' && steps.st.outputs.vazio == '1')  # sem vídeo pronto à hora de publicar: cria-o já
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
           pip install pydantic requests pillow faster-whisper numpy
           npm install -g @anthropic-ai/claude-code
           cd studio && npm ci && npx remotion browser ensure
       - name: Criar episódio
-        if: (steps.st.outputs.pendente == '0' && inputs.acao == 'auto') || inputs.acao == 'criar' || inputs.dry_run == '1'
+        if: (steps.st.outputs.pendente == '0' && inputs.acao == 'auto') || inputs.acao == 'criar' || inputs.dry_run == '1' || (inputs.acao == 'publicar' && steps.st.outputs.vazio == '1')  # sem vídeo pronto à hora de publicar: cria-o já
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
