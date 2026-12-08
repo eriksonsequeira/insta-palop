@@ -548,6 +548,14 @@
       "pilar": "ia",
       "tema": "Google Vids: criar grátis até 3 vídeos de IA de 15 s por mês para anunciar o negócio (Gemini Omni 1.2 Flash)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261208-1308",
+      "created": "2026-12-08T13:09+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Pesquisa Live da Google: apontar a câmara e perguntar em voz alta (agora com Gemini 4 Live)",
+      "status": "rascunho"
     }
   ],
   "convites": [
@@ -588,6 +596,7 @@
     "Move os projetos para o Claude. E o polegar para Seguir: @erikson_sequeira.",
     "Os cortes acertam no ritmo. Acerta tu no botão Seguir: @erikson_sequeira.",
     "O Reflect mostra onde vai o teu tempo. Investe-o bem: segue @erikson_sequeira.",
-    "15 segundos chegam para um anúncio. Basta 1 para seguires @erikson_sequeira."
+    "15 segundos chegam para um anúncio. Basta 1 para seguires @erikson_sequeira.",
+    "Pergunta em voz alta onde há dicas destas. Resposta: segue @erikson_sequeira."
   ]
 }

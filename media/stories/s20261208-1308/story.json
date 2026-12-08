@@ -1,0 +1,15 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Pesquisa Live da Google: apontar a câmara e perguntar em voz alta (agora com Gemini 4 Live)",
+  "titulo": "Aponta a câmara e pergunta: o Google responde em voz alta",
+  "texto": "Na app Google, toca em Live por baixo da barra de pesquisa, liga a câmara e pergunta em português. Funciona em mais de 200 países e está a receber o novo Gemini 4 Live.",
+  "destaque": "200+ países",
+  "fonte_nome": "Google",
+  "convite_seguir": "Pergunta em voz alta onde há dicas destas. Resposta: segue @erikson_sequeira.",
+  "fontes": [
+    "https://blog.google/intl/pt-pt/produtos/connect-communicate/a-pesquisa-live-expande-se-globalmente/",
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+    "https://support.google.com/websearch/answer/16329036?hl=en"
+  ]
+}
