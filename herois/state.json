@@ -78,15 +78,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DgskKrdKW9v/",
    "data": "2026-12-08T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 8,
    "heroi": "Shaka Zulu",
    "fila": "Shaka Zulu",
-   "pasta": "media/ep08-shaka-zulu"
-  },
+   "pasta": "media/ep08-shaka-zulu",
+   "youtube": "https://youtube.com/shorts/4QKU4hynPH0",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DgvH1k-NaTF/",
+   "data": "2026-12-09T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 9,
    "heroi": "Kimpa Vita",
