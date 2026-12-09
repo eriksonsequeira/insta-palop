@@ -86,6 +86,12 @@
    "heroi": "Shaka Zulu",
    "fila": "Shaka Zulu",
    "pasta": "media/ep08-shaka-zulu"
+  },
+  {
+   "numero": 9,
+   "heroi": "Kimpa Vita",
+   "fila": "Kimpa Vita (Dona Beatriz)",
+   "pasta": "media/ep09-kimpa-vita-dona-beatriz"
   }
  ]
 }
