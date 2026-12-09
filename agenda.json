@@ -40,15 +40,6 @@
    "substitui": "reel_manha"
   }
  ],
- "2026-12-01": [
-  "estatisticas",
-  "story_manha_info",
-  "carrossel_v2_app",
-  "story_almoco_info",
-  "story_tarde",
-  "story_fim_tarde_info",
-  "story_noite"
- ],
  "2026-12-02": [
   "estatisticas",
   "reel_tesla",
@@ -131,5 +122,6 @@
   "story_fim_tarde_info",
   "herois_criar",
   "story_noite"
- ]
+ ],
+ "2026-12-09": []
 }
