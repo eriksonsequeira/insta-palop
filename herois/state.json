@@ -92,6 +92,12 @@
    "heroi": "Kimpa Vita",
    "fila": "Kimpa Vita (Dona Beatriz)",
    "pasta": "media/ep09-kimpa-vita-dona-beatriz"
+  },
+  {
+   "numero": 10,
+   "heroi": "Thomas Sankara",
+   "fila": "Thomas Sankara",
+   "pasta": "media/ep10-thomas-sankara"
   }
  ]
 }

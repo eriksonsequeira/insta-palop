@@ -1,0 +1,79 @@
+{
+ "heroi": "Thomas Sankara",
+ "datas": "1949 – 1987",
+ "paises": "Burkina Faso",
+ "personagem": "Black African man, dark brown skin, about 35 years old, slim and athletic build, short cropped black hair, thin neat moustache, warm confident smile and bright determined eyes, wearing a crisp khaki military fatigue uniform with rolled sleeves and a red beret tilted to the side, 1980s West Africa",
+ "titulo_ecra": "VENDEU OS MERCEDES DO GOVERNO",
+ "cenas": [
+  {
+   "texto": "Um presidente que vendeu os carros de luxo do Estado. E mudou um país em quatro anos.",
+   "ano": null,
+   "prompt": "HERO standing proudly in the foreground with arms crossed, smiling confidently, a small simple white compact car behind him on a red dirt road, golden sunset over the Sahel savanna, cinematic low angle, empty space in the lower third"
+  },
+  {
+   "texto": "Chamava-se Thomas Sankara. Nasceu em 1949, em Yako, no Alto Volta, então colónia francesa.",
+   "ano": "1949",
+   "prompt": "A small West African town in 1949 with mud-brick houses and baobab trees, Black African families with dark brown skin in colorful 1940s clothing, warm morning light, dusty red earth, wide establishing shot"
+  },
+  {
+   "texto": "Cresceu na colónia e tornou-se militar. Mas também tocava guitarra numa banda.",
+   "ano": null,
+   "prompt": "HERO as a young man in a casual 1970s shirt playing an electric guitar on a small stage with a band of Black African musicians with dark brown skin, joyful atmosphere, warm stage lights"
+  },
+  {
+   "texto": "Em 1983, com apenas 33 anos, chegou a presidente. Viu um povo pobre e decidiu agir.",
+   "ano": "1983",
+   "prompt": "HERO standing on a simple wooden platform addressing a large hopeful crowd of Black African people with dark brown skin in 1980s clothing, raising one fist, bright blue sky, Ouagadougou"
+  },
+  {
+   "texto": "Vendeu os Mercedes do governo. Os ministros passaram a andar em pequenos Renault 5. Baixou o próprio salário.",
+   "ano": null,
+   "prompt": "HERO smiling beside a row of small modest white compact cars on a sunny street, Black African officials with dark brown skin in suits stepping into them, a line of shiny black luxury sedans driving away in the background"
+  },
+  {
+   "texto": "Em 1984, deu ao país um novo nome: Burkina Faso, a terra dos homens íntegros.",
+   "ano": "1984",
+   "prompt": "HERO standing tall at a festive gathering, joyful crowd of Black African people with dark brown skin celebrating with traditional drums and dancing, colorful fabrics, golden afternoon light"
+  },
+  {
+   "texto": "Vacinou milhões e plantou cerca de dez milhões de árvores contra o deserto.",
+   "ano": null,
+   "prompt": "HERO kneeling to plant a young tree sapling in dry red soil alongside smiling Black African villagers with dark brown skin, rows of young green trees stretching toward the horizon, a nurse with a vaccination kit and children in the background"
+  },
+  {
+   "texto": "Proibiu o casamento forçado. Dizia: sem a libertação da mulher, não há revolução verdadeira.",
+   "ano": null,
+   "prompt": "HERO standing beside confident Black African women with dark brown skin in colorful 1980s clothing and work uniforms, women at the front looking forward with pride, bright daylight"
+  },
+  {
+   "texto": "Em 1987, aos 37 anos, foi assassinado. Mas o seu exemplo de honestidade inspira hoje a juventude africana.",
+   "ano": "1987",
+   "prompt": "Young Black African people with dark brown skin in modern clothing gathered at dusk holding candles in front of a large painted mural portrait of HERO on a wall, hopeful and dignified mood"
+  },
+  {
+   "texto": "Thomas Sankara. Herói de África.",
+   "ano": null,
+   "prompt": "HERO standing heroically on a hill overlooking a green Sahel landscape at sunrise, red beret, looking toward the horizon with determination, epic cinematic composition"
+  }
+ ],
+ "legenda": "Vendeu os Mercedes do governo e pôs os ministros a andar em carros baratos. 🚗\nThomas Sankara chegou a presidente aos 33 anos e deu ao seu país um novo nome: Burkina Faso, a terra dos homens íntegros.\nPlantou cerca de dez milhões de árvores, vacinou milhões e defendeu os direitos das mulheres.\nPartiu aos 37 anos, mas o seu exemplo de honestidade continua vivo.\nQue líder africano de hoje devia aprender com Sankara? Diz nos comentários 👇\nSegue @herois_africanos para mais histórias de África que ninguém te contou.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "ThomasSankara",
+  "BurkinaFaso",
+  "HistoriaAfricana",
+  "PanAfricanismo",
+  "PALOP",
+  "Africa"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Thomas_Sankara",
+  "https://www.britannica.com/print/article/522527",
+  "https://www.thecollector.com/thomas-sankara-burkina-faso-revolutionary/",
+  "https://www.universalis.fr/index/thomas-sankara/"
+ ],
+ "numero": 10,
+ "fila": "Thomas Sankara",
+ "proximo": "A IMPERATRIZ QUE DESAFIOU ITÁLIA|que deu nome a Adis Abeba, a «nova flor»",
+ "thumb_ms": 93200
+}
