@@ -103,6 +103,12 @@
    "heroi": "Thomas Sankara",
    "fila": "Thomas Sankara",
    "pasta": "media/ep10-thomas-sankara"
+  },
+  {
+   "numero": 11,
+   "heroi": "Imperatriz Taytu",
+   "fila": "Taytu Betul",
+   "pasta": "media/ep11-taytu-betul"
   }
  ]
 }
