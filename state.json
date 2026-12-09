@@ -604,10 +604,17 @@
       "pilar": "ia",
       "tema": "Lembrete do vídeo da ideia de negócio #01: assistentes de IA para restaurantes",
       "status": "publicado"
+    },
+    {
+      "id": "s20261209-1806",
+      "created": "2026-12-09T18:06+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Ativar a tradução de voz em direto no Google Meet (Gemini 4 Live Translate) para falar com clientes estrangeiros",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "O SCOUT tira-te as dúvidas do curso. Para saberes qual é a próxima ferramenta grátis, segue @erikson_sequeira.",
     "Os cursos funcionam offline. As próximas descobertas chegam-te online: segue @erikson_sequeira.",
     "O campeão leva 25 milhões. Tu levas uma lição de negócio por post, de graça: segue @erikson_sequeira.",
     "Sem missões nem cheats: seguir @erikson_sequeira é a fase mais fácil de hoje.",
@@ -646,6 +653,7 @@
     "Pergunta em voz alta onde há dicas destas. Resposta: segue @erikson_sequeira.",
     "O fundo sai da foto. Tu ficas em primeiro plano: segue @erikson_sequeira.",
     "A tua marca ganha estilo próprio. O teu feed ganha esta página: segue @erikson_sequeira.",
-    "Na foto, só muda o que tocas. Aqui, toca em Seguir: @erikson_sequeira."
+    "Na foto, só muda o que tocas. Aqui, toca em Seguir: @erikson_sequeira.",
+    "Isto não precisa de tradução: segue @erikson_sequeira."
   ]
 }

@@ -1,0 +1,16 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Ativar a tradução de voz em direto no Google Meet (Gemini 4 Live Translate) para falar com clientes estrangeiros",
+  "titulo": "Reunião com cliente estrangeiro? O Meet traduz a voz em direto",
+  "texto": "Na chamada do Google Meet, ativa a tradução de voz no botão da barra e escolhe a língua. Com o Gemini 4, a voz traduzida chega em menos de 2 s. Requer Google AI Pro ou Workspace.",
+  "destaque": "< 2 s",
+  "fonte_nome": "Google Workspace Updates",
+  "convite_seguir": "Isto não precisa de tradução: segue @erikson_sequeira.",
+  "fontes": [
+    "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
+    "https://workspaceupdates.googleblog.com/2026/10/real-time-speech-translation-in-google-Meet-expands-to-63-languages-with-automatic-language-detection.html",
+    "https://support.google.com/meet/answer/16221730",
+    "https://workspaceupdates.googleblog.com/2026/02/speech-translation-meet-ga.html"
+  ]
+}
