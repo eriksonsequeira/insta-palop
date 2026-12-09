@@ -1,0 +1,14 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Criar um estilo personalizado da marca no Gemini (Nano Banana 3) e aplicá-lo com @nome em posts e flyers",
+  "titulo": "Posts sempre com a cara da tua marca: cria um estilo no Gemini",
+  "texto": "Carrega umas imagens de referência ou guarda as cores e os tipos de letra da marca. Depois escreve @tuamarca no pedido e cada post ou flyer sai com o mesmo visual.",
+  "destaque": "@tuamarca",
+  "fonte_nome": "Google",
+  "convite_seguir": "A tua marca ganha estilo próprio. O teu feed ganha esta página: segue @erikson_sequeira.",
+  "fontes": [
+    "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+    "https://momenticmarketing.com/ai-platforms/gemini"
+  ]
+}

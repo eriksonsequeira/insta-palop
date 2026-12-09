@@ -580,10 +580,17 @@
       "pilar": "ia",
       "tema": "Bastidores: porque as ideias de negócio com IA da série não exigem saber programar",
       "status": "publicado"
+    },
+    {
+      "id": "s20261209-0944",
+      "created": "2026-12-09T09:44+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Criar um estilo personalizado da marca no Gemini (Nano Banana 3) e aplicá-lo com @nome em posts e flyers",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "O IRON tem mais de 1500 sensores. Tu só precisas de um toque em Seguir @erikson_sequeira.",
     "O IRON só se vende em 2027. Seguir @erikson_sequeira, podes já hoje.",
     "O SCOUT tira-te as dúvidas do curso. Para saberes qual é a próxima ferramenta grátis, segue @erikson_sequeira.",
     "Os cursos funcionam offline. As próximas descobertas chegam-te online: segue @erikson_sequeira.",
@@ -622,6 +629,7 @@
     "O Reflect mostra onde vai o teu tempo. Investe-o bem: segue @erikson_sequeira.",
     "15 segundos chegam para um anúncio. Basta 1 para seguires @erikson_sequeira.",
     "Pergunta em voz alta onde há dicas destas. Resposta: segue @erikson_sequeira.",
-    "O fundo sai da foto. Tu ficas em primeiro plano: segue @erikson_sequeira."
+    "O fundo sai da foto. Tu ficas em primeiro plano: segue @erikson_sequeira.",
+    "A tua marca ganha estilo próprio. O teu feed ganha esta página: segue @erikson_sequeira."
   ]
 }
