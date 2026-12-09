@@ -588,10 +588,17 @@
       "pilar": "ia",
       "tema": "Criar um estilo personalizado da marca no Gemini (Nano Banana 3) e aplicá-lo com @nome em posts e flyers",
       "status": "publicado"
+    },
+    {
+      "id": "s20261209-1314",
+      "created": "2026-12-09T13:14+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Nano Banana 3 no Gemini: tocar, rabiscar ou descrever um objeto da foto e alterar só esse (grátis, +18)",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "O IRON só se vende em 2027. Seguir @erikson_sequeira, podes já hoje.",
     "O SCOUT tira-te as dúvidas do curso. Para saberes qual é a próxima ferramenta grátis, segue @erikson_sequeira.",
     "Os cursos funcionam offline. As próximas descobertas chegam-te online: segue @erikson_sequeira.",
     "O campeão leva 25 milhões. Tu levas uma lição de negócio por post, de graça: segue @erikson_sequeira.",
@@ -630,6 +637,7 @@
     "15 segundos chegam para um anúncio. Basta 1 para seguires @erikson_sequeira.",
     "Pergunta em voz alta onde há dicas destas. Resposta: segue @erikson_sequeira.",
     "O fundo sai da foto. Tu ficas em primeiro plano: segue @erikson_sequeira.",
-    "A tua marca ganha estilo próprio. O teu feed ganha esta página: segue @erikson_sequeira."
+    "A tua marca ganha estilo próprio. O teu feed ganha esta página: segue @erikson_sequeira.",
+    "Na foto, só muda o que tocas. Aqui, toca em Seguir: @erikson_sequeira."
   ]
 }
