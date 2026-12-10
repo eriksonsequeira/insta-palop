@@ -653,10 +653,17 @@
       "pilar": "ia",
       "tema": "Opinião: as melhores oportunidades com IA estão nos negócios do bairro, não em inventar a próxima grande app",
       "status": "publicado"
+    },
+    {
+      "id": "s20261210-1810",
+      "created": "2026-12-10T18:11+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Explore do Claude (beta 9/12/2026): copiar uma calculadora de preços já feita com \"Make your own\" e adaptá-la ao negócio",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Sem missões nem cheats: seguir @erikson_sequeira é a fase mais fácil de hoje.",
     "A SAP pode cortar 10 mil lugares. Aqui há sempre lugar para mais um: segue @erikson_sequeira.",
     "Tecnologia, negócios e IA juntos num só serviço. Chama-se @erikson_sequeira, e é grátis.",
     "Este post não chegou de drone, mas aterra no teu feed sempre que seguires @erikson_sequeira.",
@@ -695,6 +702,7 @@
     "Na foto, só muda o que tocas. Aqui, toca em Seguir: @erikson_sequeira.",
     "Isto não precisa de tradução: segue @erikson_sequeira.",
     "A Cora desenha o cartaz. Tu só tens de fazer um gesto: Seguir @erikson_sequeira.",
-    "Anúncio pronto, cliente acompanhado. Agora muda-te para cá: segue @erikson_sequeira."
+    "Anúncio pronto, cliente acompanhado. Agora muda-te para cá: segue @erikson_sequeira.",
+    "O Claude dá-te a calculadora. Aqui somas dicas: segue @erikson_sequeira."
   ]
 }

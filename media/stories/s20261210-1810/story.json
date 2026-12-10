@@ -1,0 +1,15 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Explore do Claude (beta 9/12/2026): copiar uma calculadora de preços já feita com \"Make your own\" e adaptá-la ao negócio",
+  "titulo": "Calculadora de preços pronta? Copia uma no Claude",
+  "texto": "Em claude.ai/explore escolhe uma calculadora já feita e toca em \"Make your own\". Pede: \"adapta aos meus produtos\". Precisa de conta Claude; não abre na UE nem no Reino Unido.",
+  "destaque": null,
+  "fonte_nome": "Anthropic (Claude)",
+  "convite_seguir": "O Claude dá-te a calculadora. Aqui somas dicas: segue @erikson_sequeira.",
+  "fontes": [
+    "https://claude.com/changelog/explore-is-now-in-beta",
+    "https://claude.com/resources/articles/explore-artifacts",
+    "https://ashutoshai.com/ai-compass/2026/12/09/"
+  ]
+}
