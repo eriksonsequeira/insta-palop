@@ -620,10 +620,17 @@
       "pilar": "ia",
       "tema": "Dica complementar à ideia #02: lançar a loja online do bairro só com os produtos que mais vendem",
       "status": "publicado"
+    },
+    {
+      "id": "s20261210-0934",
+      "created": "2026-12-10T09:34+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Pedir à Cora, a nova IA do Canva (também no plano grátis), um cartaz editável para o negócio, até por voz",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Os cursos funcionam offline. As próximas descobertas chegam-te online: segue @erikson_sequeira.",
     "O campeão leva 25 milhões. Tu levas uma lição de negócio por post, de graça: segue @erikson_sequeira.",
     "Sem missões nem cheats: seguir @erikson_sequeira é a fase mais fácil de hoje.",
     "A SAP pode cortar 10 mil lugares. Aqui há sempre lugar para mais um: segue @erikson_sequeira.",
@@ -662,6 +669,7 @@
     "O fundo sai da foto. Tu ficas em primeiro plano: segue @erikson_sequeira.",
     "A tua marca ganha estilo próprio. O teu feed ganha esta página: segue @erikson_sequeira.",
     "Na foto, só muda o que tocas. Aqui, toca em Seguir: @erikson_sequeira.",
-    "Isto não precisa de tradução: segue @erikson_sequeira."
+    "Isto não precisa de tradução: segue @erikson_sequeira.",
+    "A Cora desenha o cartaz. Tu só tens de fazer um gesto: Seguir @erikson_sequeira."
   ]
 }
