@@ -109,6 +109,12 @@
    "heroi": "Imperatriz Taytu",
    "fila": "Taytu Betul",
    "pasta": "media/ep11-taytu-betul"
+  },
+  {
+   "numero": 12,
+   "heroi": "Ngungunhane",
+   "fila": "Ngungunhane",
+   "pasta": "media/ep12-ngungunhane"
   }
  ]
 }
