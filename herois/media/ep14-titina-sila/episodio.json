@@ -1,0 +1,81 @@
+{
+ "heroi": "Titina Silá",
+ "datas": "1943 – 1973",
+ "paises": "Guiné-Bissau",
+ "personagem": "Black African woman, dark brown skin, about 27 years old, slim and strong, oval face with high cheekbones, calm determined dark eyes, short natural black hair partly covered by a simple olive-green cap or a dark headscarf, wearing a 1960s olive-green guerrilla uniform shirt with rolled sleeves and matching trousers, canvas belt with a small medical pouch, sturdy boots, small earrings; no weapon in hand",
+ "titulo_ecra": "AOS 19 ANOS, FOI GUERRILHEIRA",
+ "cenas": [
+  {
+   "texto": "Aos dezanove anos, fugiu de casa para libertar um país. Nunca mais voltou atrás.",
+   "ano": null,
+   "prompt": "HERO standing tall at dawn at the edge of a lush West African mangrove forest, looking toward the horizon with a firm, proud gaze, golden morning light behind her, mist over the water, cinematic heroic low angle, empty calm sky and ground in the lower third"
+  },
+  {
+   "texto": "Chamava-se Ernestina Silá, a Titina. Nasceu em 1943, em Cadique Betna, no sul da Guiné-Bissau.",
+   "ano": "1943",
+   "prompt": "A small rural village in southern Guinea-Bissau in the 1940s, round mud houses with thatched roofs among palm trees and rice paddies, a Black African mother with dark brown skin in a colourful wrapper holding a newborn baby girl in front of the house, warm sunset light, open space in the lower third"
+  },
+  {
+   "texto": "Cresceu sob domínio colonial. Em Cacine, espalhava às escondidas panfletos da luta.",
+   "ano": null,
+   "prompt": "A Black African teenage girl with dark brown skin, short natural hair and a simple 1950s cotton dress, secretly passing blank folded papers to Black African farmers with dark brown skin at the edge of a riverside village at dusk, careful glances, palm trees and canoes in the background, no readable text, open space in the lower third"
+  },
+  {
+   "texto": "Em 1962, contra a vontade da mãe, juntou-se ao PAIGC. Foi uma das primeiras mulheres guerrilheiras.",
+   "ano": "1962",
+   "prompt": "HERO, younger, walking with determination along a forest path to join a group of Black African freedom fighters with dark brown skin in olive-green uniforms gathered in a jungle camp, they welcome her with respect, sunlight filtering through tall trees, open space in the lower third"
+  },
+  {
+   "texto": "Estudou enfermagem na União Soviética. De volta, cuidou dos feridos na Frente Norte.",
+   "ano": null,
+   "prompt": "HERO in a simple bush clinic under a thatched shelter in the forest, calmly bandaging the arm of a seated Black African fighter with dark brown skin who smiles gratefully, medical supplies on a wooden table, soft warm light, dignified and hopeful mood, open space in the lower third"
+  },
+  {
+   "texto": "Chegou a comissária política do Norte. Uma das poucas mulheres na liderança.",
+   "ano": null,
+   "prompt": "HERO standing and speaking passionately to an attentive crowd of Black African villagers and fighters with dark brown skin, men and women, seated under a large baobab tree, she gestures with confidence, bright afternoon light, open space in the lower third"
+  },
+  {
+   "texto": "Em 1973, a caminho do funeral de Cabral, a sua vida foi interrompida no rio Farim. Tinha vinte e nove anos.",
+   "ano": "1973",
+   "prompt": "A quiet wide river lined with mangroves at twilight, an empty wooden canoe drifting gently on calm water, a single white bird flying over the river, soft purple and orange sky, solemn and peaceful mood, no people, open space in the lower third"
+  },
+  {
+   "texto": "Hoje, a 30 de janeiro, a Guiné-Bissau celebra o Dia da Mulher Guineense em sua honra.",
+   "ano": null,
+   "prompt": "A joyful celebration in a sunny square in Bissau, Black African women and girls with dark brown skin in colourful traditional wrappers and headscarves dancing and singing together, smiling, trees and colonial-era buildings in the background, no flags, no text, open space in the lower third"
+  },
+  {
+   "texto": "Hoje repousa em Bissau, na Fortaleza da Amura, perto de Cabral. Mostrou que a liberdade também tem rosto de mulher.",
+   "ano": null,
+   "prompt": "HERO portrayed as a glowing, proud figure in the evening sky above an old stone fortress by the sea in Bissau, below a young Black African girl with dark brown skin looks up at her with admiration, warm golden light, inspiring and emotional, open space in the lower third"
+  },
+  {
+   "texto": "Titina Silá. Heroína de África.",
+   "ano": null,
+   "prompt": "Heroic portrait of HERO standing confidently with arms crossed in front of a lush green mangrove landscape at golden hour, gentle smile, wind in her clothes, majestic sky, open space in the lower third"
+  }
+ ],
+ "legenda": "Aos 19 anos, fugiu de casa para lutar pela liberdade do seu povo. 🇬🇼\nErnestina \"Titina\" Silá nasceu em 1943 em Cadique Betna e entrou no PAIGC em 1962, como uma das primeiras mulheres guerrilheiras.\nEstudou enfermagem, tratou dos feridos e chegou a comissária política da Frente Norte.\nPerdeu a vida em 1973, a caminho do funeral de Amílcar Cabral. Hoje, o dia 30 de janeiro é o Dia da Mulher Guineense, em sua honra.\nQue outra heroína da luta pela independência queres ver aqui? Diz nos comentários! 👇\nSegue @herois_africanos para mais histórias de África.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "TitinaSila",
+  "GuineBissau",
+  "PAIGC",
+  "MulheresNaHistoria",
+  "HistoriaAfricana",
+  "PALOP",
+  "DiaDaMulherGuineense"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Titina_Sil%C3%A1",
+  "https://www.wikipedia.org/wiki/Titina_Sil%C3%A1",
+  "https://repositorio.unilab.edu.br/jspui/bitstream/123456789/4249/1/Fatumata%20Djarai%20Bald%c3%a9.pdf",
+  "https://revistas.usp.br/crioula/en/article/download/241965/221269/813545",
+  "https://powerofafrica.com/tpost/izbsis0bz1-why-national-womens-day-is-celebrated-ev"
+ ],
+ "numero": 14,
+ "fila": "Titina Silá",
+ "proximo": "O LEÃO QUE FUNDOU O MALI|que derrotou Sumanguru na batalha de Kirina",
+ "thumb_ms": 103100
+}
