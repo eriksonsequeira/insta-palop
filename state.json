@@ -661,6 +661,14 @@
       "pilar": "ia",
       "tema": "Explore do Claude (beta 9/12/2026): copiar uma calculadora de preços já feita com \"Make your own\" e adaptá-la ao negócio",
       "status": "publicado"
+    },
+    {
+      "id": "s20261210-2204",
+      "created": "2026-12-10T22:04+00:00",
+      "tipo": "pergunta",
+      "pilar": "ia",
+      "tema": "Pergunta aos seguidores: já desistiram de um restaurante ou loja por não lhes responderem às mensagens",
+      "status": "rascunho"
     }
   ],
   "convites": [
