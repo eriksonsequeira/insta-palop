@@ -1,0 +1,109 @@
+{
+  "id": "20261210-1153",
+  "pilar": "ia",
+  "formato": "v2-prompts",
+  "tema": "5 prompts de IA prontos a copiar para gerir um pequeno negócio: preços, fornecedores, contratar, checklist da equipa e avaliações negativas",
+  "legenda": "Prompts de IA para gerir o teu negócio: 5 tarefas que te roubam horas e que a inteligência artificial resolve em minutos.\n\nPôr preços, negociar com fornecedores, contratar, organizar a equipa e responder a clientes zangados. Num pequeno negócio, quase sempre é o dono que faz tudo isto. Sozinho e à noite.\n\nEstes prompts funcionam no ChatGPT, no Gemini ou noutra ferramenta de IA, mesmo nos planos grátis. Só tens de trocar o que está entre [ ] pelos teus dados reais.\n\n3 regras para não errar:\n1. A IA não conhece o teu negócio. Quanto mais números e contexto deres, melhor fica a resposta.\n2. Confirma sempre as contas. A IA ajuda a pensar, mas não substitui a tua calculadora nem o teu contabilista.\n3. Nunca envies a resposta tal como vem. Lê, ajusta ao teu tom e só depois envia ao fornecedor ou ao cliente.\n\nPara os empreendedores dos PALOP e de Portugal que gerem tudo pelo telemóvel, isto é como ter um assistente de gestão no bolso. Começa pelo prompt que te resolve o problema desta semana.\n\nQual destas tarefas te custa mais no teu negócio? Diz-me nos comentários.\n\nGuarda este post e comenta PROMPTS se queres mais prompts para pequenas empresas.\n\nFonte: OpenAI (boas práticas de prompts)",
+  "hashtags": [
+    "promptsdeia",
+    "iaparanegocios",
+    "pequenasempresas",
+    "chatgpt",
+    "empreendedorismodigital"
+  ],
+  "fontes": [
+    "https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api"
+  ],
+  "alt_text": "Prompts de IA para gerir o teu negócio — 5 prompts prontos a copiar: preços, fornecedores, equipa e clientes",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ],
+  "v2": {
+    "formato": "prompts",
+    "tema": "5 prompts de IA prontos a copiar para gerir um pequeno negócio: preços, fornecedores, contratar, checklist da equipa e avaliações negativas",
+    "capa_titulo": "Prompts de IA para gerir o teu negócio",
+    "capa_sub": "5 prompts prontos a copiar: preços, fornecedores, equipa e clientes",
+    "slides": [
+      {
+        "tipo": "prompt",
+        "titulo": "Calcular o preço certo de um produto",
+        "texto": "Usa no ChatGPT ou no Gemini. Troca os [campos] pelos teus números reais. Se não sabes os custos fixos, soma renda, luz, internet e salários do mês.",
+        "extra": "Vendo [produto] em [cidade]. Custa-me [custo] por unidade e tenho [custos fixos] de despesas por mês. Quero vender [quantidade] por mês. Calcula o preço mínimo para não perder dinheiro e sugere 3 preços com a margem de cada um, numa tabela.",
+        "url": "",
+        "chip": "",
+        "resultado": "Preço mínimo: 350 CVE. Sugestões: 450 CVE (margem 22%), 500 CVE (30%), 550 CVE (36%).",
+        "icone": "💰"
+      },
+      {
+        "tipo": "prompt",
+        "titulo": "Negociar com um fornecedor",
+        "texto": "Para baixar preços ou ganhar prazo de pagamento. Troca o nome, o tempo de relação e o que queres. Envia por e-mail ou WhatsApp, depois de leres e ajustares.",
+        "extra": "Compro [produto] ao fornecedor [nome] há [tempo]. Quero baixar o preço [X]% ou pagar a [prazo] dias. Escreve uma mensagem educada e firme, com 2 argumentos e uma alternativa se ele disser que não. Máximo 6 linhas.",
+        "url": "",
+        "chip": "",
+        "resultado": "Olá Sr. Silva, trabalhamos juntos há 2 anos e as minhas encomendas cresceram. Proponho pagar a 30 dias ou…",
+        "icone": "🤝"
+      },
+      {
+        "tipo": "prompt",
+        "titulo": "Contratar a primeira pessoa",
+        "texto": "Para publicar no Facebook, em grupos de emprego ou nos Estados do WhatsApp. Troca a função, o horário e o que ofereces. Ganhas também o guião da entrevista.",
+        "extra": "Preciso de contratar um [função] para o meu [negócio] em [cidade], [horário]. Escreve um anúncio curto para Facebook e WhatsApp: tarefas, requisitos, o que ofereço e como candidatar. Depois dá-me 5 perguntas para a entrevista.",
+        "url": "",
+        "chip": "",
+        "resultado": "Procuramos atendente de balcão, Praia, 9h–17h. Tarefas: atender clientes, gerir caixa… Pergunta 1: Como lidas com um cliente impaciente?",
+        "icone": "🧑‍💼"
+      },
+      {
+        "tipo": "prompt",
+        "titulo": "Checklist de abertura e fecho",
+        "texto": "Para a equipa trabalhar igual mesmo quando não estás. Troca o tipo de negócio e o número de pessoas. Imprime e cola ao lado da caixa.",
+        "extra": "Tenho um [tipo de negócio] com [nº] funcionários. Cria uma checklist de abertura e de fecho do dia, com no máximo 10 passos cada, em frases simples, para imprimir e colar na parede. Inclui caixa, limpeza e stock.",
+        "url": "",
+        "chip": "",
+        "resultado": "ABERTURA: 1. Ligar luzes e máquinas. 2. Contar o fundo de caixa. 3. Ver o stock dos 5 produtos mais vendidos…",
+        "icone": "✅"
+      },
+      {
+        "tipo": "prompt",
+        "titulo": "Responder a uma avaliação negativa",
+        "texto": "Para o Google, Facebook ou TripAdvisor. Cola o texto exato da avaliação e o teu contacto. Uma boa resposta pública convence quem lê a seguir.",
+        "extra": "Um cliente deixou esta avaliação no Google: \"[texto]\". Escreve uma resposta pública curta: agradece, pede desculpa sem culpar o cliente, diz o que vais mudar e convida-o a falar comigo em [contacto]. Tom calmo, máximo 5 linhas.",
+        "url": "",
+        "chip": "",
+        "resultado": "Obrigado pelo seu comentário, João. Lamentamos a espera. Já reforçámos a equipa ao almoço. Fale connosco no 9XX XX XX.",
+        "icone": "⭐"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Troca o vago pelo concreto",
+        "texto": "Em vez de \"umas frases\", pede \"3 a 5 frases\". Diz o que fazer, não só o que evitar. Se falhar, cola um exemplo do que queres. É o que recomenda a OpenAI.",
+        "extra": "",
+        "url": "",
+        "chip": "1 min",
+        "resultado": "Respostas no teu tom logo à primeira tentativa",
+        "icone": "🎯"
+      }
+    ],
+    "cta_titulo": "Guarda para a próxima vez que abrires a IA",
+    "cta_comentario": "PROMPTS",
+    "legenda": "Prompts de IA para gerir o teu negócio: 5 tarefas que te roubam horas e que a inteligência artificial resolve em minutos.\n\nPôr preços, negociar com fornecedores, contratar, organizar a equipa e responder a clientes zangados. Num pequeno negócio, quase sempre é o dono que faz tudo isto. Sozinho e à noite.\n\nEstes prompts funcionam no ChatGPT, no Gemini ou noutra ferramenta de IA, mesmo nos planos grátis. Só tens de trocar o que está entre [ ] pelos teus dados reais.\n\n3 regras para não errar:\n1. A IA não conhece o teu negócio. Quanto mais números e contexto deres, melhor fica a resposta.\n2. Confirma sempre as contas. A IA ajuda a pensar, mas não substitui a tua calculadora nem o teu contabilista.\n3. Nunca envies a resposta tal como vem. Lê, ajusta ao teu tom e só depois envia ao fornecedor ou ao cliente.\n\nPara os empreendedores dos PALOP e de Portugal que gerem tudo pelo telemóvel, isto é como ter um assistente de gestão no bolso. Começa pelo prompt que te resolve o problema desta semana.\n\nQual destas tarefas te custa mais no teu negócio? Diz-me nos comentários.\n\nGuarda este post e comenta PROMPTS se queres mais prompts para pequenas empresas.\n\nFonte: OpenAI (boas práticas de prompts)",
+    "hashtags": [
+      "promptsdeia",
+      "iaparanegocios",
+      "pequenasempresas",
+      "chatgpt",
+      "empreendedorismodigital"
+    ],
+    "fontes": [
+      "https://help.openai.com/en/articles/6654000-best-practices-for-prompt-engineering-with-the-openai-api"
+    ]
+  }
+}
