@@ -1,0 +1,13 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Usar o novo plugin Real Estate Agent do ChatGPT (também grátis) para anúncios de imóveis, comparar casas e seguimento de clientes",
+  "titulo": "Vendes ou arrendas casas? O ChatGPT tem um assistente grátis",
+  "texto": "Em Plugins, procura Real Estate Agent (web e computador, também no plano grátis). Pede-lhe o anúncio de um imóvel, uma comparação de casas ou a mensagem de seguimento ao cliente.",
+  "destaque": "Grátis",
+  "fonte_nome": "OpenAI (notas de versão do ChatGPT, via Releasebot)",
+  "convite_seguir": "Anúncio pronto, cliente acompanhado. Agora muda-te para cá: segue @erikson_sequeira.",
+  "fontes": [
+    "https://releasebot.io/updates/openai/chatgpt"
+  ]
+}
