@@ -89,15 +89,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DgvH1k-NaTF/",
    "data": "2026-12-09T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 9,
    "heroi": "Kimpa Vita",
    "fila": "Kimpa Vita (Dona Beatriz)",
-   "pasta": "media/ep09-kimpa-vita-dona-beatriz"
-  },
+   "pasta": "media/ep09-kimpa-vita-dona-beatriz",
+   "youtube": "https://youtube.com/shorts/yOiKPWvv_14",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DgxtPrNhgTt/",
+   "data": "2026-12-10T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 10,
    "heroi": "Thomas Sankara",
