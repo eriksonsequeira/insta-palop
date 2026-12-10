@@ -1,0 +1,81 @@
+{
+ "heroi": "Nelson Mandela",
+ "datas": "1918 – 2013",
+ "paises": "África do Sul",
+ "personagem": "Black African man, dark brown skin, in his sixties, tall and slender with upright dignified posture, short neatly cropped greying hair, high cheekbones, warm kind eyes, broad gentle smile, small neat side parting; wearing his iconic loose colourful patterned silk shirt (Madiba shirt) buttoned to the collar, untucked, with dark trousers",
+ "titulo_ecra": "PRESO 27 ANOS. NÃO DESISTIU.",
+ "cenas": [
+  {
+   "texto": "Prenderam-no 27 anos para o calar. Saiu e tornou-se presidente do seu país.",
+   "ano": null,
+   "prompt": "HERO standing tall and calm in front of an open prison gate bathed in golden sunrise light, fist raised gently in a sign of freedom, serene proud expression, wide empty sky behind him, cinematic low-angle hero shot, empty space in lower third"
+  },
+  {
+   "texto": "Chamava-se Nelson Mandela. Nasceu em 1918, em Mvezo, na África do Sul.",
+   "ano": "1918",
+   "prompt": "Wide view of green rolling hills of the Eastern Cape in 1918, a small rural village of round thatched huts with whitewashed walls, cattle grazing near a river, Black African, dark brown skin villagers in traditional Xhosa blankets walking peacefully, soft morning light"
+  },
+  {
+   "texto": "À nascença chamaram-lhe Rolihlahla. Na escola, uma professora deu-lhe o nome Nelson.",
+   "ano": null,
+   "prompt": "Small rural primary school classroom in 1920s South Africa, a smiling seven-year-old Black African boy, dark brown skin, short hair, wearing simple shorts and shirt, standing proudly beside a kind Black African, dark brown skin female teacher in a long dress, other children seated on wooden benches, warm light through a window"
+  },
+  {
+   "texto": "Cresceu num país onde as leis separavam as pessoas pela cor da pele. Estudou Direito e decidiu lutar.",
+   "ano": null,
+   "prompt": "HERO as a younger man in a dark 1950s suit and tie, standing confidently on a busy Johannesburg street of the 1950s, holding a leather briefcase, looking ahead with determination, Black African, dark brown skin passers-by in period clothing, vintage cars, no signs or text"
+  },
+  {
+   "texto": "Em 1964, por enfrentar o apartheid, foi condenado a prisão perpétua.",
+   "ano": "1964",
+   "prompt": "HERO in a dark 1960s suit standing upright and dignified in a wood-panelled courtroom, chin raised, steady calm gaze, light falling on him from a tall window, blurred figures in the background, solemn atmosphere, no text"
+  },
+  {
+   "texto": "Passou dezoito anos em Robben Island, a trabalhar numa pedreira. Nunca desistiu.",
+   "ano": null,
+   "prompt": "HERO wearing a simple khaki prison shirt and shorts, standing upright in a bright white limestone quarry on an island, shading his eyes and gazing toward the distant blue ocean and Table Mountain on the horizon, expression of quiet resilience and hope, seagulls in the sky"
+  },
+  {
+   "texto": "Em 1990, saiu livre. Escolheu o perdão em vez da vingança.",
+   "ano": "1990",
+   "prompt": "HERO in a grey suit walking out through an open gate on a sunny day, raising his fist joyfully, a huge cheering crowd of Black African, dark brown skin people of all ages celebrating in the background, confetti-like light, emotional and hopeful"
+  },
+  {
+   "texto": "Recebeu o Nobel da Paz e, em 1994, tornou-se o primeiro presidente eleito em democracia.",
+   "ano": "1994",
+   "prompt": "HERO smiling warmly on a grand stage outdoors in front of a large government building with gardens, waving to an immense joyful crowd of diverse South Africans, Black African, dark brown skin people celebrating, bright blue sky, historic celebratory atmosphere, no flags"
+  },
+  {
+   "texto": "Governou só um mandato e ensinou ao mundo que a reconciliação é mais forte que o ódio.",
+   "ano": null,
+   "prompt": "HERO sitting on a bench under a large tree, laughing with a group of children of different backgrounds, Black African, dark brown skin children and others, all holding hands in a circle around him, golden afternoon light, peaceful and hopeful mood"
+  },
+  {
+   "texto": "Nelson Mandela. Herói de África.",
+   "ano": null,
+   "prompt": "Majestic portrait of HERO standing on a hill at sunset overlooking a vast South African landscape, gentle smile, hand on heart, warm orange and purple sky, epic and dignified composition, empty space in lower third"
+  }
+ ],
+ "legenda": "Prenderam-no 27 anos para o calar. Saiu e mudou um país inteiro. 🌍\nNelson Mandela nasceu em 1918, em Mvezo, e lutou contra o apartheid, que separava as pessoas pela cor da pele.\nCondenado a prisão perpétua em 1964, saiu livre em 1990 — e escolheu o perdão em vez da vingança.\nNobel da Paz em 1993, tornou-se em 1994 o primeiro presidente eleito em democracia da África do Sul.\nConseguirias perdoar quem te tirou 27 anos de vida? Diz-nos nos comentários 👇\nSegue @herois_africanos para conheceres mais heróis da nossa história.",
+ "hashtags": [
+  "NelsonMandela",
+  "HeroisDeAfrica",
+  "AfricaDoSul",
+  "HistoriaAfricana",
+  "Madiba",
+  "PALOP",
+  "Apartheid",
+  "OrgulhoAfricano"
+ ],
+ "fontes": [
+  "https://www.nelsonmandela.org/biography",
+  "https://www.nobelprize.org/prizes/peace/1993/mandela/biographical/",
+  "https://www.gov.za/mandela100/biography",
+  "https://en.wikipedia.org/wiki/Nelson_Mandela",
+  "https://sahistory.org.za/pages/people/bios/mandela-n.htm"
+ ],
+ "numero": 13,
+ "fila": "Nelson Mandela",
+ "proximo": "A GUERRILHEIRA DO PAIGC|cuja morte é lembrada no Dia da Mulher Guineense",
+ "thumb_ms": 92700
+}

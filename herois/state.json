@@ -115,6 +115,12 @@
    "heroi": "Ngungunhane",
    "fila": "Ngungunhane",
    "pasta": "media/ep12-ngungunhane"
+  },
+  {
+   "numero": 13,
+   "heroi": "Nelson Mandela",
+   "fila": "Nelson Mandela",
+   "pasta": "media/ep13-nelson-mandela"
   }
  ]
 }
