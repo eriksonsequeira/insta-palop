@@ -677,10 +677,17 @@
       "pilar": "ia",
       "tema": "Nano Banana 3 no Gemini: mudar a cor de um objeto para o código hex exato da marca",
       "status": "publicado"
+    },
+    {
+      "id": "s20261211-1315",
+      "created": "2026-12-11T13:16+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Segurança no Muse, o agente de IA da Meta (agora no Messenger/Facebook): aprovar ações só uma vez e evitar «permitir sempre»",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Tecnologia, negócios e IA juntos num só serviço. Chama-se @erikson_sequeira, e é grátis.",
     "Este post não chegou de drone, mas aterra no teu feed sempre que seguires @erikson_sequeira.",
     "A Zipline entrega em 15 minutos. Nós entregamos tecnologia no teu feed: segue @erikson_sequeira.",
     "Não precisas de esperar até 18 de dezembro pela próxima reviravolta: segue @erikson_sequeira.",
@@ -719,6 +726,7 @@
     "A Cora desenha o cartaz. Tu só tens de fazer um gesto: Seguir @erikson_sequeira.",
     "Anúncio pronto, cliente acompanhado. Agora muda-te para cá: segue @erikson_sequeira.",
     "O Claude dá-te a calculadora. Aqui somas dicas: segue @erikson_sequeira.",
-    "Cada marca tem o seu código de cor. O desta página: segue @erikson_sequeira."
+    "Cada marca tem o seu código de cor. O desta página: segue @erikson_sequeira.",
+    "Aprova só uma vez. O único «sempre» seguro é seguir @erikson_sequeira."
   ]
 }
