@@ -100,15 +100,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DgxtPrNhgTt/",
    "data": "2026-12-10T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 10,
    "heroi": "Thomas Sankara",
    "fila": "Thomas Sankara",
-   "pasta": "media/ep10-thomas-sankara"
-  },
+   "pasta": "media/ep10-thomas-sankara",
+   "youtube": "https://youtube.com/shorts/_tLVXqI55j4",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/Dg0SrdCTU4c/",
+   "data": "2026-12-11T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 11,
    "heroi": "Imperatriz Taytu",
