@@ -701,6 +701,14 @@
       "pilar": "ia",
       "tema": "Copilot com conta pessoal: iniciar sessão na app nova até 31/12/2026 para manter as conversas",
       "status": "publicado"
+    },
+    {
+      "id": "s20261211-2157",
+      "created": "2026-12-11T21:58+00:00",
+      "tipo": "lembrete",
+      "pilar": "ia",
+      "tema": "Lembrete do vídeo da ideia de negócio #02: lojas online para as lojas do bairro",
+      "status": "rascunho"
     }
   ],
   "convites": [
