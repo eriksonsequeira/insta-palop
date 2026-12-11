@@ -1,0 +1,80 @@
+{
+ "heroi": "Sundiata Keita",
+ "datas": "c. 1217 – c. 1255",
+ "paises": "Mali (Império do Mali)",
+ "personagem": "Black African man, dark brown skin, about 35 years old, tall and powerfully built, strong jaw, short black beard, intense calm dark eyes, short tightly curled black hair under a white-and-indigo cotton cap; wears a long flowing indigo and white Mandinka boubou robe with gold embroidery, a lion-skin mantle over his shoulders, gold bracelets, a leather amulet necklace, holding a tall carved wooden staff; 13th-century West African Sahel king",
+ "titulo_ecra": "NÃO ANDAVA. FUNDOU UM IMPÉRIO.",
+ "cenas": [
+  {
+   "texto": "Em criança, não conseguia andar. Depois, fundou um império.",
+   "ano": null,
+   "prompt": "HERO standing tall and proud on a rocky hill at golden sunset over the West African Sahel savanna, lion-skin mantle blowing in the wind, a majestic lion resting calmly beside him, vast golden plains and baobab trees behind, epic low-angle heroic shot, open sky in lower third"
+  },
+  {
+   "texto": "Chamava-se Sundiata Keita. Nasceu por volta de 1217, no Manden, uma região que hoje fica no Mali.",
+   "ano": "1217",
+   "prompt": "Wide view of a 13th-century Mandinka village of round mud-brick huts with conical thatched roofs near the Niger River at dawn, Black African villagers with dark brown skin in colorful cotton clothes going about their morning, baobab trees, warm light, peaceful atmosphere"
+  },
+  {
+   "texto": "Filho do rei Naré Maghann Konaté e de Sogolon, era troçado por não andar.",
+   "ano": null,
+   "prompt": "A small Black African boy with dark brown skin, about seven years old, wearing a simple white cotton tunic, sitting on a woven mat in a sunny village courtyard looking determined, his loving mother, a Black African woman with dark brown skin in an indigo wrap dress and headscarf, kneeling beside him with a protective hand on his shoulder, mud-brick huts behind"
+  },
+  {
+   "texto": "Segundo os griôs, um dia levantou-se sozinho. E caminhou como um leão.",
+   "ano": null,
+   "prompt": "The same small Black African boy with dark brown skin in a white cotton tunic rising to his feet triumphantly, gripping a tall iron rod for support, villagers with dark brown skin watching in amazement and joy, his mother crying with happiness, dramatic sunlight rays, dust swirling"
+  },
+  {
+   "texto": "Quando o pai morreu, a madrasta e o meio-irmão afastaram-no. Sundiata partiu para o exílio, no reino de Mema.",
+   "ano": null,
+   "prompt": "A young Black African man with dark brown skin, about sixteen, in a simple travel robe, walking with his mother and sisters, all Black African with dark brown skin in cotton clothes, along a dusty road across the Sahel at dusk, looking back toward a distant village, long shadows, melancholic yet hopeful mood"
+  },
+  {
+   "texto": "Entretanto, o rei Sumanguru, do Sosso, dominava o Manden. O povo pediu ajuda a Sundiata.",
+   "ano": null,
+   "prompt": "Black African messengers with dark brown skin in travel robes arriving at a royal courtyard and respectfully greeting HERO, who stands listening with a serious expression, mud-brick palace with wooden beams in the background, warm afternoon light"
+  },
+  {
+   "texto": "Por volta de 1235, Sundiata uniu os clãs mandingas e venceu Sumanguru na Batalha de Kirina.",
+   "ano": "1235",
+   "prompt": "HERO on horseback raising his staff high, leading a great army of Black African Mandinka horsemen and warriors with dark brown skin, carrying shields and spears held upright, charging across the savanna plain of Kirina under a dramatic sky, dust clouds, epic wide shot, no fighting shown"
+  },
+  {
+   "texto": "Assim nasceu o Império do Mali. Diz a tradição que lhe deu uma lei para todos: a Carta do Manden.",
+   "ano": null,
+   "prompt": "HERO standing before a great assembly of Black African clan chiefs and elders with dark brown skin in colorful robes, gathered in a circle under a giant tree on an open plain, HERO speaking with an open hand, solemn and dignified gathering, golden light"
+  },
+  {
+   "texto": "Hoje, essa carta é património imaterial da humanidade. E os griôs ainda cantam o seu nome.",
+   "ano": null,
+   "prompt": "A modern Black African griot with dark brown skin, elderly, in a white boubou, playing a kora by a fire at night, surrounded by attentive children and adults with dark brown skin, a faint glowing silhouette of HERO with a lion appearing in the smoke above, warm firelight, starry sky"
+  },
+  {
+   "texto": "Sundiata Keita. Herói de África.",
+   "ano": null,
+   "prompt": "Majestic portrait of HERO seated on a carved wooden throne in a mud-brick royal hall, lion-skin mantle on his shoulders, calm and powerful gaze, golden light streaming in, a lion lying at his feet"
+  }
+ ],
+ "legenda": "Em criança, não conseguia andar. Mais tarde, fundou o Império do Mali. 🦁\nSundiata Keita, o \"Leão do Mali\", foi para o exílio, voltou para unir os clãs mandingas e venceu o rei Sumanguru em Kirina, por volta de 1235.\nA tradição liga-o à Carta do Manden, hoje património imaterial da humanidade (UNESCO), e os griôs ainda cantam a sua história.\nConhecias a epopeia de Sundiata? Conta-nos nos comentários 👇\nSegue @herois_africanos para conheceres mais heróis da nossa história.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "SundiataKeita",
+  "ImperioDoMali",
+  "HistoriaAfricana",
+  "Mali",
+  "PALOP",
+  "Griot"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Sundiata_Keita",
+  "https://www.britannica.com/biography/Sundiata-Keita",
+  "https://education.nationalgeographic.org/resource/sundiata-keita/",
+  "https://en.wikipedia.org/wiki/Battle_of_Kirina",
+  "https://www.worldhistory.org/Sundiata_Keita/"
+ ],
+ "numero": 15,
+ "fila": "Sundiata Keita",
+ "proximo": "O ÚLTIMO REI DOS KWANYAMA|que desafiou Portugal e a África do Sul",
+ "thumb_ms": 99200
+}
