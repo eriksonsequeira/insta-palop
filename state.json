@@ -669,10 +669,17 @@
       "pilar": "ia",
       "tema": "Pergunta aos seguidores: já desistiram de um restaurante ou loja por não lhes responderem às mensagens",
       "status": "publicado"
+    },
+    {
+      "id": "s20261211-0937",
+      "created": "2026-12-11T09:37+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Nano Banana 3 no Gemini: mudar a cor de um objeto para o código hex exato da marca",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "A SAP pode cortar 10 mil lugares. Aqui há sempre lugar para mais um: segue @erikson_sequeira.",
     "Tecnologia, negócios e IA juntos num só serviço. Chama-se @erikson_sequeira, e é grátis.",
     "Este post não chegou de drone, mas aterra no teu feed sempre que seguires @erikson_sequeira.",
     "A Zipline entrega em 15 minutos. Nós entregamos tecnologia no teu feed: segue @erikson_sequeira.",
@@ -711,6 +718,7 @@
     "Isto não precisa de tradução: segue @erikson_sequeira.",
     "A Cora desenha o cartaz. Tu só tens de fazer um gesto: Seguir @erikson_sequeira.",
     "Anúncio pronto, cliente acompanhado. Agora muda-te para cá: segue @erikson_sequeira.",
-    "O Claude dá-te a calculadora. Aqui somas dicas: segue @erikson_sequeira."
+    "O Claude dá-te a calculadora. Aqui somas dicas: segue @erikson_sequeira.",
+    "Cada marca tem o seu código de cor. O desta página: segue @erikson_sequeira."
   ]
 }

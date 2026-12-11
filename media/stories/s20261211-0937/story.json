@@ -1,0 +1,15 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Nano Banana 3 no Gemini: mudar a cor de um objeto para o código hex exato da marca",
+  "titulo": "A cor exata da tua marca numa foto? Dá o código hex ao Gemini",
+  "texto": "Na app Gemini (Nano Banana 3), escreve: «Muda a cor da caneca para #0A3D91». Só esse objeto muda, no tom exato da tua marca. Ideal para fotos de produto e flyers, sem designer.",
+  "destaque": "#HEX",
+  "fonte_nome": "Google",
+  "convite_seguir": "Cada marca tem o seu código de cor. O desta página: segue @erikson_sequeira.",
+  "fontes": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+    "https://hellogrowth.ai/en/blog/ai-news-december-2026",
+    "https://momenticmarketing.com/ai-updates"
+  ]
+}
