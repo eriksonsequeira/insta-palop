@@ -685,6 +685,14 @@
       "pilar": "ia",
       "tema": "Segurança no Muse, o agente de IA da Meta (agora no Messenger/Facebook): aprovar ações só uma vez e evitar «permitir sempre»",
       "status": "publicado"
+    },
+    {
+      "id": "s20261211-1522",
+      "created": "2026-12-11T15:22+00:00",
+      "tipo": "pergunta",
+      "pilar": "ia",
+      "tema": "Pergunta aos seguidores: quanto cobrariam pelo primeiro assistente de IA para um restaurante",
+      "status": "rascunho"
     }
   ],
   "convites": [
