@@ -726,10 +726,17 @@
       "pilar": "ia",
       "tema": "Gemini no Chrome (computador): criar uma skill a conversar, anexar emails teus como exemplo e chamá-la com / para escrever no teu estilo (novo a 10/12/2026)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261212-1318",
+      "created": "2026-12-12T13:18+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Scam Alert do WhatsApp (IA antifraude) só em países de língua inglesa até 2027: entretanto, ligar a verificação em dois passos e silenciar chamadas desconhecidas",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Não precisas de esperar até 18 de dezembro pela próxima reviravolta: segue @erikson_sequeira.",
     "Os turistas ficam 4,8 noites. Tu podes ficar o ano todo: segue @erikson_sequeira.",
     "Os teus dados ficam fora do treino. As dicas ficam aqui: segue @erikson_sequeira.",
     "Ditar já não tem limite de tempo. Seguir @erikson_sequeira leva um segundo.",
@@ -768,6 +775,7 @@
     "Cada marca tem o seu código de cor. O desta página: segue @erikson_sequeira.",
     "Aprova só uma vez. O único «sempre» seguro é seguir @erikson_sequeira.",
     "O Copilot guarda as conversas. Aqui guardas as dicas: segue @erikson_sequeira.",
-    "A skill copia o teu estilo. Copia também este hábito: segue @erikson_sequeira."
+    "A skill copia o teu estilo. Copia também este hábito: segue @erikson_sequeira.",
+    "Até a IA do WhatsApp falar português, os avisos vêm daqui: segue @erikson_sequeira."
   ]
 }
