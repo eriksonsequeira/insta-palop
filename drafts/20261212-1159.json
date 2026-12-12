@@ -1,0 +1,106 @@
+{
+  "id": "20261212-1159",
+  "pilar": "ia",
+  "formato": "v2-dicas",
+  "tema": "Atender turistas e clientes estrangeiros noutra língua com IA grátis no telemóvel: menu traduzido, conversa ao vivo no Google Tradutor, câmara sem dados, respostas rápidas em inglês no WhatsApp Business e o erro de não verificar a tradução",
+  "legenda": "Atender turistas com IA: não precisas de falar inglês nem francês para vender a um cliente estrangeiro.\n\nUm restaurante no Sal, uma guest house em Lisboa, um táxi em Luanda ou uma banca em Maputo: o turista e o cliente da diáspora chegam todos os dias. Muitos negócios perdem a venda porque ninguém percebe o que o cliente pede.\n\nCom inteligência artificial grátis no telemóvel, resolves grande parte disto hoje.\n\nO que vale a pena saberes antes de começar:\n→ A conversa ao vivo do Google Tradutor precisa de internet na maioria dos telemóveis. Só nos Pixel 9, 10 e 11 dá para descarregar línguas e usá-la sem rede.\n→ A tradução com a câmara funciona sem internet depois de descarregares as línguas. Faz o download em casa, com Wi-Fi, e poupas dados móveis.\n→ Texto pequeno, pouco nítido ou com letra decorativa pode sair mal traduzido. Com pouca luz, liga o flash.\n→ No WhatsApp Business guardas até 50 respostas rápidas. Cria uma para cada língua: /en, /fr, /de.\n\nPara pequenas empresas e empreendedores, isto não é luxo. É a diferença entre o cliente comprar ou ir à loja ao lado.\n\nComeça pelo menu ou pela lista de preços. É o que o cliente estrangeiro lê primeiro.\n\nQue língua te aparece mais no teu negócio? Diz nos comentários.\n\nGuarda este post e comenta TURISTA para eu saber que vais pôr isto em prática.\n\nFonte: Google (Ajuda do Google Tradutor), WhatsApp (Centro de Ajuda)",
+  "hashtags": [
+    "iaparanegocios",
+    "pequenosnegocios",
+    "googletradutor",
+    "whatsappbusiness",
+    "caboverde"
+  ],
+  "fontes": [
+    "https://support.google.com/translate/answer/6142474?hl=en",
+    "https://support.google.com/translate/answer/6142483?hl=en",
+    "https://blog.google/products/translate/language-learning-live-translate/",
+    "https://faq.whatsapp.com/1791149784551042/?cms_platform=android",
+    "https://trengo.com/blog/quick-reply-messages-whatsapp-business/"
+  ],
+  "alt_text": "Atender turistas noutra língua com IA — 5 coisas que fazes hoje no telemóvel, cada uma em menos de 30 min",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "v2": {
+    "formato": "dicas",
+    "tema": "Atender turistas e clientes estrangeiros noutra língua com IA grátis no telemóvel: menu traduzido, conversa ao vivo no Google Tradutor, câmara sem dados, respostas rápidas em inglês no WhatsApp Business e o erro de não verificar a tradução",
+    "capa_titulo": "Atender turistas noutra língua com IA",
+    "capa_sub": "5 coisas que fazes hoje no telemóvel, cada uma em menos de 30 min",
+    "slides": [
+      {
+        "tipo": "dica",
+        "titulo": "Traduz o teu menu com uma IA grátis",
+        "texto": "Cola o menu no ChatGPT ou no Gemini e pede: «Traduz para inglês e francês. Mantém os nomes dos pratos, como cachupa, e explica-os numa linha.» Depois imprime.",
+        "extra": "",
+        "url": "",
+        "chip": "20 min",
+        "resultado": "Menu em 3 línguas pronto a imprimir",
+        "icone": "🍽️"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Conversa ao vivo com o Google Tradutor",
+        "texto": "Na app Google Tradutor, toca em «Live translate» e escolhe Conversa. Falam à vez: a app deteta a língua e diz a tradução em voz alta. Testa hoje com um amigo.",
+        "extra": "",
+        "url": "",
+        "chip": "5 min",
+        "resultado": "Atendes ao balcão sem falar a língua",
+        "icone": "🗣️"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Lê etiquetas e faturas com a câmara",
+        "texto": "No Google Tradutor, toca em Câmara e aponta para o texto: a tradução aparece no ecrã. Descarrega já o inglês e o francês para funcionar sem dados móveis.",
+        "extra": "",
+        "url": "",
+        "chip": "10 min",
+        "resultado": "Traduzes documentos sem gastar dados",
+        "icone": "📷"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Respostas rápidas em inglês no WhatsApp",
+        "texto": "No WhatsApp Business: Ferramentas > Respostas rápidas > +. Escreve horário e preços em inglês e cria o atalho /en. Na conversa, escreves /en e envias.",
+        "extra": "",
+        "url": "",
+        "chip": "15 min",
+        "resultado": "Respondes a estrangeiros num toque",
+        "icone": "💬"
+      },
+      {
+        "tipo": "erro",
+        "titulo": "Imprimir a tradução sem a verificar",
+        "texto": "A IA pode errar em nomes de pratos, alergénios e preços. Antes de imprimir, pede a alguém que fale a língua para ler, ou traduz de volta para português e compara.",
+        "extra": "",
+        "url": "",
+        "chip": "5 min",
+        "resultado": "Evitas um erro grave com alergénios",
+        "icone": "⚠️"
+      }
+    ],
+    "cta_titulo": "Guarda para o próximo cliente estrangeiro",
+    "cta_comentario": "TURISTA",
+    "legenda": "Atender turistas com IA: não precisas de falar inglês nem francês para vender a um cliente estrangeiro.\n\nUm restaurante no Sal, uma guest house em Lisboa, um táxi em Luanda ou uma banca em Maputo: o turista e o cliente da diáspora chegam todos os dias. Muitos negócios perdem a venda porque ninguém percebe o que o cliente pede.\n\nCom inteligência artificial grátis no telemóvel, resolves grande parte disto hoje.\n\nO que vale a pena saberes antes de começar:\n→ A conversa ao vivo do Google Tradutor precisa de internet na maioria dos telemóveis. Só nos Pixel 9, 10 e 11 dá para descarregar línguas e usá-la sem rede.\n→ A tradução com a câmara funciona sem internet depois de descarregares as línguas. Faz o download em casa, com Wi-Fi, e poupas dados móveis.\n→ Texto pequeno, pouco nítido ou com letra decorativa pode sair mal traduzido. Com pouca luz, liga o flash.\n→ No WhatsApp Business guardas até 50 respostas rápidas. Cria uma para cada língua: /en, /fr, /de.\n\nPara pequenas empresas e empreendedores, isto não é luxo. É a diferença entre o cliente comprar ou ir à loja ao lado.\n\nComeça pelo menu ou pela lista de preços. É o que o cliente estrangeiro lê primeiro.\n\nQue língua te aparece mais no teu negócio? Diz nos comentários.\n\nGuarda este post e comenta TURISTA para eu saber que vais pôr isto em prática.\n\nFonte: Google (Ajuda do Google Tradutor), WhatsApp (Centro de Ajuda)",
+    "hashtags": [
+      "iaparanegocios",
+      "pequenosnegocios",
+      "googletradutor",
+      "whatsappbusiness",
+      "caboverde"
+    ],
+    "fontes": [
+      "https://support.google.com/translate/answer/6142474?hl=en",
+      "https://support.google.com/translate/answer/6142483?hl=en",
+      "https://blog.google/products/translate/language-learning-live-translate/",
+      "https://faq.whatsapp.com/1791149784551042/?cms_platform=android",
+      "https://trengo.com/blog/quick-reply-messages-whatsapp-business/"
+    ]
+  }
+}
