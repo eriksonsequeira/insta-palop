@@ -1,0 +1,15 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Gemini no Chrome (computador): criar uma skill a conversar, anexar emails teus como exemplo e chamá-la com / para escrever no teu estilo (novo a 10/12/2026)",
+  "titulo": "Ensina o Gemini no Chrome a escrever como tu",
+  "texto": "No Chrome do computador, pede ao Gemini: «ajuda-me a criar uma skill». Anexa 2 ou 3 emails teus como exemplo. Depois, escreve / e escolhe-a: os rascunhos saem no teu estilo.",
+  "destaque": "/",
+  "fonte_nome": "Google",
+  "convite_seguir": "A skill copia o teu estilo. Copia também este hábito: segue @erikson_sequeira.",
+  "fontes": [
+    "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+    "https://www.macrumors.com/2026/12/10/chrome-gemini-improvements/",
+    "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
+  ]
+}

@@ -709,10 +709,17 @@
       "pilar": "ia",
       "tema": "Lembrete do vídeo da ideia de negócio #02: lojas online para as lojas do bairro",
       "status": "publicado"
+    },
+    {
+      "id": "s20261212-0939",
+      "created": "2026-12-12T09:40+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Gemini no Chrome (computador): criar uma skill a conversar, anexar emails teus como exemplo e chamá-la com / para escrever no teu estilo (novo a 10/12/2026)",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "A Zipline entrega em 15 minutos. Nós entregamos tecnologia no teu feed: segue @erikson_sequeira.",
     "Não precisas de esperar até 18 de dezembro pela próxima reviravolta: segue @erikson_sequeira.",
     "Os turistas ficam 4,8 noites. Tu podes ficar o ano todo: segue @erikson_sequeira.",
     "Os teus dados ficam fora do treino. As dicas ficam aqui: segue @erikson_sequeira.",
@@ -751,6 +758,7 @@
     "O Claude dá-te a calculadora. Aqui somas dicas: segue @erikson_sequeira.",
     "Cada marca tem o seu código de cor. O desta página: segue @erikson_sequeira.",
     "Aprova só uma vez. O único «sempre» seguro é seguir @erikson_sequeira.",
-    "O Copilot guarda as conversas. Aqui guardas as dicas: segue @erikson_sequeira."
+    "O Copilot guarda as conversas. Aqui guardas as dicas: segue @erikson_sequeira.",
+    "A skill copia o teu estilo. Copia também este hábito: segue @erikson_sequeira."
   ]
 }
