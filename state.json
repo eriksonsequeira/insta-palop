@@ -742,10 +742,17 @@
       "pilar": "ia",
       "tema": "Bastidores: porque a série de ideias de negócio com IA é numerada e já se pensa na #03",
       "status": "publicado"
+    },
+    {
+      "id": "s20261212-1816",
+      "created": "2026-12-12T18:16+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Gemini com app GoDaddy ligada: ver se o domínio do nome do negócio está livre antes de o escolher (novo a 10/12/2026)",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Os turistas ficam 4,8 noites. Tu podes ficar o ano todo: segue @erikson_sequeira.",
     "Os teus dados ficam fora do treino. As dicas ficam aqui: segue @erikson_sequeira.",
     "Ditar já não tem limite de tempo. Seguir @erikson_sequeira leva um segundo.",
     "A palavra secreta fica na família. As dicas anti-burla ficam em @erikson_sequeira.",
@@ -784,6 +791,7 @@
     "Aprova só uma vez. O único «sempre» seguro é seguir @erikson_sequeira.",
     "O Copilot guarda as conversas. Aqui guardas as dicas: segue @erikson_sequeira.",
     "A skill copia o teu estilo. Copia também este hábito: segue @erikson_sequeira.",
-    "Até a IA do WhatsApp falar português, os avisos vêm daqui: segue @erikson_sequeira."
+    "Até a IA do WhatsApp falar português, os avisos vêm daqui: segue @erikson_sequeira.",
+    "O .com pode estar ocupado. O botão Seguir está sempre livre: @erikson_sequeira."
   ]
 }
