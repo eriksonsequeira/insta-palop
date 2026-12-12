@@ -111,15 +111,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/Dg0SrdCTU4c/",
    "data": "2026-12-11T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 11,
    "heroi": "Imperatriz Taytu",
    "fila": "Taytu Betul",
-   "pasta": "media/ep11-taytu-betul"
-  },
+   "pasta": "media/ep11-taytu-betul",
+   "youtube": "https://youtube.com/shorts/x30UEYvJmK4",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/Dg23d3HBcN1/",
+   "data": "2026-12-12T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 12,
    "heroi": "Ngungunhane",
