@@ -1,0 +1,16 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Gemini Transcribe 1 (10/12/2026): carregar o áudio de uma reunião na app Gemini para transcrever, separar quem falou e listar tarefas",
+  "titulo": "Reunião gravada? O Gemini transcreve e diz quem falou",
+  "texto": "Carrega o áudio na app Gemini e pede: «Transcreve, separa quem falou e lista as tarefas.» O novo Gemini Transcribe 1 distingue até 8 vozes em gravações até 15 min.",
+  "destaque": "8 vozes",
+  "fonte_nome": "Google",
+  "convite_seguir": "O Gemini distingue 8 vozes. Junta a tua às que seguem @erikson_sequeira.",
+  "fontes": [
+    "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+    "https://releasebot.io/updates/google",
+    "https://deepmind.google/models/gemini-audio/",
+    "https://ai.google.dev/gemini-api/docs/transcribe"
+  ]
+}

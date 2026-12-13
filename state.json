@@ -766,10 +766,17 @@
       "pilar": "ia",
       "tema": "Plugin Business do Gemini (10/12/2026): comparar preços e avaliações do negócio com 3 concorrentes",
       "status": "publicado"
+    },
+    {
+      "id": "s20261213-1316",
+      "created": "2026-12-13T13:17+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Gemini Transcribe 1 (10/12/2026): carregar o áudio de uma reunião na app Gemini para transcrever, separar quem falou e listar tarefas",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Ditar já não tem limite de tempo. Seguir @erikson_sequeira leva um segundo.",
     "A palavra secreta fica na família. As dicas anti-burla ficam em @erikson_sequeira.",
     "O Gemini procura marcas invisíveis. A nossa vê-se bem: segue @erikson_sequeira.",
     "Persona, tarefa, contexto, formato. Falta a 5.ª peça: seguir @erikson_sequeira.",
@@ -808,6 +815,7 @@
     "A skill copia o teu estilo. Copia também este hábito: segue @erikson_sequeira.",
     "Até a IA do WhatsApp falar português, os avisos vêm daqui: segue @erikson_sequeira.",
     "O .com pode estar ocupado. O botão Seguir está sempre livre: @erikson_sequeira.",
-    "O teu concorrente ainda não segue esta página. Ganha avanço: segue @erikson_sequeira."
+    "O teu concorrente ainda não segue esta página. Ganha avanço: segue @erikson_sequeira.",
+    "O Gemini distingue 8 vozes. Junta a tua às que seguem @erikson_sequeira."
   ]
 }
