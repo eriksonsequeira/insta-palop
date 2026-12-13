@@ -774,6 +774,14 @@
       "pilar": "ia",
       "tema": "Gemini Transcribe 1 (10/12/2026): carregar o áudio de uma reunião na app Gemini para transcrever, separar quem falou e listar tarefas",
       "status": "publicado"
+    },
+    {
+      "id": "s20261213-1521",
+      "created": "2026-12-13T15:21+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Dica complementar à ideia #01: levar ao restaurante uma demo do assistente já feita com o menu real deles",
+      "status": "rascunho"
     }
   ],
   "convites": [
