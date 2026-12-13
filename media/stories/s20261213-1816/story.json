@@ -1,0 +1,14 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Novo controlo da Google para impedir que as pesquisas, o Maps e o Shopping treinem a IA, sem apagar o histórico",
+  "titulo": "Pesquisas no Google a treinar a IA? Desliga em 1 minuto",
+  "texto": "Em myactivity.google.com/search-services/settings, usa o novo controlo de treino: manténs o histórico, mas Pesquisa, Maps e Shopping deixam de treinar a IA. Chega aos poucos.",
+  "destaque": null,
+  "fonte_nome": "Google",
+  "convite_seguir": "O Google deixa de aprender contigo. Tu continuas a aprender aqui: segue @erikson_sequeira.",
+  "fontes": [
+    "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+    "https://momenticmarketing.com/ai-updates/gemini-in-search-history-training-control-2026-11"
+  ]
+}

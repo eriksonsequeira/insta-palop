@@ -782,10 +782,17 @@
       "pilar": "ia",
       "tema": "Dica complementar à ideia #01: levar ao restaurante uma demo do assistente já feita com o menu real deles",
       "status": "publicado"
+    },
+    {
+      "id": "s20261213-1816",
+      "created": "2026-12-13T18:16+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Novo controlo da Google para impedir que as pesquisas, o Maps e o Shopping treinem a IA, sem apagar o histórico",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "A palavra secreta fica na família. As dicas anti-burla ficam em @erikson_sequeira.",
     "O Gemini procura marcas invisíveis. A nossa vê-se bem: segue @erikson_sequeira.",
     "Persona, tarefa, contexto, formato. Falta a 5.ª peça: seguir @erikson_sequeira.",
     "A tua foto ganha um @ no ChatGPT. Tu ganhas dicas novas se seguires @erikson_sequeira.",
@@ -824,6 +831,7 @@
     "Até a IA do WhatsApp falar português, os avisos vêm daqui: segue @erikson_sequeira.",
     "O .com pode estar ocupado. O botão Seguir está sempre livre: @erikson_sequeira.",
     "O teu concorrente ainda não segue esta página. Ganha avanço: segue @erikson_sequeira.",
-    "O Gemini distingue 8 vozes. Junta a tua às que seguem @erikson_sequeira."
+    "O Gemini distingue 8 vozes. Junta a tua às que seguem @erikson_sequeira.",
+    "O Google deixa de aprender contigo. Tu continuas a aprender aqui: segue @erikson_sequeira."
   ]
 }
