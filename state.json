@@ -758,10 +758,17 @@
       "pilar": "ia",
       "tema": "Opinião: nas ideias de negócio com IA, o mais difícil não é a tecnologia, é ir propor ao dono do negócio",
       "status": "publicado"
+    },
+    {
+      "id": "s20261213-0936",
+      "created": "2026-12-13T09:36+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Plugin Business do Gemini (10/12/2026): comparar preços e avaliações do negócio com 3 concorrentes",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Os teus dados ficam fora do treino. As dicas ficam aqui: segue @erikson_sequeira.",
     "Ditar já não tem limite de tempo. Seguir @erikson_sequeira leva um segundo.",
     "A palavra secreta fica na família. As dicas anti-burla ficam em @erikson_sequeira.",
     "O Gemini procura marcas invisíveis. A nossa vê-se bem: segue @erikson_sequeira.",
@@ -800,6 +807,7 @@
     "O Copilot guarda as conversas. Aqui guardas as dicas: segue @erikson_sequeira.",
     "A skill copia o teu estilo. Copia também este hábito: segue @erikson_sequeira.",
     "Até a IA do WhatsApp falar português, os avisos vêm daqui: segue @erikson_sequeira.",
-    "O .com pode estar ocupado. O botão Seguir está sempre livre: @erikson_sequeira."
+    "O .com pode estar ocupado. O botão Seguir está sempre livre: @erikson_sequeira.",
+    "O teu concorrente ainda não segue esta página. Ganha avanço: segue @erikson_sequeira."
   ]
 }

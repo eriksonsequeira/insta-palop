@@ -1,0 +1,16 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Plugin Business do Gemini (10/12/2026): comparar preços e avaliações do negócio com 3 concorrentes",
+  "titulo": "Compara o teu negócio com 3 concorrentes em 1 minuto",
+  "texto": "No Gemini, adiciona o plugin Business (sem plano pago, +18). Escreve @Business e pede: «Compara os meus preços e avaliações com estes 3 concorrentes, como um cliente.»",
+  "destaque": "@Business",
+  "fonte_nome": "Google Workspace Updates",
+  "convite_seguir": "O teu concorrente ainda não segue esta página. Ganha avanço: segue @erikson_sequeira.",
+  "fontes": [
+    "https://adaptd.ai/updates/gemini-app-plugins-business/",
+    "https://justinmckelvey.com/blog/gemini-plugins",
+    "https://www.lilachbullock.com/ai-news-this-week-for-small-business-13-december-2026/",
+    "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html"
+  ]
+}
