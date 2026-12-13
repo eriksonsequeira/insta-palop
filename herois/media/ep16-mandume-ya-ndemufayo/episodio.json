@@ -1,0 +1,80 @@
+{
+ "heroi": "Rei Mandume",
+ "datas": "c. 1894 – 1917",
+ "paises": "Angola e Namíbia (Reino Kwanyama)",
+ "personagem": "Young Black African king of the Kwanyama (Ovambo) people, early 20s, dark brown skin, slim athletic build, short close-cropped black hair, smooth youthful face with a determined, intense gaze and strong jaw. Wears a European-style dark military jacket open over a white shirt, a wide leather belt with ammunition pouches worn as regalia, khaki trousers, and a dark wide-brimmed hat; a string of traditional ostrich-eggshell and copper beads at his neck. Early 1910s, southern Angola savanna setting.",
+ "titulo_ecra": "DOIS IMPÉRIOS CONTRA UM JOVEM REI",
+ "cenas": [
+  {
+   "texto": "Era quase um rapaz quando se tornou rei. E dois impérios coloniais acabaram por o derrubar.",
+   "ano": null,
+   "prompt": "Dramatic low-angle portrait of HERO standing alone and upright on a reddish savanna hill at golden sunset, chin raised, firm proud gaze toward the horizon, wind moving the dry grass, makalani palms and baobab silhouettes behind him, storm clouds gathering in the distance, epic cinematic light, empty sky and grass in the lower third"
+  },
+  {
+   "texto": "Chamava-se Mandume ya Ndemufayo. Nasceu por volta de 1894, no Reino Kwanyama, no sul de Angola.",
+   "ano": "1894",
+   "prompt": "Wide establishing shot of a traditional Kwanyama royal homestead in the flat savanna of southern Angola around 1894: circular palisade of wooden poles enclosing thatched round huts, cattle grazing nearby, makalani palms, Black African villagers with dark brown skin in traditional leather and cloth garments going about daily life, warm morning light, open ground in the lower third"
+  },
+  {
+   "texto": "Sobrinho do rei Nande, cresceu escondido, de casa em casa, para o protegerem.",
+   "ano": null,
+   "prompt": "A Black African boy of about eight with dark brown skin, short black hair, wearing a simple leather wrap and bead necklace, walking at dusk between thatched homesteads holding the hand of his mother, a Black African woman with dark brown skin in traditional Kwanyama dress and beads, both looking back cautiously, warm protective mood, palisade of wooden poles and palms behind them, quiet lower third"
+  },
+  {
+   "texto": "Em 1911, subiu ao trono. Expulsou os comerciantes portugueses e deu às mulheres o direito de ter gado.",
+   "ano": "1911",
+   "prompt": "HERO seated with dignity on a carved wooden stool in the royal courtyard at Ondjiva, raising his hand as he speaks, a group of Black African women with dark brown skin in traditional Kwanyama dress and beads standing proudly beside a herd of long-horned cattle, elders listening respectfully, bright midday light, open earth in the lower third"
+  },
+  {
+   "texto": "Travou o abuso dos chefes e protegeu as colheitas contra a fome.",
+   "ano": null,
+   "prompt": "HERO walking through green fields of millet with Black African farmers with dark brown skin in traditional clothing, he gently touches a young unripe fruit on a tree, signaling to let it grow, villagers nodding in agreement, warm hopeful light, fields filling the lower third"
+  },
+  {
+   "texto": "Em 1915, Portugal atacou. Na Mongua, Mandume resistiu três dias a um exército moderno.",
+   "ano": "1915",
+   "prompt": "HERO standing upright and resolute on a bush-covered ridge, leading a line of Black African Kwanyama warriors with dark brown skin in period clothing, all looking toward a distant dust cloud on the horizon, no weapons pointed at anyone, tense dramatic dusk sky, open dusty ground in the lower third"
+  },
+  {
+   "texto": "Derrotado, não se rendeu. Levou o seu povo para sul e continuou a lutar.",
+   "ano": null,
+   "prompt": "Long procession of Black African Kwanyama families with dark brown skin, fully clothed in traditional garments, walking with cattle and bundles across the open savanna toward the south at sunrise, HERO at the front on foot looking ahead with determination, sense of resilience and hope, open ground in the lower third"
+  },
+  {
+   "texto": "Em 1917, recusou submeter-se aos sul-africanos e perdeu a vida. Tinha cerca de 23 anos.",
+   "ano": "1917",
+   "prompt": "HERO standing alone and unbowed among tall grass and palms near Oihole at twilight, back straight, calm defiant gaze toward the viewer, distant smoke on the horizon, deep orange and purple sky, solemn heroic atmosphere, no other people, grass in the lower third"
+  },
+  {
+   "texto": "Hoje é honrado como herói em Angola e na Namíbia. Mostrou que a liberdade não se vende.",
+   "ano": null,
+   "prompt": "A bronze bust of HERO on a stone pedestal in an open plaza under a bright blue sky, Black African students and families with dark brown skin in modern clothing gathered around it, laying flowers and looking up with pride, warm afternoon light, plaza pavement in the lower third"
+  },
+  {
+   "texto": "Mandume ya Ndemufayo. Herói de África.",
+   "ano": null,
+   "prompt": "Majestic final portrait of HERO standing on a savanna hill beneath a vast starry night sky with the Milky Way, a baobab tree beside him, his face lit softly by moonlight, proud and serene expression, open dark grass in the lower third"
+  }
+ ],
+ "legenda": "Era quase um rapaz quando se tornou rei. E dois impérios coloniais acabaram por o derrubar. 👑\nMandume ya Ndemufayo foi o último rei do povo Kwanyama, entre o sul de Angola e o norte da Namíbia.\nExpulsou os comerciantes portugueses, deu às mulheres o direito de ter gado e resistiu três dias ao exército português na Mongua, em 1915.\nEm 1917, recusou submeter-se aos sul-africanos e morreu em combate. Tinha cerca de 23 anos.\nJá tinhas ouvido falar do Rei Mandume? Conta-nos nos comentários 👇\nSegue @herois_africanos para conheceres mais heróis da nossa história.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "Mandume",
+  "Angola",
+  "Namibia",
+  "HistoriaAfricana",
+  "PALOP",
+  "Kwanyama",
+  "OrgulhoAfricano"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Mandume_ya_Ndemufayo",
+  "https://namibian.org/blog/mandume-ya-ndemufayo",
+  "https://www.namibian.com.na/thousands-honour-king-mandume",
+  "https://angop.ao/en/noticias/lazer-cultura/mandume-rei-de-oukwanhama-nas-bancas/"
+ ],
+ "numero": 16,
+ "fila": "Mandume ya Ndemufayo",
+ "proximo": "A MULHER QUE PLANTOU MILHÕES|primeira africana a ganhar o Nobel da Paz",
+ "thumb_ms": 92100
+}
