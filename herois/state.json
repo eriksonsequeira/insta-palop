@@ -129,15 +129,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/Dg23d3HBcN1/",
    "data": "2026-12-12T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 12,
    "heroi": "Ngungunhane",
    "fila": "Ngungunhane",
-   "pasta": "media/ep12-ngungunhane"
-  },
+   "pasta": "media/ep12-ngungunhane",
+   "youtube": "https://youtube.com/shorts/SRDgchVKh3g",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/Dg5cPhJhsTn/",
+   "data": "2026-12-13T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 13,
    "heroi": "Nelson Mandela",
