@@ -790,6 +790,14 @@
       "pilar": "ia",
       "tema": "Novo controlo da Google para impedir que as pesquisas, o Maps e o Shopping treinem a IA, sem apagar o histórico",
       "status": "publicado"
+    },
+    {
+      "id": "s20261213-2158",
+      "created": "2026-12-13T21:58+00:00",
+      "tipo": "pergunta",
+      "pilar": "ia",
+      "tema": "Pergunta aos seguidores: qual das duas ideias de negócio com IA (#01 restaurantes ou #02 lojas do bairro) escolhiam para começar",
+      "status": "rascunho"
     }
   ],
   "convites": [
