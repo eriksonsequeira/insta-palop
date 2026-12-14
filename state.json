@@ -831,6 +831,15 @@
       "pilar": "negocios",
       "tema": "Ideia de negócio: roteiros de fim de semana na Praia criados com IA para angolanos, aproveitando o novo voo direto da TAAG Luanda–Praia",
       "status": "publicado"
+    },
+    {
+      "id": "s20261214-2158",
+      "created": "2026-12-14T21:58+00:00",
+      "tipo": "reflexao",
+      "modo": "prox",
+      "pilar": "ia",
+      "tema": "Opinião: os negócios pequenos perdem clientes sem saber, por não responderem às mensagens ou não estarem online (ligação às ideias #01 e #02)",
+      "status": "rascunho"
     }
   ],
   "convites": [
