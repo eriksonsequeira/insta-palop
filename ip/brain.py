@@ -333,13 +333,34 @@ class StoryPill(BaseModel):
     convite_seguir: str = Field(default="", description="convite ÚNICO e criativo para seguir a página, ligado ao "
                                 "tema, máx. 90 caracteres (ver regras CONVITE PARA SEGUIR)")
     fontes: list[str]
+    modo: str = Field(default="", description="deixa vazio")
+
+
+def story_modo(x: dict) -> str:
+    """'info' ou 'prox' (os antigos não tinham o campo: o tipo 'dica' existe nos dois modos)."""
+    return x.get("modo") or ("prox" if x.get("tipo") in PROX_TIPOS else "info")
 
 
 def choose_pill(stories: list[dict]) -> tuple[str, str]:
-    tipo = PILL_CICLO[len(stories) % len(PILL_CICLO)]
-    pc = Counter(p["pilar"] for p in stories[-6:])
-    pilar = min(PILARES, key=lambda p: (pc[p], PILARES.index(p)))
+    """Tipo menos usado nos últimos Stories informativos (nunca o mesmo seguido); no máx. 1 dica por dia."""
+    from . import variedade
+    info = [x for x in stories if story_modo(x) == "info"]
+    pesos = Counter(PILL_CICLO)  # 'hype' e 'curiosidade' valem 2, os outros 1
+    dica_hoje = any(x.get("tipo") == "dica" and variedade.hoje(x.get("created", "")) for x in stories)
+    tipo = variedade.escolher(list(PILL_TIPOS), [x["tipo"] for x in info], janela=8, evitar_ultimos=2,
+                              pesos=pesos, proibidos={"dica"} if dica_hoje else None)
+    pc = Counter(p["pilar"] for p in info[-6:])
+    prev = info[-1]["pilar"] if info else None
+    pilar = min((p for p in PILARES if p != prev), key=lambda p: (pc[p], PILARES.index(p)))
     return tipo, pilar
+
+
+def choose_prox(stories: list[dict]) -> str:
+    from . import variedade
+    prox = [x for x in stories if story_modo(x) == "prox"]
+    dica_hoje = any(x.get("tipo") == "dica" and variedade.hoje(x.get("created", "")) for x in stories)
+    return variedade.escolher(list(PROX_TIPOS), [x["tipo"] for x in prox], janela=6, evitar_ultimos=2,
+                              pesos=Counter(PROX_CICLO), proibidos={"dica"} if dica_hoje else None)
 
 
 def write_pill(tipo: str, pilar: str, history: list[dict], hint: str = "", avoid: str = "") -> StoryPill:

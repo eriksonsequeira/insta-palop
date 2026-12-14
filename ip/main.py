@@ -25,9 +25,14 @@ def caption(post: dict) -> str:
     return f"{convite.with_invite(post['legenda'], post.get('convite_seguir', ''))}\n\n{tags}"[:2200]
 
 
+def _last_design():
+    from . import carousel2
+    return carousel2.LAST_DESIGN or None
+
+
 def save_v2(c, post_id: str, files: list) -> dict:
     """Grava um carrossel v2 em drafts/ no formato que publish() usa."""
-    data = {"id": post_id, "pilar": "ia", "formato": f"v2-{c.formato}", "tema": c.tema, "legenda": c.legenda,
+    data = {"id": post_id, "pilar": c.pilar or "ia", "formato": f"v2-{c.formato}", "design": _last_design(), "tema": c.tema, "legenda": c.legenda,
             "hashtags": c.hashtags, "fontes": c.fontes, "alt_text": f"{c.capa_titulo} — {c.capa_sub}"[:250],
             "images": [f.name for f in files], "v2": c.model_dump()}
     DRAFTS.mkdir(exist_ok=True)
@@ -137,18 +142,29 @@ def create_pill(hint: str = "") -> str:
     pessoais = sorted(MEDIA.glob("pessoal-*/reel.json"))
     prox = bool(pessoais) and os.environ.get("STORY_MODE", "prox") == "prox"
     if prox:
-        n_prox = sum(1 for x in stories if x.get("tipo") in brain.PROX_TIPOS)
-        tipo, pilar = brain.PROX_CICLO[n_prox % len(brain.PROX_CICLO)], "ia"
+        tipo, pilar = brain.choose_prox(stories), "ia"
         contexto = "\n\n".join(json.loads(p.read_text())["legenda"][:600] for p in pessoais[-2:])
     else:
-        tipo, pilar = brain.choose_pill([x for x in stories if x.get("tipo") not in brain.PROX_TIPOS])
+        tipo, pilar = brain.choose_pill(stories)
     print(f"[story] tipo={tipo} pilar={pilar} proximidade={prox}")
+    from . import variedade
     history = stories + st["posts"]
+    temas = [x["tema"] for x in sorted(history, key=lambda x: x.get("created", ""))]
+    marcas = variedade.marcas_recentes([x["tema"] for x in stories], 6)
+    evitar = ("\n\nVARIEDADE: não fales de nenhuma destas empresas/produtos (já apareceram nos últimos Stories): "
+              + ", ".join(marcas) + ".") if marcas else ""
     pill = None
-    for _ in range(2):
-        cand = (brain.write_prox(tipo, contexto, stories, hint) if prox
-                else brain.write_pill(tipo, pilar, history, hint, convite.avoid_block(st)))
+    for _ in range(3):
+        cand = (brain.write_prox(tipo, contexto, stories, hint + evitar) if prox
+                else brain.write_pill(tipo, pilar, history, hint + evitar, convite.avoid_block(st)))
         cand.tipo = tipo
+        cand.modo = "prox" if prox else "info"
+        rep = variedade.problemas(cand.tema, temas, n_sim=40, n_marca=6) if not prox else \
+            variedade.problemas(cand.tema, temas, n_sim=15, n_marca=0)
+        if rep:
+            print(f"[variedade] repetido: {rep}")
+            hint = "Recusado por ser repetitivo: " + "; ".join(rep)
+            continue
         v = brain.verify(cand)
         if v.aprovado:
             print("[verificação] aprovado")
@@ -165,7 +181,7 @@ def create_pill(hint: str = "") -> str:
         render_video(pill, MEDIA / "stories" / sid)
     (MEDIA / "stories" / sid / "story.json").write_text(pill.model_dump_json(indent=2))
     stories.append({"id": sid, "created": datetime.now(timezone.utc).isoformat(timespec="minutes"),
-                    "tipo": tipo, "pilar": pilar, "tema": pill.tema, "status": "rascunho"})
+                    "tipo": tipo, "modo": pill.modo, "pilar": pilar, "tema": pill.tema, "status": "rascunho"})
     convite.remember(st, pill.convite_seguir)
     state.save(st)
     print(f"[story] {sid}: {pill.tema}")

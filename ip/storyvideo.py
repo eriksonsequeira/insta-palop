@@ -17,7 +17,7 @@ def render_video(p: StoryPill, out_dir: Path) -> Path | None:
     pub = STUDIO / "public"
     assets = pub / "story_assets"
     assets.mkdir(parents=True, exist_ok=True)
-    if p.tipo in PROX_TIPOS:
+    if (p.modo or ("prox" if p.tipo in PROX_TIPOS else "info")) == "prox":
         comp = "StoryProx"
         _avatar_uri()
         avatar = ""

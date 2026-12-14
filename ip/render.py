@@ -329,7 +329,7 @@ def build_info_html(p: StoryPill) -> str:
 
 
 def build_pill_html(p: StoryPill) -> str:
-    if p.tipo in PROX_TIPOS:
+    if (p.modo or ("prox" if p.tipo in PROX_TIPOS else "info")) == "prox":
         return build_prox_html(p)
     big = ""
     if p.destaque:
