@@ -295,7 +295,8 @@ CSS = """<style>
     font-size: 96px; background: linear-gradient(145deg, var(--card2), var(--card)); box-shadow: 0 30px 60px rgba(0,0,0,.45), inset 0 0 0 2px color-mix(in srgb, var(--lime) 35%, transparent); }
   .tip .tag { position: absolute; left: 70px; top: 430px; }
   .tip h2 { position: absolute; left: 70px; right: 70px; top: 520px; font-size: 90px; line-height: 1.0; font-weight: 800; }
-  .tip .x { position: absolute; left: 70px; right: 90px; top: 830px; font: 500 40px/1.42 Inter; color: var(--ink2); }
+  .tip .x { position: absolute; left: 70px; right: 90px; top: 830px; font: 500 40px/1.42 Inter; color: var(--ink2);
+    display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
   .tip .pills { position: absolute; left: 70px; right: 70px; bottom: 120px; display: flex; flex-wrap: wrap; gap: 16px; }
   .tip.err { --lime: #FF5A5F; --on: #fff; }
   .tip.err .pill.ok { background: color-mix(in srgb, var(--ok) 14%, transparent); border-color: color-mix(in srgb, var(--ok) 45%, transparent); color: var(--ok); }
@@ -324,7 +325,8 @@ CSS = """<style>
   .dado .num { position: absolute; left: 60px; right: 60px; top: 270px; font: 800 300px/1 var(--disp); letter-spacing: -.05em; color: var(--lime); white-space: nowrap; }
   .dado .num.m { font-size: 220px; top: 300px; } .dado .num.l { font-size: 160px; top: 330px; }
   .dado h2 { position: absolute; left: 70px; right: 70px; top: 640px; font-size: 76px; line-height: 1.02; font-weight: 800; }
-  .dado .x { position: absolute; left: 70px; right: 90px; top: 900px; font: 500 38px/1.42 Inter; color: var(--ink2); }
+  .dado .x { position: absolute; left: 70px; right: 90px; top: 900px; font: 500 38px/1.42 Inter; color: var(--ink2);
+    display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
   .dado .src { position: absolute; left: 70px; bottom: 120px; font: 600 26px/1 Inter; color: var(--mut); }
 
   /* ---------- capa sem foto: número gigante ---------- */
@@ -475,10 +477,15 @@ LABELS = {"ferramenta": "Ferramenta", "prompt": "Prompt pronto a copiar", "dica"
           "erro": "Erro a evitar", "comparacao": "Comparação", "dado": "Em números"}
 
 
-def _slide_html(s: Slide2, i: int, n: int, k: int, avatar: str, assets: dict) -> str:
+# rótulos próprios dos formatos que usam slides 'dica'
+FORMAT_LABEL = {"ideias-negocio": ("Ideia de negócio", "IDEIA"), "curiosidades": ("Sabias que…", "CURIOSIDADE")}
+
+
+def _slide_html(s: Slide2, i: int, n: int, k: int, avatar: str, assets: dict, formato: str = "") -> str:
     T, X = escape(s.titulo), escape(s.texto)
     total = n + 2
-    head = _top(avatar, LABELS.get(s.tipo, ""), i, n)
+    fl = FORMAT_LABEL.get(formato) if s.tipo == "dica" else None
+    head = _top(avatar, fl[0] if fl else LABELS.get(s.tipo, ""), i, n)
     foot = _track(i, total)
     if s.tipo == "ferramenta":
         a = assets.get(s.url, {})
@@ -515,7 +522,7 @@ def _slide_html(s: Slide2, i: int, n: int, k: int, avatar: str, assets: dict) ->
                 f'<h2>{_hl_last(s.titulo)}</h2><div class="x">{X}</div>{src}{foot}</section>')
     err = s.tipo == "erro"
     ico = escape(s.icone or ("⚠️" if err else "💡"))
-    lbl = "ERRO A EVITAR" if err else ("PASSO " + str(k) if s.tipo == "passo" else f"DICA {k:02d}")
+    lbl = "ERRO A EVITAR" if err else ("PASSO " + str(k) if s.tipo == "passo" else f"{fl[1] if fl else 'DICA'} {k:02d}")
     pills = ""
     if s.chip:
         pills += f'<div class="pill">⏱ {escape(s.chip)}</div>'
@@ -566,7 +573,7 @@ def build_html(c: Carousel2, face_uri: str, avatar_uri: str, assets: dict | None
     for i, s in enumerate(c.slides, start=1):
         key = "dica" if s.tipo in ("dica",) else s.tipo
         counters[key] = counters.get(key, 0) + 1
-        parts.append(_slide_html(s, i, n, counters[key], avatar_uri, assets))
+        parts.append(_slide_html(s, i, n, counters[key], avatar_uri, assets, c.formato))
     parts.append(f'<section class="s cta"><div class="av" style="background-image:url({avatar_uri})"></div>'
                  f'<div class="nm">Erikson Sequeira<small>{escape(IG_HANDLE)}</small></div><h2>{_hl_last(c.cta_titulo)}</h2>'
                  f'<div class="btns"><div class="btn hi">🔖 Guarda este post</div><div class="btn">💬 Comenta “{escape(c.cta_comentario)}”</div>'
