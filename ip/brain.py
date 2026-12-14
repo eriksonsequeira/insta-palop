@@ -317,9 +317,14 @@ PILL_TIPOS = {
     "ferramenta": ("Ferramenta do dia", "Uma ferramenta/app/site útil (de preferência gratuita) de IA ou produtividade: o que faz e para que serve."),
     "dica": ("Dica rápida", "Uma dica prática aplicável em 1 minuto (prompt útil, atalho, truque de negócio, segurança digital)."),
     "hype": ("Em alta", "O assunto mais comentado do momento (jogo, filme, futebol, música, meme, lançamento) ligado a tecnologia, IA ou negócios — ex.: quanto custou, que tecnologia usa, quanto fatura, o que ensina a quem empreende."),
-    "noticia": ("Última hora", "Uma notícia das últimas 48 horas de IA, tecnologia ou negócios, explicada numa frase."),
+    "noticia": ("Última hora", "Uma notícia das últimas 48 horas de IA ou tecnologia, explicada numa frase."),
+    "ideia": ("Ideia de negócio", "Uma ideia de negócio CONCRETA e realista que usa tecnologia ou IA e que se pode começar nos PALOP "
+              "ou em Portugal com pouco dinheiro: o que é, para quem, como ganha dinheiro. destaque = o custo ou o que é "
+              "preciso para começar (ex.: 'Só um telemóvel'). Inspira-te num caso real verificado (diz qual em fonte_nome)."),
 }
-PILL_CICLO = ["noticia", "hype", "curiosidade", "ferramenta", "hype", "dado", "dica", "curiosidade"]
+# pesos: mais curiosidades, tecnologia/IA e ideias; dicas no máx. 1 por dia
+PILL_CICLO = ["curiosidade", "noticia", "ideia", "hype", "curiosidade", "ferramenta", "dado", "ideia", "curiosidade",
+              "noticia", "dica"]
 
 
 class StoryPill(BaseModel):
@@ -349,9 +354,10 @@ def choose_pill(stories: list[dict]) -> tuple[str, str]:
     dica_hoje = any(x.get("tipo") == "dica" and variedade.hoje(x.get("created", "")) for x in stories)
     tipo = variedade.escolher(list(PILL_TIPOS), [x["tipo"] for x in info], janela=8, evitar_ultimos=2,
                               pesos=pesos, proibidos={"dica"} if dica_hoje else None)
-    pc = Counter(p["pilar"] for p in info[-6:])
-    prev = info[-1]["pilar"] if info else None
-    pilar = min((p for p in PILARES if p != prev), key=lambda p: (pc[p], PILARES.index(p)))
+    if tipo == "ideia":
+        return tipo, "negocios"
+    pilar = variedade.escolher(["tecnologia", "ia", "negocios"], [x["pilar"] for x in info], janela=6, evitar_ultimos=1,
+                               pesos={"tecnologia": 2, "ia": 2, "negocios": 1})
     return tipo, pilar
 
 

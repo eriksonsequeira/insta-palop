@@ -8,7 +8,7 @@ from .brain import PROX_TIPOS, StoryPill
 from .config import IG_HANDLE, ROOT
 
 STUDIO = ROOT / "reel-studio"
-INFO = {"noticia", "hype", "curiosidade", "ferramenta", "dado", "dica"}
+INFO = {"noticia", "hype", "curiosidade", "ferramenta", "dado", "dica", "ideia"}
 
 
 def render_video(p: StoryPill, out_dir: Path) -> Path | None:

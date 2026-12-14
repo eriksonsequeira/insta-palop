@@ -78,7 +78,7 @@ def escolher(opcoes: list[str], recentes: list[str], janela: int = 8, evitar_ult
     ultimos = set(recentes[-evitar_ultimos:]) if evitar_ultimos else set()
     cand = [o for o in opcoes if o not in ultimos and o not in proibidos] or [o for o in opcoes if o not in proibidos] or opcoes
     c = Counter(recentes[-janela:])
-    score = {o: c[o] / pesos.get(o, 1.0) for o in cand}
+    score = {o: (c[o] + 1) / pesos.get(o, 1.0) for o in cand}
     best = min(score.values())
     return random.choice([o for o in cand if score[o] == best])
 

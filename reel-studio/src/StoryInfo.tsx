@@ -9,7 +9,7 @@ const {fontFamily: BODY} = loadBody('normal', {weights: ['500', '600', '700', '8
 const {fontFamily: HAND} = loadHand('normal', {weights: ['700'], subsets: ['latin', 'latin-ext']});
 
 export type StoryInfoProps = {
-  tipo: 'noticia' | 'hype' | 'curiosidade' | 'ferramenta' | 'dado' | 'dica';
+  tipo: 'noticia' | 'hype' | 'curiosidade' | 'ferramenta' | 'dado' | 'dica' | 'ideia';
   titulo: string;
   texto: string;
   destaque: string | null;
@@ -185,19 +185,45 @@ const Dica: React.FC<{p: StoryInfoProps; t: number}> = ({p, t}) => {
   );
 };
 
+const Ideia: React.FC<{p: StoryInfoProps; t: number}> = ({p, t}) => {
+  const on = ez(t, 0.5, 0.9);
+  const bulb = sp(t, 0.2, {damping: 10, stiffness: 160});
+  const glow = on * (0.85 + 0.15 * Math.sin(t * 4));
+  return (
+    <AbsoluteFill style={{background: `radial-gradient(70% 45% at 50% 22%, rgba(250,204,21,${0.55 * glow}) 0%, rgba(250,204,21,0) 70%), linear-gradient(180deg, #111827 0%, #0B1020 100%)`, color: '#fff'}}>
+      {Array.from({length: 12}, (_, k) => {
+        const a = (k / 12) * Math.PI * 2, r0 = 170, r1 = 170 + 70 * ez(t, 0.7, 1.1);
+        return <div key={k} style={abs(540 + Math.cos(a) * r0, 400 + Math.sin(a) * r0, {width: r1 - r0, height: 8, borderRadius: 4, background: '#FACC15', opacity: on, transform: `rotate(${a}rad)`, transformOrigin: '0 50%'})} />;
+      })}
+      <div style={abs(390, 250, {width: 300, height: 300, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 230, transform: `scale(${bulb})`, filter: `grayscale(${1 - on})`})}>💡</div>
+      <div style={abs(80, 660, {font: `900 44px/1 ${BODY}`, color: '#FACC15', letterSpacing: '.06em', opacity: ez(t, 0.9, 1.2)})}>IDEIA DE NEGÓCIO</div>
+      <Words t={t} at={1.2} text={p.titulo} style={abs(80, 740, {width: 920, font: `800 84px/1.06 ${DISPLAY}`, letterSpacing: '-.03em'})} />
+      <Fade t={t} at={2.4} style={abs(80, 1080, {width: 920, font: `500 42px/1.38 ${BODY}`, color: '#E5E7EB'})}>{p.texto}</Fade>
+      {p.destaque ? (
+        <div style={abs(80, 1330, {background: '#FACC15', color: '#111827', font: `800 38px/1 ${BODY}`, padding: '18px 30px', borderRadius: 999, transform: `scale(${sp(t, 3.0, {damping: 9})})`, transformOrigin: 'left center'})}>
+          {p.destaque}
+        </div>
+      ) : null}
+      <Src t={t} at={3.3} fonte={p.fonte} top={1430} />
+      <Foot t={t} cta={p.cta} />
+    </AbsoluteFill>
+  );
+};
+
 const SFX: Record<StoryInfoProps['tipo'], [string, number, number][]> = {
   noticia: [['whoosh', 0.15, 0.8], ['glitch', 0.6, 0.35], ['type', 0.8, 0.4], ['type', 1.0, 0.4], ['type', 1.2, 0.4], ['pop', 2.4, 0.6], ['clique', 3.2, 0.6], ['pop', 4.4, 0.7]],
   hype: [['pop', 0.2, 0.8], ['riser', 0.6, 0.6], ['chime', 2.0, 0.6], ['whoosh', 2.0, 0.5], ['pop', 4.4, 0.7]],
   curiosidade: [['whoosh', 0.1, 0.7], ['type', 0.55, 0.4], ['type', 0.75, 0.4], ['type', 0.95, 0.4], ['pop', 1.2, 0.5], ['chime', 2.6, 0.5], ['pop', 4.4, 0.7]],
   ferramenta: [['whoosh', 0.3, 0.6], ['pop', 0.9, 0.9], ['confetti', 1.0, 0.5], ['clique', 1.5, 0.5], ['clique', 1.65, 0.5], ['clique', 1.8, 0.5], ['clique', 1.95, 0.5], ['clique', 2.1, 0.5], ['pop', 2.2, 0.6], ['pop', 4.4, 0.7]],
   dado: [['riser', 0.4, 0.5], ['clique', 0.6, 0.3], ['clique', 0.8, 0.3], ['clique', 1.0, 0.3], ['clique', 1.2, 0.3], ['clique', 1.4, 0.3], ['impacto', 1.9, 0.8], ['pop', 2.0, 0.5], ['pop', 4.4, 0.7]],
+  ideia: [['clique', 0.4, 0.7], ['chime', 0.6, 0.6], ['whoosh', 1.2, 0.5], ['pop', 3.0, 0.7], ['pop', 4.4, 0.7]],
   dica: [['flip', 0.0, 0.7], ['pop', 0.4, 0.6], ['type', 1.6, 0.3], ['type', 2.2, 0.3], ['type', 2.8, 0.3], ['type', 3.4, 0.3], ['check', 3.9, 0.8], ['pop', 4.4, 0.7]],
 };
 
 export const StoryInfo: React.FC<StoryInfoProps> = (p) => {
   const t = useT();
   const {durationInFrames} = useVideoConfig();
-  const V = {noticia: Noticia, hype: Hype, curiosidade: Curiosidade, ferramenta: Ferramenta, dado: Dado, dica: Dica}[p.tipo];
+  const V = {noticia: Noticia, hype: Hype, curiosidade: Curiosidade, ferramenta: Ferramenta, dado: Dado, dica: Dica, ideia: Ideia}[p.tipo];
   return (
     <AbsoluteFill style={{fontFamily: BODY}}>
       <V p={p} t={t} />

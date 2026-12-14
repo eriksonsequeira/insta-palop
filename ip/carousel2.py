@@ -82,12 +82,24 @@ FORMATOS = {
     "antes-depois": dict(chip="🔁 ANTES E DEPOIS", n=(3, 5), regra=
         "FORMATO ANTES E DEPOIS: {n} slides 'comparacao' que mostram como uma tarefa concreta era feita e como se faz hoje "
         "(com tecnologia/IA), extra = 'ANTES::...|DEPOIS::...', com tempos ou custos reais quando houver."),
+    "curiosidades": dict(chip="🤯 SABIAS QUE…", n=(4, 6), regra=
+        "FORMATO CURIOSIDADES: {n} slides 'dica' (ou 'dado' quando houver um número), cada um uma curiosidade surpreendente "
+        "e VERIFICADA de tecnologia ou IA (invenções, recordes, histórias por trás de produtos famosos, ciência aplicada), "
+        "todas à volta de um fio condutor (ex.: 'coisas que o teu telemóvel faz e não sabias'). titulo = o facto em poucas "
+        "palavras; texto = a explicação; resultado = porque é que isto importa."),
+    "ideias-negocio": dict(chip="💡 IDEIAS DE NEGÓCIO", n=(3, 5), regra=
+        "FORMATO IDEIAS DE NEGÓCIO: {n} slides 'dica', cada um uma ideia de negócio CONCRETA que usa tecnologia ou IA e que se "
+        "pode começar nos PALOP ou em Portugal com pouco dinheiro. titulo = a ideia; texto = para quem é e como ganha dinheiro "
+        "(com um exemplo real que existe noutro país, verificado); chip = o que é preciso para começar; resultado = primeiro passo."),
     "homenagem": dict(chip="EM MEMÓRIA", n=(4, 6), regra="FORMATO HOMENAGEM: tom respeitoso e sóbrio; factos verificados; lições práticas."),
     "aprofundar": dict(chip="GUARDA ESTE POST", n=(4, 6), regra=
         "FORMATO LIVRE: mistura ferramentas reais, um passo, UM prompt pronto a copiar e um erro a evitar."),
 }
-ROTACAO_V2 = ["ferramentas", "prompts", "dicas", "mito-realidade", "caso-real", "noticia-explicada", "erros",
-              "passo-a-passo", "numeros", "antes-depois"]
+ROTACAO_V2 = ["curiosidades", "ideias-negocio", "ferramentas", "noticia-explicada", "prompts", "dicas", "mito-realidade",
+              "caso-real", "erros", "passo-a-passo", "numeros", "antes-depois"]
+# o que o Erikson quer mais: curiosidades, ideias de negócio, tecnologia e IA
+PESOS_V2 = {"curiosidades": 2, "ideias-negocio": 2, "ferramentas": 1.5, "noticia-explicada": 1.5}
+PESOS_PILAR = {"tecnologia": 2, "ia": 2, "negocios": 1}
 PILARES_V2 = {"ia": "Inteligência Artificial", "tecnologia": "Tecnologia (gadgets, internet, apps, telemóveis, segurança "
               "digital, inovação)", "negocios": "Negócios e empreendedorismo (vendas, dinheiro, marketing, gestão, casos reais)"}
 # formatos que não combinam com um pilar
@@ -132,14 +144,18 @@ def pick_format() -> str:
     if f in FORMATOS:
         return f
     recentes = [d["v2"]["formato"] for d in _v2_drafts(12)]
-    return variedade.escolher(ROTACAO_V2, recentes, janela=10, evitar_ultimos=3)
+    return variedade.escolher(ROTACAO_V2, recentes, janela=10, evitar_ultimos=3, pesos=PESOS_V2)
 
 
 def pick_pilar(formato: str) -> str:
     from . import variedade
     recentes = [d.get("pilar", "ia") for d in _v2_drafts(6)]
+    if formato == "ideias-negocio":
+        return "negocios"
+    if formato == "curiosidades":
+        return variedade.escolher(["tecnologia", "ia"], recentes, janela=6)
     return variedade.escolher(list(PILARES_V2), recentes, janela=6, evitar_ultimos=1,
-                              proibidos=NAO_COMBINA.get(formato))
+                              proibidos=NAO_COMBINA.get(formato), pesos=PESOS_PILAR)
 
 
 def write(hint: str = "", formato: str = "") -> Carousel2:
