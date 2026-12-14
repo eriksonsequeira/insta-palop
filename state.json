@@ -814,6 +814,14 @@
       "pilar": "ia",
       "tema": "Gemini Tasks grátis: criar uma tarefa que avisa quando o preço do voo baixa (fora da Europa)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261214-1529",
+      "created": "2026-12-14T15:30+00:00",
+      "tipo": "pergunta",
+      "pilar": "ia",
+      "tema": "Pergunta aos seguidores: que loja do bairro deles não se encontra na internet (ligação à ideia #02)",
+      "status": "rascunho"
     }
   ],
   "convites": [
