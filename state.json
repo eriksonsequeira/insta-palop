@@ -798,10 +798,17 @@
       "pilar": "ia",
       "tema": "Pergunta aos seguidores: qual das duas ideias de negócio com IA (#01 restaurantes ou #02 lojas do bairro) escolhiam para começar",
       "status": "publicado"
+    },
+    {
+      "id": "s20261214-0937",
+      "created": "2026-12-14T09:38+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Combinar uma palavra secreta com a família contra burlas com voz clonada por IA (dica do FBI)",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "O Gemini procura marcas invisíveis. A nossa vê-se bem: segue @erikson_sequeira.",
     "Persona, tarefa, contexto, formato. Falta a 5.ª peça: seguir @erikson_sequeira.",
     "A tua foto ganha um @ no ChatGPT. Tu ganhas dicas novas se seguires @erikson_sequeira.",
     "Instrução personalizada para ti: segue @erikson_sequeira e não percas a próxima.",
@@ -840,6 +847,7 @@
     "O .com pode estar ocupado. O botão Seguir está sempre livre: @erikson_sequeira.",
     "O teu concorrente ainda não segue esta página. Ganha avanço: segue @erikson_sequeira.",
     "O Gemini distingue 8 vozes. Junta a tua às que seguem @erikson_sequeira.",
-    "O Google deixa de aprender contigo. Tu continuas a aprender aqui: segue @erikson_sequeira."
+    "O Google deixa de aprender contigo. Tu continuas a aprender aqui: segue @erikson_sequeira.",
+    "A palavra secreta fica em família. Esta não: Seguir @erikson_sequeira."
   ]
 }
