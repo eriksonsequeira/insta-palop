@@ -806,10 +806,17 @@
       "pilar": "ia",
       "tema": "Combinar uma palavra secreta com a família contra burlas com voz clonada por IA (dica do FBI)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261214-1305",
+      "created": "2026-12-14T13:06+00:00",
+      "tipo": "dica",
+      "pilar": "ia",
+      "tema": "Gemini Tasks grátis: criar uma tarefa que avisa quando o preço do voo baixa (fora da Europa)",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Persona, tarefa, contexto, formato. Falta a 5.ª peça: seguir @erikson_sequeira.",
     "A tua foto ganha um @ no ChatGPT. Tu ganhas dicas novas se seguires @erikson_sequeira.",
     "Instrução personalizada para ti: segue @erikson_sequeira e não percas a próxima.",
     "A IA vigia os preços. Tu só vigias o feed: segue @erikson_sequeira.",
@@ -848,6 +855,7 @@
     "O teu concorrente ainda não segue esta página. Ganha avanço: segue @erikson_sequeira.",
     "O Gemini distingue 8 vozes. Junta a tua às que seguem @erikson_sequeira.",
     "O Google deixa de aprender contigo. Tu continuas a aprender aqui: segue @erikson_sequeira.",
-    "A palavra secreta fica em família. Esta não: Seguir @erikson_sequeira."
+    "A palavra secreta fica em família. Esta não: Seguir @erikson_sequeira.",
+    "Preço do voo a descer, seguidores a subir: embarca em @erikson_sequeira."
   ]
 }
