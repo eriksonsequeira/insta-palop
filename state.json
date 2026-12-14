@@ -822,10 +822,18 @@
       "pilar": "ia",
       "tema": "Pergunta aos seguidores: que loja do bairro deles não se encontra na internet (ligação à ideia #02)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261214-1815",
+      "created": "2026-12-14T18:15+00:00",
+      "tipo": "ideia",
+      "modo": "info",
+      "pilar": "negocios",
+      "tema": "Ideia de negócio: roteiros de fim de semana na Praia criados com IA para angolanos, aproveitando o novo voo direto da TAAG Luanda–Praia",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "A tua foto ganha um @ no ChatGPT. Tu ganhas dicas novas se seguires @erikson_sequeira.",
     "Instrução personalizada para ti: segue @erikson_sequeira e não percas a próxima.",
     "A IA vigia os preços. Tu só vigias o feed: segue @erikson_sequeira.",
     "Este Story não está em loop. As dicas estão: segue @erikson_sequeira.",
@@ -864,6 +872,7 @@
     "O Gemini distingue 8 vozes. Junta a tua às que seguem @erikson_sequeira.",
     "O Google deixa de aprender contigo. Tu continuas a aprender aqui: segue @erikson_sequeira.",
     "A palavra secreta fica em família. Esta não: Seguir @erikson_sequeira.",
-    "Preço do voo a descer, seguidores a subir: embarca em @erikson_sequeira."
+    "Preço do voo a descer, seguidores a subir: embarca em @erikson_sequeira.",
+    "O voo Luanda–Praia sai 2x por semana. As ideias saem daqui: segue @erikson_sequeira."
   ]
 }
