@@ -1,0 +1,80 @@
+{
+ "data": "2026-12-14T16:34+00:00",
+ "temas_em_alta": [
+  {
+   "tema": "A OpenAI lançou o GPT-6.3 Astra, o novo modelo principal",
+   "porque": "Saiu a 11/12/2026. Tem um 'modo persistente' que trabalha até 24 h na mesma tarefa e um contexto de cerca de 1,05M tokens. Fez 67,3% no Terminal-Bench 4.1, a cerca de 4,40 $ por tarefa. No sábado, 12/12, chegou ao GitHub Copilot. No YouTube há dezenas de análises em 48 h.",
+   "fonte": "https://www.buildfastwithai.com/blogs/ai-news-this-week-december-13-2026"
+  },
+  {
+   "tema": "Falha global no Instagram, WhatsApp, Facebook, Messenger e Muse hoje, 14/12",
+   "porque": "Dezenas de milhares de queixas em vários países. Mensagens, fotos e documentos não eram enviados e houve erros no login. O serviço voltou ao fim de cerca de 3 horas. A Meta pediu desculpa mas não explicou a causa.",
+   "fonte": "https://olhardigital.com.br/2026/12/14/internet-e-redes-sociais/voce-percebeu-whatsapp-instagram-e-facebook-tiveram-problemas-nesta-manha"
+  },
+  {
+   "tema": "Os Custom GPTs do ChatGPT foram desligados a 11/12/2026 e passaram a 'plugins'",
+   "porque": "Quem criou um GPT pode usar 'Migrate to plugin' em My GPTs. As instruções e os ficheiros passam, mas o modelo escolhido e as ações personalizadas não. Para casos simples, a OpenAI sugere um Projeto. As conversas antigas continuam acessíveis.",
+   "fonte": "https://www.notebookcheck.net/ChatGPT-custom-GPTs-shut-down-on-December-11-How-to-migrate-yours.1469902.0.html"
+  },
+  {
+   "tema": "Guerra dos agentes de IA que 'te escrevem primeiro': Claude Duet, ChatGPT Dots (com email próprio) e Meta Muse",
+   "porque": "Claude Duet: a partir de 10/12 está disponível sem lista de espera em mais de 150 países, nos planos pagos. Ainda não chegou ao EEE, ao Reino Unido nem à Suíça, por isso não está em Portugal. Desde 8/12, os Dots da OpenAI têm endereço @dotmail.com (primeiro Pro e Business). Na mesma semana, o TIME escolheu Dario Amodei como Pessoa do Ano.",
+   "fonte": "https://9to5mac.com/2026/12/08/openai-rolls-out-dotmail-email-addresses-for-chatgpt-dots-heres-how-to-set-it-up/"
+  },
+  {
+   "tema": "A Meta quer ganhar dinheiro com o Muse através dos pequenos negócios",
+   "porque": "Semafor, 10/12: o acesso básico ao Muse para empresas continua grátis. Os planos pagos vão ter mais uso e até 20 membros por equipa. A Meta pensa cobrar comissões aos comerciantes e não exclui anúncios dentro do chat.",
+   "fonte": "https://www.semafor.com/article/12/10/2026/meta-looks-to-small-businesses-at-it-plans-monetization-of-ai-agent-muse"
+  },
+  {
+   "tema": "A OpenAI publicou quanta energia e água gasta uma pergunta ao ChatGPT",
+   "porque": "9/12: a mediana é 0,33 Wh e 0,002 mL de água por pergunta, e a média é 2,9 Wh e 0,97 mL. A eletricidade por pergunta desceu 27% entre março e julho de 2026. É uma boa curiosidade para desfazer mitos.",
+   "fonte": "https://www.buildfastwithai.com/blogs/ai-news-this-week-december-13-2026"
+  },
+  {
+   "tema": "Os jovens moçambicanos são os mais céticos sobre IA entre 16 países africanos",
+   "porque": "African Youth Survey 2026, publicado a 9/12 com 4.901 jovens dos 18 aos 24 anos. Em Moçambique, 53% acham que a IA faz mais mal do que bem, contra 30% de média. Só 32% a usam todos os dias, 73% acham que dificulta arranjar emprego e 89% receiam as notícias falsas.",
+   "fonte": "https://www.diarioeconomico.co.mz/2026/12/10/trends/ai/jovens-mocambicanos-sao-os-mais-cepticos-sobre-ia-entre-16-paises-africanos/"
+  },
+  {
+   "tema": "A TAAG voltou a ter voo direto Luanda–Cidade da Praia",
+   "porque": "Começou no sábado, 12/12/2026, com 2 voos por semana: de Luanda à segunda e ao sábado, da Praia à terça e ao domingo. Cada viagem leva cerca de 4 h num A220 de 137 lugares. A rota estava parada desde 2016 e a extensão a Dakar fica para 2027. Liga dois mercados PALOP.",
+   "fonte": "https://www.verangola.net/va/pt/122026/Transportes/51049/Ligação-aérea-Luanda-Cidade-da-Praia-arranca-com-duas-frequências-semanais.htm"
+  },
+  {
+   "tema": "Startup africana lança assistente de IA que fala línguas locais (wolof, suaíli, hauçá, iorubá, zulu)",
+   "porque": "9/12: o Hannibal AI, da tunisina Cynoia, traduz para 9 línguas e já tem mais de 7.000 utilizadores. Segundo o fundador, hoje 5 pessoas fazem o trabalho que antes pedia 15. Fica a pergunta: e o crioulo e as línguas nacionais dos PALOP?",
+   "fonte": "https://www.diarioeconomico.co.mz/2026/12/09/trends/ai/startup-africana-lanca-assistente-de-ia-que-integra-linguas-locais/"
+  },
+  {
+   "tema": "Yane: plataforma moçambicana de recrutamento com IA",
+   "porque": "Notícia de 14/12: o fundador criou-a a partir da sua própria experiência como candidato a emprego. Promete recrutamento mais rápido e transparente, um tema sensível num país onde 73% dos jovens acham que a IA dificulta arranjar emprego.",
+   "fonte": "https://www.diarioeconomico.co.mz/2026/12/14/trends/inovacao/yane-a-plataforma-mocambicana-com-ia-no-recrutamento/"
+  }
+ ],
+ "o_que_os_outros_publicam": [
+  "Análises 'testei a ferramenta' publicadas 24 a 48 h depois do lançamento, com um desafio concreto no título: 'ChatGPT 6.3 Astra Review: It Made a Game From One Sentence', 'GPT-6.3 Astra Is Scary Good at Mobile Apps' (vários canais de YouTube, 12–13/12). O gancho é o resultado, não a ficha técnica.",
+  "Gancho de 'mudei de opinião' ou contrário à corrente para se destacar no meio do hype: 'I Hated GPT-6.2. GPT-6.3 Astra Changed My Mind.' e 'Astra 6.3 hype is RIDICULOUS' (YouTube, esta semana).",
+  "Ângulo do dinheiro logo a seguir a cada lançamento: 'GPT-6.3 Astra: How I'd Make Money With It' (YouTube). Os criadores de negócios ligam logo cada modelo novo a uma forma de ganhar dinheiro.",
+  "Criadores brasileiros fazem tutoriais de Nano Banana 3 com gancho de 'fim de' e 'testei tudo': 'Nano Banana 3 Chegou: O Fim do Canva? (Testei Tudo!)', 'NANO BANANA 3 no FLOW: Testei tudo (camadas, 3D e mais)', além de Shorts de menos de 60 s só sobre as camadas (YouTube PT-BR, 8–13/12).",
+  "Juntar duas ferramentas num só tutorial: 'Nano Banana 3 e Claude mudam a forma de criar sites' e vídeos em inglês sobre sites com parallax feitos com camadas do Nano Banana 3 mais Claude.",
+  "Análises escritas de quem teve acesso antecipado, comparando com o rival direto: Matt Shumer (somethingbig.ai) escreveu sobre '6 dias com o 6.3', contra o Fable 5.2, com uma opinião clara (melhor para 3D, sem grande salto em autonomia).",
+  "Estilo visual: o conteúdo cru e sem grande produção está a ter melhor resultado do que o muito produzido. Funcionam bem o texto por cima do vídeo, os carrosséis em ecrã dividido e as retrospetivas ao estilo 'Wrapped' em dezembro (relatório de tendências do Instagram da New Engen, dez/2026). Nota: o YouTube Recap e o Spotify Wrapped 2026 já estão a circular.",
+  "Nos PALOP o TikTok domina: as contas de Cabo Verde têm a maior mediana de visualizações entre as africanas lusófonas medidas (179 mil, tryklint, nov/2026). Em Angola há eventos de criadores como 'A Kasa dos TikToker's'. Em Portugal, a confiança nos influenciadores está em queda (índice de -67,4%, estudo LLYC), o que favorece a autenticidade e a prova real."
+ ],
+ "experiencia_do_dia": "Fazer um quiz 'Adivinha o número' nos Stories em vez de uma pergunta aberta. No 1.º Story, usar o sticker de quiz: 'Quantos jovens moçambicanos acham que a IA faz mais mal do que bem? 20% / 35% / 53%'. No 2.º, revelar a resposta (53%, contra 30% de média em 16 países, African Youth Survey 2026), com a fonte e a opinião do Erikson numa frase. No 3.º, uma enquete: 'E tu, concordas?'",
+ "ideias_para_hoje": [
+  "NOTÍCIA + IDEIA DE NEGÓCIO (Reel de 30–45 s, Erikson a falar para a câmara com texto por cima): 'Voltou o voo direto Luanda–Praia: 3 pequenos negócios que esta rota abre'. Dados: 12/12, 2 voos por semana, cerca de 4 h. Ideias concretas: roteiros de fim de semana na Praia para angolanos, montados com IA e vendidos em PDF; serviço de compras e encomendas entre as duas cidades com pedidos por formulário; uma página de alojamento local escrita a pensar no cliente angolano. Fechar com 'qual destas fazias?'.",
+  "DICA PRÁTICA PARA NEGÓCIOS (carrossel de 5 slides): 'Hoje o WhatsApp e o Instagram caíram 3 horas. O teu negócio tinha plano B?'. Pontos: ter o número de telefone visível no perfil do Google (Maps); guardar uma cópia da lista de clientes fora do WhatsApp; ter um email ou SMS para avisos urgentes; deixar uma mensagem fixa pronta para 'estamos com problemas, liga para…'. Liga-se à ideia #02 sem a repetir.",
+  "CURIOSIDADE (Reel de 20–30 s, só texto por cima e voz, estilo cru): 'Quanto gasta uma pergunta ao ChatGPT?'. A OpenAI diz que a mediana é 0,33 Wh e 0,002 mL de água, cerca de 2 minutos de uma lâmpada LED de 10 W, mas a média sobe para 2,9 Wh. Gancho: 'É menos do que pensas… e mais do que dizem'. Pergunta final: perguntas curtas ou conversas longas?",
+  "ALERTA/FERRAMENTA (sequência de 3 Stories com capturas de ecrã): 'Usavas um GPT personalizado? Desde 11/12 deixou de existir.' Passo 1: em My GPTs, 'Migrate to plugin' (as instruções e os ficheiros passam; o modelo e as ações não). Passo 2: se era simples, criar um Projeto no ChatGPT e colar lá as instruções e os ficheiros. Passo 3: as conversas antigas continuam lá.",
+  "OPINIÃO + CURIOSIDADE AFRICANA (Reel a falar para a câmara, 45–60 s): 'Já há uma IA africana que fala wolof, suaíli e hauçá. E quem vai fazer a que fala crioulo?'. Partir do Hannibal AI da Cynoia (Tunísia, 9 línguas, mais de 7.000 utilizadores) e defender que um assistente em kriolu ou nas línguas nacionais de Angola e Moçambique é uma oportunidade para quem é de cá. Deixar no ar que pode ser candidata à ideia #03, sem a anunciar.",
+  "EXPLICADOR COMPARATIVO (carrossel em ecrã dividido, 6 slides): 'A IA que te manda mensagem primeiro: Muse vs Dots vs Duet'. Para cada uma: de quem é, o que faz por um pequeno negócio, se é grátis ou paga e se já chega a Cabo Verde, Angola e Portugal. Por exemplo: o Duet ainda não está no EEE, logo não está em Portugal; o Muse básico para empresas continua grátis. Último slide: 'Qual deixavas ler o teu email?'."
+ ],
+ "evitar": [
+  "Mais um tutorial de Nano Banana 3, sobretudo com o gancho 'O fim do Canva?'. O nicho PT-BR está cheio disso desde 8/12 e esta conta já fez 4 posts sobre o modelo. Dar uma pausa ao Gemini e variar de ferramenta.",
+  "Análises de benchmarks e do hype do GPT-6.3 Astra (percentagens no Terminal-Bench, 'is it AGI?'). Há dezenas de vídeos em inglês em 48 h e o público dos PALOP não paga 4,40 $ por tarefa. Só vale a pena se houver um uso concreto e acessível.",
+  "Conteúdo sobre influenciadores e avatares de IA ('esta pessoa não existe'). Está saturado no Brasil (casos eleitorais como a 'Dona Maria') e choca com a queda de confiança nos influenciadores em Portugal.",
+  "Retrospetivas genéricas 'o ano da IA em 10 slides' feitas só com notícias americanas. Todos os perfis globais vão publicar o mesmo até 31/12. Se fizerem uma retrospetiva, que seja com ângulo PALOP ou baseada nas ideias de negócio da própria série."
+ ]
+}
