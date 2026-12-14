@@ -1,19 +1,17 @@
-# Aprendizagens (atualizado 07/12/2026)
+# Aprendizagens (atualizado 14/12/2026)
 
-Em 11 dias (26/11 a 07/12) a conta ficou estagnada e até desceu ligeiramente, de 4079 para 4076 seguidores, apesar de as publicações terem passado de 25 para 44. Nenhuma publicação com dados registou seguidores ganhos: nos Reels o campo está vazio e nas restantes é 0. O alcance teve o pico a 29 e 30/11 com dois Reels de IA prática (495 e 599 de alcance). Desde aí caiu: não há nenhum Reel depois de 02/12 e as stories baixaram de ~50 para ~15–20 de alcance. Há poucos dados (12 Reels e 6 posts de feed), por isso as conclusões são tendências e não certezas.
+A conta desceu de 4081 para 4069 seguidores entre 1 e 14/12 (-12, cerca de -1 por dia), mesmo com 18 publicações novas: o volume não está a trazer seguidores, e nenhuma publicação registou seguidores ganhos. O alcance é baixo. As stories normais chegam a 7–77 pessoas, os posts de FEED têm 0–5 gostos e o único Reel com visualizações medidas teve 544. Há poucos dados: só 2 Reels e 5 FEED, e o alcance dos FEED aparece sempre a 0 apesar de terem gostos, o que indica uma falha na recolha e não alcance real. As conclusões sobre esses formatos são, por isso, tentativas.
 
 ## Fazer mais
-- IA aplicada ao pequeno negócio ou ao utilizador é o tema que funciona. Os Reels 'Agentes de IA para pequena empresa' (495 de alcance, 44 gostos) e 'Criar uma app com IA sem saber programar' (599 de alcance, 35 gostos) tiveram 5 a 10 vezes mais alcance do que qualquer Reel de notícias.
-- Os Reels de notícias sobre empresas (Tesla 71, Google 67, Black Friday/Salesforce 51, SAP 33, Xpeng 25 de alcance) tiveram todos 0 gostos, 0 comentários e 0 partilhas. A conta não ganha nada com notícias genéricas de tecnologia.
-- Ganchos que prometem algo a quem vê funcionam melhor: 'sem saber programar? Já é possível' ou 'como uma pequena empresa pode trabalhar como uma grande'. Os que começam com o nome de uma empresa ou com um dado de notícia não funcionam.
-- Os Reels de IA prática têm muito mais alcance do que o feed. A mesma ideia 'criar uma app com IA' teve 599 de alcance em Reel e 133 em FEED. Mesmo assim, foi o melhor post de feed (10 gostos, 2 guardados), o que confirma que o tema vale nos dois formatos.
-- A série 'Ideia de negócio com IA #0X' dá partilhas: o #01 teve 4 partilhas, o máximo da conta. Mas o alcance desceu do #01 para o #02 (188 → 170) e os gostos de 18 para 8. Vale a pena continuar, com ganchos mais concretos.
-- Publicar Reels com regularidade parece segurar o alcance da conta. Nos dias com Reels fortes (29–30/11), as stories chegavam a 40–55 de alcance. Depois de 02/12, sem Reels, ficaram entre 7 e 28.
-- A hora não explica os resultados. Os dois melhores Reels saíram às 19:21 e às 07:08, e houve Reels fracos às 19:30 e às 08:28. Os dados não mostram uma melhor hora; o tema pesa muito mais.
-- Público: sobretudo do Brasil (1402) e de Portugal (438), entre os 25 e os 44 anos. O conteúdo de 'IA para ganhar dinheiro ou poupar tempo no teu negócio' encaixa neste perfil.
+- Os Reels são o único formato que sai da bolha. O Reel do robô (08/12) teve 544 visualizações, mais de 7 vezes a melhor story normal. O Reel 'The AI Apocalypse' (07/12) teve o melhor envolvimento do período: 12 gostos, 1 comentário e 1 guardado, contra 0–5 gostos em cada FEED. Vale a pena passar parte do volume de FEED para Reels.
+- Temas de IA com tom de impacto ou ficção (robô a fazer trabalhos manuais, IA 'dentro da cabeça') tiveram mais resposta do que temas utilitários para pequenos negócios (prompts, Google Maps, ferramentas grátis, turistas), que ficaram todos entre 0 e 5 gostos. São só 2 Reels contra 5 FEED, por isso convém testar mais antes de confirmar.
+- Os ganchos que funcionaram são perguntas ou provocações ('E se a IA…?', 'Diziam que… Este robô não leu essa parte'). Os ganchos em formato 'Tema: promessa' ('Prompts de IA para…', 'Negócio no Google Maps:') tiveram sempre um resultado fraco.
+- A primeira story do dia (~09:37) é a que tem mais alcance, normalmente 21–77, e o alcance cai em cada story seguinte até 7–13 às 22:00. A story das 22:00 rende cerca de um terço da da manhã. Concentrar o melhor conteúdo de story de manhã ou ao início da tarde.
+- As 3 stories que dispararam (303 a 08/12 às 12:49, 171 a 02/12 às 18:06, 158 a 11/12 às 12:38) foram publicadas fora das horas fixas do agendamento automático (09:3x, 13:1x, 15:2x, 18:1x, 22:00). Isto sugere que são stories pessoais ou manuais. Não há legenda para confirmar, mas vale a pena repetir o que foi publicado nesses momentos e confirmar o conteúdo.
+- O alcance das stories subiu em 07/12, no dia do Reel 'AI Apocalypse' (62–77 por story), e voltou a cerca de 20–30 nos dias seguintes. Publicar um Reel parece levantar temporariamente o alcance das stories.
+- O público é sobretudo brasileiro (BR 1404 contra PT 437) e tem 25–34 anos (1520). Ajustar exemplos, referências e horários ao Brasil (UTC-3) pode aumentar o alcance, já que os posts atuais falam sobretudo para Portugal e os PALOP.
 
 ## Evitar
-- Reels e posts de notícias sobre grandes empresas ou temas sem utilidade prática (Tesla, Xpeng, SAP, Avengers, Palmeiras, Black Friday): tiveram alcance entre 25 e 72 e zero interação.
-- Publicar 6 a 9 stories por dia: nenhuma trouxe seguidores e o alcance foi caindo ao longo dos dias, até ~10–20. Há duas exceções (171 e 135 de alcance); convém ver que conteúdo tinham. As stories da noite parecem as piores, mas isto não é conclusivo: foram medidas poucas horas depois de publicadas.
-- Passar dias sem Reels: depois de 02/12 só saíram stories e 2 posts de feed fracos (alcance 52 e 24), e o alcance geral caiu.
-- Tirar conclusões sobre conteúdo pessoal vs. automático: os dados não indicam que publicações são de cada tipo. É preciso marcar isso para se poder comparar.
+- Publicar 5–8 stories automáticas por dia: as das 18h e 22h chegam a 7–20 pessoas e os seguidores continuaram a descer. O volume não compensa.
+- Posts de FEED do tipo 'guia ou lista de IA para pequenos negócios' com gancho 'Tema: promessa'. Tiveram 0–5 gostos, 0 partilhas e 0 seguidores em 5 tentativas.
+- Tirar conclusões do alcance dos FEED ou das visualizações do Reel de 07/12: aparecem a 0 apesar de terem gostos. É preciso corrigir a recolha dessas métricas antes de comparar formatos com rigor.
