@@ -140,15 +140,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/Dg5cPhJhsTn/",
    "data": "2026-12-13T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 13,
    "heroi": "Nelson Mandela",
    "fila": "Nelson Mandela",
-   "pasta": "media/ep13-nelson-mandela"
-  },
+   "pasta": "media/ep13-nelson-mandela",
+   "youtube": "https://youtube.com/shorts/5hOZI3twGUE",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/Dg8A7YNS8sy/",
+   "data": "2026-12-14T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 14,
    "heroi": "Titina Silá",
