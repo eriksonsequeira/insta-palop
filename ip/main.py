@@ -289,6 +289,9 @@ def main(argv: list[str]) -> None:
     elif cmd == "learn":
         from . import learn
         learn.run()
+    elif cmd == "radar":
+        from . import tendencias
+        tendencias.run()
     elif cmd == "stats":
         from . import stats
         stats.collect()

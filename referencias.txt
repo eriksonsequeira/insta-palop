@@ -1,0 +1,2 @@
+# Perfis do nicho que o radar diário acompanha (um por linha). Acrescenta ou apaga à vontade.
+# O radar também procura outros por conta própria.

@@ -369,6 +369,14 @@ def choose_prox(stories: list[dict]) -> str:
                               pesos=Counter(PROX_CICLO), proibidos={"dica"} if dica_hoje else None)
 
 
+def _radar() -> str:
+    try:
+        from . import tendencias
+        return tendencias.for_prompt()
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def write_pill(tipo: str, pilar: str, history: list[dict], hint: str = "", avoid: str = "") -> StoryPill:
     from . import convite
     nomes = {"ia": "Inteligência Artificial", "tecnologia": "Tecnologia", "negocios": "Negócios"}
@@ -380,7 +388,7 @@ def write_pill(tipo: str, pilar: str, history: list[dict], hint: str = "", avoid
         "Texto curtíssimo e claro, PT-PT. Não repitas estes temas já usados:\n"
         f"{temas}\n\n" + (f"Indicação extra: {hint}\n\n" if hint else "")
         + f'Usa tipo = "{tipo}". Nada de legendas nem hashtags.\n\n'
-        + convite.RULES.replace("Máx. 120 caracteres", "Máx. 90 caracteres") + avoid
+        + convite.RULES.replace("Máx. 120 caracteres", "Máx. 90 caracteres") + avoid + _radar()
     )
     if os.environ.get("CLAUDE_CODE_OAUTH_TOKEN") or os.environ.get("USE_CLAUDE_CLI") == "1":
         try:

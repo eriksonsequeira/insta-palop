@@ -184,6 +184,7 @@ def write(hint: str = "", formato: str = "") -> Carousel2:
               "de TODOS os já publicados abaixo. Não comeces a capa com um número se as últimas capas começaram assim. "
               + (f"Não uses como tema principal: {', '.join(marcas)}.\n" if marcas else "\n")
               + f"JÁ PUBLICADOS (não repitas temas, ferramentas, prompts nem capas):\n{history() or '-'}"
+              + brain._radar()
               + (f"\n\nIndicação: {hint}" if hint else ""))
     fix = ""
     for _ in range(3):

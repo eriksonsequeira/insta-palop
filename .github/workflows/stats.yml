@@ -13,7 +13,7 @@ permissions:
 jobs:
   stats:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
@@ -25,14 +25,20 @@ jobs:
       - env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: python -m ip.main stats
+      - name: Radar diário do nicho (tendências e o que os outros publicam)
+        continue-on-error: true
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          timeout 25m python -m ip.main radar
       - name: Aprendizagens semanais (segundas) ou a pedido
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
           [ "$(TZ=Europe/Lisbon date +%u)" = 1 ] || { echo "aprendizagens só às segundas"; exit 0; }
-          npm install -g @anthropic-ai/claude-code
           python -m ip.main learn
       - run: |
           git config user.name "insta-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stats.json; [ -f aprendizagens.md ] && git add aprendizagens.md; git commit -m "estatísticas $(date -u +%F)" && bash scripts/push.sh || true
+          git add stats.json; [ -f aprendizagens.md ] && git add aprendizagens.md; git add tendencias.md tendencias.json 2>/dev/null; git commit -m "estatísticas $(date -u +%F)" && bash scripts/push.sh || true
