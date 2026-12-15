@@ -1,0 +1,81 @@
+{
+ "heroi": "Kwame Nkrumah",
+ "datas": "1909 – 1972",
+ "paises": "Gana",
+ "personagem": "Black African Ghanaian man in his late 40s, dark brown skin, short cropped black hair with a slightly receding hairline, high forehead, clean-shaven, strong jaw, warm confident smile and determined eyes, wearing a colourful hand-woven kente cloth (gold, green and red patterns) draped toga-style over his left shoulder over a white shirt, 1950s West Africa",
+ "titulo_ecra": "ELEITO DENTRO DA PRISÃO",
+ "cenas": [
+  {
+   "texto": "Venceu as eleições do seu país fechado numa prisão. E saiu para o libertar.",
+   "ano": null,
+   "prompt": "Dramatic close-up portrait of HERO standing tall and dignified, looking upward with a determined expression, a beam of golden morning light falling on his face through a high small window of a simple colonial-era stone room, the light symbolising hope, empty space in the lower third"
+  },
+  {
+   "texto": "Chamava-se Kwame Nkrumah. Nasceu em 1909, em Nkroful, na Costa do Ouro, o atual Gana.",
+   "ano": "1909",
+   "prompt": "Small village of Nkroful in the Gold Coast in the early 1900s, mud-walled houses with thatched roofs among lush green palm trees, a Black African mother with dark brown skin in a colourful wrapper cloth holding a newborn baby, warm sunrise light, empty space in the lower third"
+  },
+  {
+   "texto": "Foi professor. Depois estudou mais de dez anos nos Estados Unidos e em Londres, a sonhar com uma África livre.",
+   "ano": null,
+   "prompt": "Young HERO in his late twenties wearing a 1930s suit and tie instead of kente, standing on the deck of an ocean liner looking out at the horizon with hope, seagulls and a distant city skyline, empty space in the lower third"
+  },
+  {
+   "texto": "Em 1949, fundou o seu próprio partido. A mensagem era simples: autogoverno, já.",
+   "ano": "1949",
+   "prompt": "HERO speaking passionately from a wooden platform to a huge enthusiastic crowd of Black African men and women with dark brown skin in colourful 1940s Ghanaian clothing, raising their hands in celebration, palm trees and Accra buildings behind, no banners with text, empty space in the lower third"
+  },
+  {
+   "texto": "Em 1950, lançou uma grande campanha de greves e boicotes. Os britânicos prenderam-no.",
+   "ano": "1950",
+   "prompt": "HERO standing calm and dignified, head held high, in a 1950s colonial courtyard as two British colonial officers in khaki uniforms stand beside him, no weapons visible, a crowd of Black African supporters with dark brown skin watching respectfully in the background, empty space in the lower third"
+  },
+  {
+   "texto": "Em 1951, ainda preso, foi eleito. Saiu da cela diretamente para o governo.",
+   "ano": "1951",
+   "prompt": "HERO walking out through an open prison gate into bright sunlight, smiling, greeted by a joyful cheering crowd of Black African people with dark brown skin in colourful clothing waving white handkerchiefs and palm branches, empty space in the lower third"
+  },
+  {
+   "texto": "A 6 de março de 1957, à meia-noite, proclamou: o Gana é livre para sempre!",
+   "ano": "1957",
+   "prompt": "Night scene at a large open-air stadium in Accra, HERO on a stage under bright lights raising his arm in triumph, fireworks bursting in the night sky, a massive jubilant crowd of Black African people with dark brown skin celebrating, no flags, empty space in the lower third"
+  },
+  {
+   "texto": "Mas sonhava maior: uma África unida. Ajudou a fundar a Organização de Unidade Africana, em 1963.",
+   "ano": "1963",
+   "prompt": "HERO in a dark suit seated at a long conference table in a grand modern 1960s hall in Addis Ababa, alongside other African leaders, Black African men with dark brown skin in suits and traditional robes, shaking hands in unity, no flags or name plates, empty space in the lower third"
+  },
+  {
+   "texto": "O seu exemplo acendeu um continente. Nos anos seguintes, dezenas de países africanos conquistaram a liberdade.",
+   "ano": null,
+   "prompt": "Epic sunrise over the African continent seen from a hilltop, HERO standing in silhouette in his kente cloth looking at the horizon, golden light spreading across savannas, rivers and cities below, birds flying, no maps or text, empty space in the lower third"
+  },
+  {
+   "texto": "Kwame Nkrumah. Herói de África.",
+   "ano": null,
+   "prompt": "Heroic portrait of HERO in his kente cloth, smiling proudly with arms crossed, standing in front of a monumental modern 1960s building with a black star motif carved in stone behind him, golden hour light, empty space in the lower third"
+  }
+ ],
+ "legenda": "Foi eleito quando ainda estava na prisão. E saiu dela para libertar o seu país. 🇬🇭\nKwame Nkrumah nasceu em 1909, em Nkroful, na então Costa do Ouro. Professor, estudou nos EUA e em Londres e voltou com um sonho: autogoverno, já.\nOs britânicos prenderam-no em 1950, mas o povo elegeu-o em 1951. A 6 de março de 1957 proclamou o Gana livre para sempre, e em 1963 ajudou a fundar a Organização de Unidade Africana.\nAchas que o sonho de Nkrumah, uma África unida, ainda é possível? Diz-nos nos comentários 👇\nSegue @herois_africanos para conheceres mais heróis da nossa história.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "KwameNkrumah",
+  "Gana",
+  "HistoriaAfricana",
+  "PanAfricanismo",
+  "Independencia",
+  "PALOP",
+  "OrgulhoAfricano"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Kwame_Nkrumah",
+  "https://knmp.gov.gh/new/biography-of-osagyefo-dr-kwame-nkrumah/",
+  "https://libguides.nypl.org/kwamenkrumah/biography",
+  "https://ebsco.com/research-starters/history/kwame-nkrumah",
+  "https://www.encyclopedia.com/topic/Kwame_Nkrumah.aspx"
+ ],
+ "numero": 19,
+ "fila": "Kwame Nkrumah",
+ "proximo": "A GUERRILHEIRA DE MOÇAMBIQUE|que morreu aos 25 anos e é lembrada a 7 de abril",
+ "thumb_ms": 111900
+}
