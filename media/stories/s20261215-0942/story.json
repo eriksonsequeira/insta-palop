@@ -1,0 +1,16 @@
+{
+  "tipo": "curiosidade",
+  "pilar": "ia",
+  "tema": "Mito da garrafa de água: quanta água gasta uma pergunta ao ChatGPT (relatório OpenAI 9/12/2026)",
+  "titulo": "Uma pergunta ao ChatGPT gasta uma garrafa de água? Não.",
+  "texto": "Segundo a própria OpenAI (9/12), a pergunta típica gasta 0,002 mL de água no centro de dados. A média sobe para cerca de 1 mL. Muito longe da garrafa do mito.",
+  "destaque": "0,002 mL",
+  "fonte_nome": "OpenAI (via AI Weekly e AlphaSignal)",
+  "convite_seguir": "0,002 mL por pergunta. Seguir @erikson_sequeira gasta ainda menos: um toque.",
+  "fontes": [
+    "https://alphasignal.ai/news/openai-reveals-how-much-water-and-power-chatgpt-really-burns",
+    "https://aiweekly.co/alerts/openai-publishes-per-query-water-and-power-use-for-chatgpt",
+    "https://letsdatascience.com/news/openai-publishes-per-query-chatgpt-and-codex-energy-and-wate-24687bf9"
+  ],
+  "modo": "info"
+}

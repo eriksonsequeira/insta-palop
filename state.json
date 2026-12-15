@@ -840,10 +840,18 @@
       "pilar": "ia",
       "tema": "Opinião: os negócios pequenos perdem clientes sem saber, por não responderem às mensagens ou não estarem online (ligação às ideias #01 e #02)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261215-0942",
+      "created": "2026-12-15T09:42+00:00",
+      "tipo": "curiosidade",
+      "modo": "info",
+      "pilar": "ia",
+      "tema": "Mito da garrafa de água: quanta água gasta uma pergunta ao ChatGPT (relatório OpenAI 9/12/2026)",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Instrução personalizada para ti: segue @erikson_sequeira e não percas a próxima.",
     "A IA vigia os preços. Tu só vigias o feed: segue @erikson_sequeira.",
     "Este Story não está em loop. As dicas estão: segue @erikson_sequeira.",
     "Em mais de 70 línguas, «seguir» leva sempre ao mesmo sítio: @erikson_sequeira.",
@@ -882,6 +890,7 @@
     "O Google deixa de aprender contigo. Tu continuas a aprender aqui: segue @erikson_sequeira.",
     "A palavra secreta fica em família. Esta não: Seguir @erikson_sequeira.",
     "Preço do voo a descer, seguidores a subir: embarca em @erikson_sequeira.",
-    "O voo Luanda–Praia sai 2x por semana. As ideias saem daqui: segue @erikson_sequeira."
+    "O voo Luanda–Praia sai 2x por semana. As ideias saem daqui: segue @erikson_sequeira.",
+    "0,002 mL por pergunta. Seguir @erikson_sequeira gasta ainda menos: um toque."
   ]
 }
