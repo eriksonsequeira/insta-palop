@@ -151,15 +151,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/Dg8A7YNS8sy/",
    "data": "2026-12-14T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 14,
    "heroi": "Titina Silá",
    "fila": "Titina Silá",
-   "pasta": "media/ep14-titina-sila"
-  },
+   "pasta": "media/ep14-titina-sila",
+   "youtube": "https://youtube.com/shorts/8TQCZRc1Zlw",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/Dg-lNfxBIzM/",
+   "data": "2026-12-15T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 15,
    "heroi": "Sundiata Keita",
