@@ -885,6 +885,15 @@
       "pilar": "ia",
       "tema": "Usar o SynthID Detector da Google (synthid.com), que desde 10/12/2026 também lê as credenciais C2PA, para ver se uma imagem, vídeo ou áudio foi feito com IA",
       "status": "publicado"
+    },
+    {
+      "id": "s20261215-2203",
+      "created": "2026-12-15T22:04+00:00",
+      "tipo": "lembrete",
+      "modo": "prox",
+      "pilar": "ia",
+      "tema": "Lembrete do vídeo da ideia de negócio #01: assistentes de IA para restaurantes",
+      "status": "rascunho"
     }
   ],
   "convites": [
