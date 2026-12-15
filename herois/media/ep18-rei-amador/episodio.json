@@ -1,0 +1,75 @@
+{
+ "heroi": "Rei Amador",
+ "datas": "? – 1595",
+ "paises": "São Tomé e Príncipe",
+ "personagem": "Black African man in his early thirties, dark brown skin, strong athletic build, short tightly cropped black hair, short trimmed beard, intense determined eyes, high cheekbones; wears a simple late-16th-century off-white rough cotton tunic and loose trousers, a wide deep-red cloth sash tied at the waist as a sign of leadership, a red cloth band around his head, a cord necklace with a small carved wooden pendant, barefoot or simple leather sandals",
+ "titulo_ecra": "ESCRAVIZADO. PROCLAMOU-SE REI.",
+ "cenas": [
+  {
+   "texto": "Era escravizado. Proclamou-se rei e fez tremer o império português.",
+   "ano": null,
+   "prompt": "HERO standing tall and proud on a volcanic rock outcrop above a lush tropical rainforest at golden sunrise, chin raised, red sash and head band flowing in the wind, misty green mountain peaks and the ocean behind him, heroic low-angle shot, empty sky and soft foreground in the lower third"
+  },
+  {
+   "texto": "Chamava-se Amador. Viveu em São Tomé, no século dezasseis, escravizado nas plantações de açúcar.",
+   "ano": null,
+   "prompt": "Wide view of a 16th-century tropical island with dense green volcanic mountains, a tall needle-shaped rock peak in the distance, sugarcane fields on the slopes, a small colonial stone town by the bay with sailing ships, HERO seen from behind on a hill looking at the landscape, calm morning light"
+  },
+  {
+   "texto": "A ilha era uma das grandes produtoras de açúcar do Atlântico. O trabalho era duro. A liberdade, um sonho.",
+   "ano": null,
+   "prompt": "16th-century sugar plantation on a tropical island, tall green sugarcane fields and a wooden water-powered sugar mill with a big wheel, fully clothed Black African workers with dark brown skin in simple cotton garments carrying bundles of cane, HERO pausing in the field and looking up toward the free green mountains with longing, warm hazy light"
+  },
+  {
+   "texto": "A 9 de julho de 1595, Amador ergueu-se. Milhares juntaram-se a ele.",
+   "ano": "1595",
+   "prompt": "Night in a tropical forest clearing lit by torches, HERO standing on a fallen tree trunk raising one fist to the sky, a large crowd of fully clothed Black African men and women with dark brown skin in simple cotton clothes raising their arms in support, determined faces, glowing orange light and dark green jungle"
+  },
+  {
+   "texto": "Proclamou-se rei de São Tomé e organizou cerca de cinco mil homens em quatro exércitos.",
+   "ano": null,
+   "prompt": "HERO standing with dignity in front of a gathering, wearing a simple crown woven from palm leaves, red sash across his chest, four groups of Black African fighters with dark brown skin in cotton tunics standing in orderly lines holding long wooden staffs upright, misty volcanic mountains behind, majestic atmosphere"
+  },
+  {
+   "texto": "Dezenas de engenhos de açúcar arderam. Durante semanas, os senhores do açúcar tremeram.",
+   "ano": null,
+   "prompt": "Distant view at dusk of several wooden sugar mills on green hillsides glowing with orange fire and rising smoke, no people in danger, HERO in the foreground on a ridge seen in silhouette watching calmly, dramatic purple and orange sky"
+  },
+  {
+   "texto": "Avançaram sobre a cidade, mas tinham poucos meios. Traído por um confidente, foi preso e morto em agosto de 1595.",
+   "ano": "1595",
+   "prompt": "HERO standing alone with head held high and a calm firm gaze on a beach at sunset, the walls of a small 16th-century colonial stone fort in the distance, long shadows, a single shadowy figure walking away in the background suggesting betrayal, melancholic but dignified mood"
+  },
+  {
+   "texto": "A sua revolta foi uma das maiores do seu tempo. Hoje, o país celebra-o a 4 de janeiro, e o seu rosto imaginado esteve nas notas de dobra.",
+   "ano": null,
+   "prompt": "Modern-day São Tomé town square on a sunny day, a bronze statue of HERO on a stone pedestal, joyful Black African families and children with dark brown skin in colorful modern clothes gathered around celebrating, palm trees and colorful colonial-style houses, festive atmosphere"
+  },
+  {
+   "texto": "Rei Amador. Herói de África.",
+   "ano": null,
+   "prompt": "Epic portrait of HERO wearing a woven palm-leaf crown, standing on a mountain ridge above the green island of São Tomé at golden hour, the sea shining behind him, proud serene expression, wind in his red sash, open sky in the lower third"
+  }
+ ],
+ "legenda": "Era escravizado. Proclamou-se rei. 👑\nEm 1595, Amador liderou cerca de 5 mil pessoas escravizadas contra os senhores do açúcar em São Tomé.\nDezenas de engenhos arderam e a revolta abalou o domínio português na ilha. Foi traído e morto, mas nunca esquecido.\nHoje, São Tomé e Príncipe celebra-o todos os anos a 4 de janeiro.\nJá conhecias a história do Rei Amador? Conta-nos nos comentários! 👇\nSegue @herois_africanos para mais heróis da nossa história. 🌍",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "ReiAmador",
+  "SaoTomeEPrincipe",
+  "HistoriaAfricana",
+  "PALOP",
+  "OrgulhoAfricano",
+  "STP"
+ ],
+ "fontes": [
+  "https://enslaved.org/fullStory/16-23-106182/",
+  "https://en.wikipedia.org/wiki/Amador%27s_revolt",
+  "https://en.wikipedia.org/wiki/Rei_Amador",
+  "https://www.infoescola.com/biografias/rei-amador",
+  "https://periodicos.ufpe.br/revistas/realis/article/view/8764"
+ ],
+ "numero": 18,
+ "fila": "Rei Amador",
+ "proximo": "O PAI DA INDEPENDÊNCIA DO GANA|que passou da prisão a chefe do governo",
+ "thumb_ms": 89600
+}
