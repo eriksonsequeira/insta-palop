@@ -1,0 +1,17 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Usar o SynthID Detector da Google (synthid.com), que desde 10/12/2026 também lê as credenciais C2PA, para ver se uma imagem, vídeo ou áudio foi feito com IA",
+  "titulo": "Foto ou áudio suspeito? Verifica se foi feito por IA",
+  "texto": "Carrega o ficheiro em synthid.com. O detetor da Google procura a marca de água SynthID e, desde 10/12, as Content Credentials (C2PA). Se não encontrar nada, isso não prova que é real.",
+  "destaque": "synthid.com",
+  "fonte_nome": "Google",
+  "convite_seguir": "Aqui não há marca de água escondida, só dicas verificadas: segue @erikson_sequeira.",
+  "fontes": [
+    "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "https://www.androidheadlines.com/2026/12/google-synthid-detector-c2pa-content-credentials.html",
+    "https://cryptobriefing.com/google-synthid-detector-globally-available/",
+    "https://petapixel.com/2026/10/08/googles-synthid-ai-detector-is-now-freely-available-to-everyone/"
+  ],
+  "modo": "info"
+}

@@ -876,10 +876,18 @@
       "pilar": "ia",
       "tema": "Bastidores: porque cada ideia de negócio com IA (#01 e #02) inclui sempre a parte «como ganhas dinheiro»",
       "status": "publicado"
+    },
+    {
+      "id": "s20261215-1811",
+      "created": "2026-12-15T18:11+00:00",
+      "tipo": "dica",
+      "modo": "info",
+      "pilar": "ia",
+      "tema": "Usar o SynthID Detector da Google (synthid.com), que desde 10/12/2026 também lê as credenciais C2PA, para ver se uma imagem, vídeo ou áudio foi feito com IA",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Este Story não está em loop. As dicas estão: segue @erikson_sequeira.",
     "Em mais de 70 línguas, «seguir» leva sempre ao mesmo sítio: @erikson_sequeira.",
     "O Dots trabalha entre conversas. Nós trabalhamos entre posts: segue @erikson_sequeira.",
     "Olha para o pulso: está na hora de seguir @erikson_sequeira.",
@@ -918,6 +926,7 @@
     "Preço do voo a descer, seguidores a subir: embarca em @erikson_sequeira.",
     "O voo Luanda–Praia sai 2x por semana. As ideias saem daqui: segue @erikson_sequeira.",
     "0,002 mL por pergunta. Seguir @erikson_sequeira gasta ainda menos: um toque.",
-    "As apps da Meta caíram. Esta página continua de pé: segue @erikson_sequeira."
+    "As apps da Meta caíram. Esta página continua de pé: segue @erikson_sequeira.",
+    "Aqui não há marca de água escondida, só dicas verificadas: segue @erikson_sequeira."
   ]
 }
