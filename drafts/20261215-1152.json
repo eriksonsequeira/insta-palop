@@ -1,0 +1,140 @@
+{
+  "id": "20261215-1152",
+  "pilar": "tecnologia",
+  "formato": "v2-curiosidades",
+  "design": {
+    "paleta": "papel-verde",
+    "capa": "numero",
+    "layout": "c",
+    "fonte": "sora"
+  },
+  "tema": "Histórias improváveis por trás de tecnologias que usas todos os dias: o primeiro SMS, a primeira webcam, o nome Bluetooth, o Wi-Fi nascido da astronomia, os primeiros emoji e o primeiro vídeo do YouTube",
+  "legenda": "Curiosidades de tecnologia: o primeiro SMS da história dizia só «Merry Christmas».\n\nFoi enviado a 3 de dezembro de 1992, de um computador para um telemóvel. E quem o recebeu nem podia responder, porque os telemóveis da altura ainda não enviavam mensagens.\n\nRepara no padrão destas histórias. A primeira webcam nasceu porque uns investigadores estavam fartos de ir à máquina de café e encontrá-la vazia. O Bluetooth ia ter outro nome, mas o provisório ficou. O Wi-Fi saiu de uma investigação sobre buracos negros que não encontrou buracos negros nenhuns.\n\nQuase nenhuma destas tecnologias começou com um grande plano. Começou com um problema pequeno e com alguém que o tentou resolver.\n\nE nos PALOP? Muita gente saltou direto para o telemóvel, sem passar pelo computador. O SMS de 1992 ainda hoje chega com códigos de confirmação e alertas de pagamento. O Wi-Fi e o Bluetooth estão no telemóvel com que vendes, estudas ou falas com a família na diáspora. Usamos todos os dias inovações que nasceram em laboratórios dos EUA, da Europa, do Japão e da Austrália. A pergunta é: que problema pequeno à tua volta pode dar origem à próxima?\n\nComo empreendedor cabo-verdiano, vejo que a tecnologia não pede perfeição para começar. O primeiro vídeo do YouTube tem uns segundos e nenhuma edição.\n\nQual destas origens te surpreendeu mais? Comenta ORIGEM e diz-me qual.\nGuarda este post para contares a próxima curiosidade de tecnologia a alguém.\n\nFonte: Vodafone, Universidade de Cambridge, Bluetooth SIG, ITU, MoMA",
+  "hashtags": [
+    "curiosidadesdetecnologia",
+    "historiadatecnologia",
+    "sabiasque",
+    "inovacaotecnologica",
+    "wifi"
+  ],
+  "fontes": [
+    "https://www.vodafone.com/news/technology/25-anniversary-text-message",
+    "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
+    "https://en.wikipedia.org/wiki/Neil_Papworth",
+    "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html",
+    "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot",
+    "https://www.bluetooth.com/about-us/bluetooth-origin/",
+    "https://www.mentalfloss.com/article/91462/bluetooth-name-has-its-roots-viking-history",
+    "https://www.itu.int/hub/?p=68788",
+    "https://www.csiro.au/en/research/technology-space/it/wlan",
+    "https://www.moma.org/collection/works/196070",
+    "https://stories.moma.org/the-original-emoji-set-has-been-added-to-the-museum-of-modern-arts-collection-c6060e141f61",
+    "https://en.wikipedia.org/wiki/Me_at_the_zoo",
+    "https://time.com/72892/the-first-youtube-video-was-uploaded-9-years-ago-today"
+  ],
+  "alt_text": "Curiosidades de tecnologia: origens que não imaginas — Do SMS ao Wi-Fi: as histórias por trás do que usas todos os dias",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg",
+    "08.jpg"
+  ],
+  "v2": {
+    "formato": "curiosidades",
+    "tema": "Histórias improváveis por trás de tecnologias que usas todos os dias: o primeiro SMS, a primeira webcam, o nome Bluetooth, o Wi-Fi nascido da astronomia, os primeiros emoji e o primeiro vídeo do YouTube",
+    "capa_titulo": "Curiosidades de tecnologia: origens que não imaginas",
+    "capa_sub": "Do SMS ao Wi-Fi: as histórias por trás do que usas todos os dias",
+    "slides": [
+      {
+        "tipo": "dado",
+        "titulo": "Primeiro SMS: «Merry Christmas»",
+        "texto": "A 3 de dezembro de 1992, o engenheiro Neil Papworth, de 22 anos, enviou-o de um computador para um telemóvel da Vodafone, no Reino Unido. Quem o recebeu não podia responder.",
+        "extra": "1992",
+        "url": "",
+        "chip": "",
+        "resultado": "Vodafone / History.com",
+        "icone": "✉️"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "A 1.ª webcam vigiava uma cafeteira",
+        "texto": "Em 1991, investigadores da Universidade de Cambridge apontaram uma câmara à máquina de café do corredor para não irem lá em vão. Em 1993, a imagem passou para a web.",
+        "extra": "",
+        "url": "",
+        "chip": "",
+        "resultado": "Grandes inovações nascem de problemas pequenos",
+        "icone": "☕"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Bluetooth é o nome de um rei viking",
+        "texto": "Em 1996, Jim Kardach (Intel) propôs «Bluetooth» como nome provisório, em honra do rei Harald, que uniu a Dinamarca e a Noruega. O logótipo são as iniciais em runas.",
+        "extra": "",
+        "url": "",
+        "chip": "",
+        "resultado": "Um nome provisório pode tornar-se marca mundial",
+        "icone": "🛡️"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "O Wi-Fi nasceu a caçar buracos negros",
+        "texto": "No CSIRO (Austrália), John O'Sullivan criou ferramentas para limpar sinais fracos do espaço. Os buracos negros não apareceram, mas a técnica resolveu os ecos do Wi-Fi.",
+        "extra": "",
+        "url": "",
+        "chip": "",
+        "resultado": "A ciência de base dá frutos inesperados",
+        "icone": "📡"
+      },
+      {
+        "tipo": "dado",
+        "titulo": "Os primeiros emoji estão no MoMA",
+        "texto": "Em 1999, a japonesa NTT DOCOMO lançou 176 emoji de Shigetaka Kurita, desenhados em grelhas minúsculas de píxeis. Hoje estão na coleção do MoMA, em Nova Iorque.",
+        "extra": "176",
+        "url": "",
+        "chip": "",
+        "resultado": "MoMA",
+        "icone": "😀"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "1.º vídeo do YouTube: elefantes no zoo",
+        "texto": "A 23 de abril de 2005, o cofundador Jawed Karim publicou «Me at the zoo»: uns segundos dele diante dos elefantes do zoo de San Diego. Sem edição. Ainda está online.",
+        "extra": "",
+        "url": "",
+        "chip": "",
+        "resultado": "Começar imperfeito vale mais do que não começar",
+        "icone": "🐘"
+      }
+    ],
+    "cta_titulo": "Guarda e partilha com quem adora tecnologia",
+    "cta_comentario": "ORIGEM",
+    "legenda": "Curiosidades de tecnologia: o primeiro SMS da história dizia só «Merry Christmas».\n\nFoi enviado a 3 de dezembro de 1992, de um computador para um telemóvel. E quem o recebeu nem podia responder, porque os telemóveis da altura ainda não enviavam mensagens.\n\nRepara no padrão destas histórias. A primeira webcam nasceu porque uns investigadores estavam fartos de ir à máquina de café e encontrá-la vazia. O Bluetooth ia ter outro nome, mas o provisório ficou. O Wi-Fi saiu de uma investigação sobre buracos negros que não encontrou buracos negros nenhuns.\n\nQuase nenhuma destas tecnologias começou com um grande plano. Começou com um problema pequeno e com alguém que o tentou resolver.\n\nE nos PALOP? Muita gente saltou direto para o telemóvel, sem passar pelo computador. O SMS de 1992 ainda hoje chega com códigos de confirmação e alertas de pagamento. O Wi-Fi e o Bluetooth estão no telemóvel com que vendes, estudas ou falas com a família na diáspora. Usamos todos os dias inovações que nasceram em laboratórios dos EUA, da Europa, do Japão e da Austrália. A pergunta é: que problema pequeno à tua volta pode dar origem à próxima?\n\nComo empreendedor cabo-verdiano, vejo que a tecnologia não pede perfeição para começar. O primeiro vídeo do YouTube tem uns segundos e nenhuma edição.\n\nQual destas origens te surpreendeu mais? Comenta ORIGEM e diz-me qual.\nGuarda este post para contares a próxima curiosidade de tecnologia a alguém.\n\nFonte: Vodafone, Universidade de Cambridge, Bluetooth SIG, ITU, MoMA",
+    "hashtags": [
+      "curiosidadesdetecnologia",
+      "historiadatecnologia",
+      "sabiasque",
+      "inovacaotecnologica",
+      "wifi"
+    ],
+    "fontes": [
+      "https://www.vodafone.com/news/technology/25-anniversary-text-message",
+      "https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent",
+      "https://en.wikipedia.org/wiki/Neil_Papworth",
+      "https://www.cl.cam.ac.uk/coffee/qsf/timeline.html",
+      "https://en.wikipedia.org/wiki/Trojan_Room_coffee_pot",
+      "https://www.bluetooth.com/about-us/bluetooth-origin/",
+      "https://www.mentalfloss.com/article/91462/bluetooth-name-has-its-roots-viking-history",
+      "https://www.itu.int/hub/?p=68788",
+      "https://www.csiro.au/en/research/technology-space/it/wlan",
+      "https://www.moma.org/collection/works/196070",
+      "https://stories.moma.org/the-original-emoji-set-has-been-added-to-the-museum-of-modern-arts-collection-c6060e141f61",
+      "https://en.wikipedia.org/wiki/Me_at_the_zoo",
+      "https://time.com/72892/the-first-youtube-video-was-uploaded-9-years-ago-today"
+    ],
+    "pilar": "tecnologia"
+  }
+}
