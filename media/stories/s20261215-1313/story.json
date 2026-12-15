@@ -1,0 +1,16 @@
+{
+  "tipo": "noticia",
+  "pilar": "tecnologia",
+  "tema": "Falha global da Meta a 14/12/2026 deitou abaixo Instagram, WhatsApp e Facebook e a lição do plano B para quem vende",
+  "titulo": "Instagram, WhatsApp e Facebook foram abaixo esta segunda-feira",
+  "texto": "A Meta fala de uma falha num sistema interno, não de um ataque. Só o Instagram teve +30 mil alertas no Downdetector. Vendes só por uma app? Tem um plano B.",
+  "destaque": "+30 mil",
+  "fonte_nome": "Al Jazeera",
+  "convite_seguir": "As apps da Meta caíram. Esta página continua de pé: segue @erikson_sequeira.",
+  "fontes": [
+    "https://www.aljazeera.com/economy/2026/12/14/instagram-facebook-whatsapp-restored-after-a-widespread-outage-hit-users",
+    "https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage",
+    "https://cybersecuritynews.com/meta-outage/"
+  ],
+  "modo": "info"
+}
