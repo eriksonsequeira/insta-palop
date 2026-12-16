@@ -930,6 +930,15 @@
       "pilar": "tecnologia",
       "tema": "Yogurt: app grátis e open source que grava, transcreve e resume reuniões no próprio computador, sem bot",
       "status": "publicado"
+    },
+    {
+      "id": "s20261216-2208",
+      "created": "2026-12-16T22:08+00:00",
+      "tipo": "bastidores",
+      "modo": "prox",
+      "pilar": "ia",
+      "tema": "Bastidores: porque as ideias de negócio com IA #01 e #02 começam pelos negócios do bairro",
+      "status": "rascunho"
     }
   ],
   "convites": [
