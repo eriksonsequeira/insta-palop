@@ -40,20 +40,6 @@
    "substitui": "reel_manha"
   }
  ],
- "2026-12-08": [
-  "estatisticas",
-  "story_manha_info",
-  "carrossel",
-  "herois_refazer",
-  "story_almoco_info",
-  "story_tarde",
-  "herois_madrugada",
-  "herois_manha",
-  "herois",
-  "story_fim_tarde_info",
-  "herois_criar",
-  "story_noite"
- ],
  "2026-12-09": [
   "herois_madrugada",
   "estatisticas",
@@ -149,5 +135,6 @@
   "story_fim_tarde_info",
   "herois_criar",
   "story_noite"
- ]
+ ],
+ "2026-12-16": []
 }
