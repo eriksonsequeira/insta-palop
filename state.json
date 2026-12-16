@@ -903,10 +903,18 @@
       "pilar": "tecnologia",
       "tema": "O primeiro «bug» informático registado foi uma traça presa no Harvard Mark II (1947)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261216-1317",
+      "created": "2026-12-16T13:18+00:00",
+      "tipo": "ideia",
+      "modo": "info",
+      "pilar": "negocios",
+      "tema": "Ideia de negócio: assinatura de resumos com IA das novas leis (I Série do Diário da República de Angola, agora grátis) para pequenas empresas",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "O Dots trabalha entre conversas. Nós trabalhamos entre posts: segue @erikson_sequeira.",
     "Olha para o pulso: está na hora de seguir @erikson_sequeira.",
     "Escreve / para chamar uma skill. Para chamar mais dicas, basta seguir @erikson_sequeira.",
     "Até 10 tarefas agendadas grátis. A 11.ª é fácil: seguir @erikson_sequeira.",
@@ -945,6 +953,7 @@
     "0,002 mL por pergunta. Seguir @erikson_sequeira gasta ainda menos: um toque.",
     "As apps da Meta caíram. Esta página continua de pé: segue @erikson_sequeira.",
     "Aqui não há marca de água escondida, só dicas verificadas: segue @erikson_sequeira.",
-    "Apanhaste o bichinho da tecnologia? Segue @erikson_sequeira, sem debug."
+    "Apanhaste o bichinho da tecnologia? Segue @erikson_sequeira, sem debug.",
+    "Leis resumidas aí, ideias resumidas aqui: segue @erikson_sequeira."
   ]
 }
