@@ -1,75 +1,75 @@
 {
- "data": "2026-12-15T05:11+00:00",
+ "data": "2026-12-16T05:27+00:00",
  "temas_em_alta": [
   {
-   "tema": "OpenAI lança o GPT-6.3 Astra no ChatGPT, no Codex e na API",
-   "porque": "Começou a chegar a 11/12/2026. Tem um modo persistente que trabalha numa tarefa até 24 h, cerca de 3x mais utilização do que o 6.2 nos planos pagos e custa 8 $/40 $ por milhão de tokens. No mesmo fim de semana, a OpenAI publicou 12 manuscritos que dizem resolver problemas de matemática famosos (por exemplo, a conjetura abc), que ainda estão por validar.",
-   "fonte": "https://www.buildfastwithai.com/blogs/ai-news-this-week-december-13-2026"
+   "tema": "Google torna o Gemini Agent grátis: um agente que faz compras, trata de tarefas e até liga para negócios a pedir orçamentos ou marcações",
+   "porque": "Lançado a 14/12/2026 num novo separador «Agent», primeiro nos EUA, Canadá, Austrália e Coreia do Sul. As chamadas para negócios só existem em alguns destes países (as fontes não concordam quais) e a Europa só deve receber no início de 2027. Para os negócios pequenos, isto quer dizer que o próximo cliente que telefona pode ser uma IA.",
+   "fonte": "https://thenextweb.com/news/google-gemini-agent-free-shops-calls-businesses"
   },
   {
-   "tema": "Claude Duet sai da pré-visualização: um agente que trabalha sem lhe pedirem, disponível em mais de 150 países mas NÃO na UE/Reino Unido",
-   "porque": "Está disponível desde 10/12/2026 nos planos Pro, Max, Ultra e Team, em app própria. Consulta o email e o calendário e pega em tarefas por iniciativa própria. Funciona nos PALOP e no Brasil, mas ainda não em Portugal. Há um webinar a 17/12.",
-   "fonte": "https://claude.com/changelog/claude-duet-out-of-research-preview"
+   "tema": "Claude passa a criar widgets personalizados para o ecrã inicial do telemóvel a partir de uma descrição",
+   "porque": "Beta lançado a 14/12/2026 para iOS 26.4+ e Android 12+, só nos planos pagos Pro, Max e Ultra. Cada widget pode contactar o Claude 30 vezes por dia e por aparelho. Ainda não dá para partilhar widgets e a maioria dos conectores de saúde e finanças não funciona.",
+   "fonte": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/"
   },
   {
-   "tema": "O SynthID Detector da Google passa a ler as credenciais C2PA: dá para verificar se uma imagem, vídeo ou áudio foi feito por IA",
-   "porque": "A atualização é de 10/12/2026 e a ferramenta está aberta a todos desde 7/10/2026. Junta a marca de água SynthID às Content Credentials, e a HeyGen entrou como parceira. Limite: só apanha conteúdo de ferramentas que usam estas marcas.",
-   "fonte": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector"
+   "tema": "OpenAI lança o GPT-6.3 Astra, o novo modelo principal do ChatGPT e do Codex, mas não está no plano grátis",
+   "porque": "Começou a chegar a 11/12/2026 aos planos Plus, Pro, Business, Edu e Enterprise, com cerca de 3x mais utilização do que o GPT-6.2. Os planos Free e Go continuam no GPT-6 Luna. A disponibilização é faseada, por isso há subscritores que ainda não o têm.",
+   "fonte": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
   },
   {
-   "tema": "Falhas em cadeia: Azure em baixo cerca de 11 h e Instagram, Facebook, WhatsApp e o agente Muse da Meta em baixo na segunda-feira",
-   "porque": "No domingo (13/12), uma falha no Azure Storage deitou serviços abaixo em todo o mundo durante ~11 h, e a IndiGo cancelou mais de 260 voos. Na madrugada de segunda (14/12), as apps da Meta falharam a dezenas de milhares de pessoas nos EUA, na Europa e na Ásia.",
-   "fonte": "https://ru4people.substack.com/p/morning-news-update-december-14-2026"
+   "tema": "Portugal continua atrás da Europa na IA nas empresas: só 19,6% usam IA, contra 32,5% na média da UE",
+   "porque": "Dados do Eurostat noticiados pelo ECO a 15/12/2026. Ao mesmo tempo, um estudo da OnStrategy diz que 84% dos portugueses já usam IA com regularidade (63% em 2025). As pessoas usam, as empresas ainda não.",
+   "fonte": "https://eco.sapo.pt/2026/12/15/ia-chega-a-mais-empresas-europeias-mas-portugal-continua-a-perder-terreno/"
   },
   {
-   "tema": "Google «Ano em Pesquisa 2026» em Portugal: primeira lista do Modo IA, com restaurantes no topo",
-   "porque": "Publicado a 9/12/2026. No Modo IA, os portugueses perguntaram sobretudo onde comer bem e barato, enredos de séries, tradições, presentes e viagens. Também cresceram as pesquisas «IA para…» (criar imagens, estudar, decorar a casa).",
-   "fonte": "https://www.techenet.com/2026/12/google-ano-em-pesquisa-2026-portugal/"
+   "tema": "Portugueses querem pessoas a supervisionar as decisões importantes tomadas por IA",
+   "porque": "Barómetro da NOVA (ICNOVA), divulgado a 15/12/2026: 85,2% querem supervisão humana e 43% veem benefícios e riscos elevados ao mesmo tempo. A OCDE também prevê que Portugal tenha o 2.º maior crescimento do investimento em IA entre 33 países (notícia de 9/12).",
+   "fonte": "https://observador.pt/2026/12/15/mais-de-40-dos-portugueses-reconhecem-beneficios-e-riscos-elevados-da-ia/"
   },
   {
-   "tema": "Web Summit Spotlight na Praia: o primeiro evento Web Summit em África, marcado para dezembro de 2026",
-   "porque": "Foi anunciado pelo Governo de Cabo Verde em março e é organizado com o Parque Tecnológico. Junta startups, investidores e decisores. As fontes não indicam os dias exatos; é preciso confirmar no site oficial antes de publicar.",
-   "fonte": "https://www.governo.cv/cabo-verde-acolhe-primeiro-evento-web-summit-em-africa-com-realizacao-do-web-summit-spotlight-em-dezembro-de-2026/"
+   "tema": "Anthropic, OpenAI e Meta desmantelam um esquema ligado a Moscovo que recrutava estrangeiros à procura de emprego para a guerra na Ucrânia",
+   "porque": "Anunciado a 15/12/2026: as três empresas detetaram e cortaram a atividade nas suas plataformas. Interessa diretamente a jovens dos PALOP que procuram trabalho no estrangeiro através de anúncios online.",
+   "fonte": "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26"
   },
   {
-   "tema": "OpenAI revela quanta energia e água gasta uma pergunta ao ChatGPT",
-   "porque": "Relatório de 9/12/2026: a pergunta mediana gasta 0,33 Wh e 0,002 mL de água do centro de dados, e a média fica em 2,9 Wh e 0,97 mL. Responde a um dos mitos mais partilhados sobre a IA.",
-   "fonte": "https://www.buildfastwithai.com/blogs/ai-news-this-week-december-13-2026"
+   "tema": "Angola lança uma plataforma digital para consultar de graça a 1.ª Série do Diário da República",
+   "porque": "Notícia de 14/12/2026: o Governo quer aproximar os cidadãos da legislação. Também se fala de um Centro Nacional de Resposta a Ciberataques em 2027 (título do OPAÍS de 16/12, que não consegui confirmar em detalhe).",
+   "fonte": "https://www.diarioeconomico.co.mz/2026/12/14/mundo/angola/angola-governo-cria-plataforma-digital-para-consulta-gratuita-da-legislacao/"
   },
   {
-   "tema": "O Instagram lança primeiro no Brasil o pacote novo para lives: aparecem na aba Reels, têm presentes «Estrelas» e links de afiliado",
-   "porque": "Desde 10/12/2026, as lives chegam a quem não segue o criador através da aba Reels. Há notificações para os canais de transmissão, links de agendamento e comissões de afiliado nas lives. O acesso depende da conta.",
-   "fonte": "https://www.meioemensagem.com.br/midia/instagram-implementa-novos-recursos-para-lives"
+   "tema": "Web Summit Spotlight em Cabo Verde, o primeiro evento da marca Web Summit em África, previsto para dezembro de 2026",
+   "porque": "Anunciado em março pelo Governo, com o Tech Park Cabo Verde como parceiro principal. Não encontrei a data exata nem cobertura de dezembro, por isso é preciso confirmar no site oficial antes de publicar.",
+   "fonte": "https://forbesafricalusofona.com/cabo-verde-acolhe-primeiro-web-summit-em-africa-em-dezembro-deste-ano/"
   },
   {
-   "tema": "Balanço da IA em 2026 visto de Moçambique, e a IA a avançar na lusofonia",
-   "porque": "O Diário Económico (11/12/2026) recorda o ano dos agentes que saíram do controlo e dos apelos a abrandar. Em novembro, o Índice Ayre pôs Moçambique em 44.º e estimou +324 M$ no PIB em 10 anos. A OCDE prevê que Portugal tenha o 2.º maior crescimento do investimento em IA entre 33 países (9/12).",
-   "fonte": "https://www.diarioeconomico.co.mz/2026/12/11/trends/ai/agentes-rebeldes-modelos-arquivados-e-apelos-para-abrandar-o-ritmo-o-que-aconteceu-na-area-da-ia-em-2026/"
+   "tema": "Moçambique acelera a transformação digital: certificação digital e novas leis de cibersegurança",
+   "porque": "A 3/12/2026, a Primeira-Ministra Benvinda Levi pediu mais acesso à internet e mais cibersegurança. O Sistema de Certificação Digital já assinou mais de 5 mil documentos e foram aprovadas a Lei de Segurança Cibernética e a Lei de Crimes Cibernéticos.",
+   "fonte": "https://www.africa-newsroom.com/press/mocambique-governo-reforca-aposta-na-transformacao-digital?lang=pt"
   }
  ],
  "o_que_os_outros_publicam": [
-  "@bubows.ia (Bruno Belissimo, BR): vídeos curtos com edição rápida em três tempos, contexto → prompt → resultado, mostrados em poucos segundos e em linguagem simples. É a demo que segura a atenção (segundo o perfil publicado pela cpdf.ai).",
-  "@thaismartan (Thaís Martan, BR): carrosséis que transformam a IA em frameworks de decisão para donos de negócio (margens, processos, boas práticas de prompts), com um tom estruturado e virado para aplicar já.",
-  "@odanilogato (Danilo Gato, BR): IA prática para negócios no feed, que leva a pessoa para conteúdo longo (YouTube e o podcast semanal «Papo de IA»). O Instagram serve de porta de entrada para o aprofundamento.",
-  "@diegoalmeida.ia (Diego Almeida, BR): curadoria semanal de ferramentas e notícias (ChatGPT, vídeo, slides, música, automação), com tudo arrumado num Linktree, como um «radar» para testar.",
-  "Matt Wolfe (YouTube/FutureTools): resumo fixo à sexta, «Everything in AI This Week», em que o valor está no comentário sobre o que importa e não na lista de notícias.",
-  "Rowan Cheung (The Rundown AI): todos os dias, as notícias principais mais 2–3 ferramentas para experimentar e um tutorial curto com vídeo da ferramenta a funcionar.",
-  "Riley Brown: conteúdo construído à volta de um projeto. Grava o ecrã enquanto constrói algo concreto com uma ferramenta nova e aprende em direto, sem guião perfeito.",
-  "Padrão geral de dezembro (agregadores como a newengen e a creatorhouse): carrosséis de retrospetiva «Wrapped 2026», carrosséis a superar o vídeo em guardados e partilhas, e ganchos com um número que pede explicação ou com um facto que contraria o que se pensa. Nota: nos PALOP não encontrei criadores de tech/IA com presença clara; o espaço está pouco ocupado."
+  "Agentes de IA e automação são o tema mais repetido entre os maiores criadores de IA no Instagram (por exemplo @nick_saraev e @danmartell), seguidos de produtividade e ferramentas criativas. Os perfis de notícias são menos e têm menos interação (análise da Apify a 125 criadores).",
+  "Explicações curtas de IA com tutorial ou review numa só ideia por Reel: é o modelo do @handlytech (1,5M seguidores) e do @aitrendz.xyz (dicas práticas e simples).",
+  "IA explicada a donos de negócio e não a programadores, como faz o @kallaway: a ferramenta aparece sempre ligada a um resultado concreto para o negócio.",
+  "Ganchos com um resultado específico logo no início e ganchos em formato POV são os que mais retêm segundo os guias de 2026 (dados de um fornecedor que analisou 1,9M de clips). Nas demonstrações, o prompt já aparece escrito no primeiro frame e o resultado surge ao lado.",
+  "Formato «YAP»: falar para a câmara em selfie, pouca edição, legendas e uma frase-gancho no ecrã. Os guias de tendências de dezembro (Zawa/SocialPilot) dizem que funciona muito bem.",
+  "Retrospetivas de fim de ano: a tendência «ChatGPT Wrapped» (o Later registou-a a 11/12) consiste em pedir ao chatbot um resumo do ano e partilhar capturas de ecrã. As tendências de áudio duram 7 a 10 dias e as de formato 3 a 4 semanas.",
+  "No Brasil, os perfis de IA mais vistos no Instagram são sobretudo de vídeos e entretenimento gerados por IA (Mr.Pezão, ~994K; Trippy Videos IA). Os perfis educativos de negócio com IA são muito mais pequenos (Cristiano Diniz, ~77K), por isso há espaço para quem ensina.",
+  "Nos PALOP quase não há criadores de tecnologia ou IA: o Upgrow diz que ainda não encontrou nenhum influenciador tech em Cabo Verde, e as listas de Angola e Moçambique são quase só de entretenimento e lifestyle. O Erikson pode ocupar esse espaço."
  ],
- "experiencia_do_dia": "Experimentar o formato «teste ao vivo com resultado incerto»: gravar o ecrã com a cara em sobreposição a perguntar ao Modo IA da Google «onde comer bem e barato na Praia?» (e em Luanda e Lisboa) e reagir na hora ao que aparece, sem saber o resultado antes. O gancho é a própria dúvida («vamos ver se o teu restaurante preferido existe para a IA»).",
+ "experiencia_do_dia": "Fazer uma sequência de Stories «Adivinha o número» com o autocolante de quiz: por exemplo, «Que percentagem das empresas portuguesas usa IA? 9% / 19,6% / 45%». A Story seguinte revela a resposta com a fonte (Eurostat via ECO) e uma frase sobre o que isso significa para quem quer vender serviços de IA. A conta já usou perguntas abertas, mas ainda não usou quizzes com resposta certa revelada.",
  "ideias_para_hoje": [
-  "Reel (teste ao vivo / dados): «Os restaurantes foram o pedido nº1 ao Modo IA da Google em Portugal em 2026.» Partir do dado do Ano em Pesquisa (9/12) e testar se os restaurantes da Praia ou de Luanda aparecem nas respostas da IA. Mensagem: os clientes já perguntam à IA onde comer, e quem não está online não entra na conversa.",
-  "Carrossel (ferramenta / segurança): «Antes de pagares ao fornecedor ou partilhares aquela foto viral, passa-a por isto.» Passo a passo no SynthID Detector da Google, que desde 10/12 também lê as credenciais C2PA. Fechar com um slide honesto sobre o limite (só deteta IA com marca de água) para dar credibilidade.",
-  "Curiosidade (Story com sondagem + post): «Uma IA que funciona em Cabo Verde, Angola e Moçambique mas não em Portugal.» O Claude Duet, um agente que trata do email e do calendário sem lhe pedirem, abriu a 10/12 em mais de 150 países, mas não na UE/Reino Unido. Pergunta na sondagem: «Deixavas uma IA mexer no teu email sem pedires?»",
-  "Opinião (Reel falado, 30–40 s): «Ontem o WhatsApp e o Instagram foram abaixo. Quanto vendeste?» Partir das falhas de 13–14/12 (Azure ~11 h, apps da Meta na segunda) para defender que um negócio que vende só por uma app precisa de um plano B simples: número de telefone visível, ficha no Google, página própria.",
-  "Mito vs. facto (carrossel): «Cada pergunta ao ChatGPT gasta uma garrafa de água?» Usar os números publicados pela OpenAI a 9/12 (mediana de 0,002 mL e 0,33 Wh; média de 0,97 mL e 2,9 Wh) e compará-los com coisas do dia a dia (uma gota, uma lâmpada LED durante poucos segundos), indicando que os números são da própria empresa.",
-  "Ideia de negócio #03 (teaser em Story + post de lançamento): «Pôr os negócios do bairro a aparecer nas respostas da IA.» Um serviço local que prepara a ficha Google, o menu ou os preços em texto, as avaliações e as respostas a perguntas frequentes de restaurantes e alojamentos locais para que o Modo IA e os assistentes os recomendem. Liga-se às ideias #01 e #02 e ao dado do Ano em Pesquisa."
+  "Notícia + ação (Reel a falar para a câmara, ~40s): «Daqui a pouco, quem liga para o teu negócio a pedir um orçamento pode ser uma IA.» Explicar o Gemini Agent grátis (14/12, por agora só nos EUA, Canadá, Austrália e Coreia do Sul, com chamadas a negócios em poucos destes países) e dar 3 coisas para preparar já: horário e preços claros na ficha do Google, um número que alguém atenda e uma resposta-padrão para orçamentos. Ângulo: preparar o negócio para clientes que são agentes de IA, sem repetir o tema de não responder às mensagens.",
+  "Carrossel de dados (5 slides): «Os portugueses usam IA, as empresas não.» Comparar 84% dos portugueses a usar IA (OnStrategy) com 19,6% das empresas (Eurostat, contra 32,5% na UE) e explicar porque esta diferença é uma oportunidade para quem forma ou implementa IA em PME. Último slide: «Se vives nos PALOP, isto vai acontecer aí a seguir. Quem chega primeiro?»",
+  "Curiosidade + alerta (Reel com texto no ecrã): «As 3 maiores empresas de IA juntaram-se para travar ofertas de emprego falsas.» Contar o caso de 15/12 (Anthropic, OpenAI e Meta desmantelaram o esquema ligado a Moscovo que recrutava estrangeiros para a guerra) e terminar com 4 sinais de alerta numa oferta de emprego no estrangeiro: pagam a viagem sem entrevista a sério, pedem o passaporte logo, o salário é bom demais e a conversa passa para apps privadas. Diferente das burlas de voz clonada já faladas.",
+  "Ferramenta para empreendedores angolanos (carrossel prático): o Diário da República (1.ª Série) agora pode ser consultado de graça online (14/12). Passo a passo: encontrar o diploma que interessa ao negócio (licenças, impostos), colar o texto numa IA e pedir «explica-me em 5 pontos o que muda para uma pequena empresa». Aviso no fim: a IA resume, mas confirma sempre no texto original ou com um jurista.",
+  "Explicador honesto (Reel curto «vale a pena pagar?»): «GPT-6.3 Astra e widgets do Claude: o que é novo e porque provavelmente não precisas.» Dizer claramente que os dois são só para planos pagos e mostrar para que tipo de pessoa compensa: um dono de negócio que quer um widget com as encomendas do dia, por exemplo. Para os restantes, mostrar o que já fazem com as versões grátis. Constrói confiança porque desfaz a expectativa de que é grátis.",
+  "Retrospetiva original (carrossel «O meu 2026 em IA, visto de Cabo Verde»): 6 a 8 momentos do ano que mais mexeram com quem vive e empreende nos PALOP e em Portugal, como o voo TAAG Luanda–Praia, a falha da Meta de 14/12, o Web Summit a chegar a África e o atraso das PME portuguesas na IA. Fechar com uma aposta pessoal para 2027. Aproveita o tom de fim de ano da tendência «Wrapped» sem copiar o formato do ChatGPT."
  ],
  "evitar": [
-  "Mais conteúdo sobre o Nano Banana 3: a conta já tem 3 posts e o nicho está saturado desde 8/12, porque toda a gente publicou o «muda um objeto da foto».",
-  "Corrida de benchmarks e hype do GPT-6.3 Astra («o melhor modelo de sempre», tabelas do Terminal-Bench): pouco útil para o dono de um negócio do bairro e repetido por todos os agregadores.",
-  "Listas genéricas «10 ferramentas de IA que tens de conhecer» sem demonstração nem caso real: formato gasto, com pouca retenção.",
-  "Influenciadores virtuais / «cria o teu avatar de IA e fica rico»: tema batido nos perfis brasileiros e fora da linha de negócios reais desta conta."
+  "Listas genéricas de «10 ferramentas de IA» ou «automatiza tudo com agentes»: agentes e automação são o tema mais repetido entre os grandes criadores de IA no Instagram e já não se distinguem.",
+  "Copiar a tendência «ChatGPT Wrapped» como está: está no pico (áudio e formato de 11/12) e a OpenAI ainda não confirmou um resumo de 2026. Publicar capturas de ecrã de conversas também pode expor dados pessoais.",
+  "Dizer que o GPT-6.3 Astra, os widgets do Claude ou as chamadas do Gemini Agent estão disponíveis de graça ou nos PALOP e em Portugal. Por agora não estão, e dizê-lo destrói credibilidade.",
+  "Alarmismo do tipo «a IA vai roubar o teu emprego / a singularidade começou»: há muitos títulos destes esta semana, e 85% dos portugueses pedem equilíbrio e supervisão humana, não medo."
  ]
 }
