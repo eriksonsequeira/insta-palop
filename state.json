@@ -894,10 +894,18 @@
       "pilar": "ia",
       "tema": "Lembrete do vídeo da ideia de negócio #01: assistentes de IA para restaurantes",
       "status": "publicado"
+    },
+    {
+      "id": "s20261216-0945",
+      "created": "2026-12-16T09:45+00:00",
+      "tipo": "curiosidade",
+      "modo": "info",
+      "pilar": "tecnologia",
+      "tema": "O primeiro «bug» informático registado foi uma traça presa no Harvard Mark II (1947)",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Em mais de 70 línguas, «seguir» leva sempre ao mesmo sítio: @erikson_sequeira.",
     "O Dots trabalha entre conversas. Nós trabalhamos entre posts: segue @erikson_sequeira.",
     "Olha para o pulso: está na hora de seguir @erikson_sequeira.",
     "Escreve / para chamar uma skill. Para chamar mais dicas, basta seguir @erikson_sequeira.",
@@ -936,6 +944,7 @@
     "O voo Luanda–Praia sai 2x por semana. As ideias saem daqui: segue @erikson_sequeira.",
     "0,002 mL por pergunta. Seguir @erikson_sequeira gasta ainda menos: um toque.",
     "As apps da Meta caíram. Esta página continua de pé: segue @erikson_sequeira.",
-    "Aqui não há marca de água escondida, só dicas verificadas: segue @erikson_sequeira."
+    "Aqui não há marca de água escondida, só dicas verificadas: segue @erikson_sequeira.",
+    "Apanhaste o bichinho da tecnologia? Segue @erikson_sequeira, sem debug."
   ]
 }

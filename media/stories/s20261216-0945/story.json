@@ -1,0 +1,16 @@
+{
+  "tipo": "curiosidade",
+  "pilar": "tecnologia",
+  "tema": "O primeiro «bug» informático registado foi uma traça presa no Harvard Mark II (1947)",
+  "titulo": "O primeiro «bug» informático era mesmo um inseto",
+  "texto": "Em 1947, uma traça ficou presa num relé do computador Harvard Mark II. A equipa colou-a no diário de bordo: «primeiro caso real de bug encontrado». A página está hoje no Smithsonian.",
+  "destaque": "1947",
+  "fonte_nome": "Smithsonian",
+  "convite_seguir": "Apanhaste o bichinho da tecnologia? Segue @erikson_sequeira, sem debug.",
+  "fontes": [
+    "https://www.si.edu/object/log-book-computer-bug:nmah_334663",
+    "https://www.computerhistory.org/tdih/september/9/",
+    "https://education.nationalgeographic.org/resource/worlds-first-computer-bug"
+  ],
+  "modo": "info"
+}
