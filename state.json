@@ -921,10 +921,18 @@
       "pilar": "ia",
       "tema": "Pergunta aos seguidores: o que os impede de começar a ideia de negócio com IA #01 ou #02",
       "status": "publicado"
+    },
+    {
+      "id": "s20261216-1817",
+      "created": "2026-12-16T18:18+00:00",
+      "tipo": "ferramenta",
+      "modo": "info",
+      "pilar": "tecnologia",
+      "tema": "Yogurt: app grátis e open source que grava, transcreve e resume reuniões no próprio computador, sem bot",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Olha para o pulso: está na hora de seguir @erikson_sequeira.",
     "Escreve / para chamar uma skill. Para chamar mais dicas, basta seguir @erikson_sequeira.",
     "Até 10 tarefas agendadas grátis. A 11.ª é fácil: seguir @erikson_sequeira.",
     "O Google aprende menos contigo. Tu aprendes mais aqui: segue @erikson_sequeira.",
@@ -963,6 +971,7 @@
     "As apps da Meta caíram. Esta página continua de pé: segue @erikson_sequeira.",
     "Aqui não há marca de água escondida, só dicas verificadas: segue @erikson_sequeira.",
     "Apanhaste o bichinho da tecnologia? Segue @erikson_sequeira, sem debug.",
-    "Leis resumidas aí, ideias resumidas aqui: segue @erikson_sequeira."
+    "Leis resumidas aí, ideias resumidas aqui: segue @erikson_sequeira.",
+    "O Yogurt resume reuniões. Aqui resumimos a tecnologia: segue @erikson_sequeira."
   ]
 }

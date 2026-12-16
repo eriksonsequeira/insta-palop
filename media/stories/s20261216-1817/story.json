@@ -1,0 +1,16 @@
+{
+  "tipo": "ferramenta",
+  "pilar": "tecnologia",
+  "tema": "Yogurt: app grátis e open source que grava, transcreve e resume reuniões no próprio computador, sem bot",
+  "titulo": "Yogurt: atas de reuniões com IA, grátis e sem sair do teu PC",
+  "texto": "Grava a chamada sem bot a entrar, transcreve e resume no teu computador. Grátis, open source e sem conta. Para Mac, Windows e Linux (mín. 8 GB de memória).",
+  "destaque": "99 línguas",
+  "fonte_nome": "GitHub (FrigadeHQ/yogurt)",
+  "convite_seguir": "O Yogurt resume reuniões. Aqui resumimos a tecnologia: segue @erikson_sequeira.",
+  "fontes": [
+    "https://raw.githubusercontent.com/FrigadeHQ/yogurt/HEAD/README.md",
+    "https://ucstrategies.com/news/new-ai-tools-december-2026/",
+    "https://windowsforum.com/news/yogurt-meeting-notes-app-local-ai-transcription-for-windows-mac-and-linux.451960/"
+  ],
+  "modo": "info"
+}
