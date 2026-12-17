@@ -939,10 +939,18 @@
       "pilar": "ia",
       "tema": "Bastidores: porque as ideias de negócio com IA #01 e #02 começam pelos negócios do bairro",
       "status": "publicado"
+    },
+    {
+      "id": "s20261217-0934",
+      "created": "2026-12-17T09:34+00:00",
+      "tipo": "noticia",
+      "modo": "info",
+      "pilar": "ia",
+      "tema": "Anthropic, OpenAI e Meta expõem empresa russa (SKALA) que usou IA em falsas ofertas para levar africanos à guerra",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Escreve / para chamar uma skill. Para chamar mais dicas, basta seguir @erikson_sequeira.",
     "Até 10 tarefas agendadas grátis. A 11.ª é fácil: seguir @erikson_sequeira.",
     "O Google aprende menos contigo. Tu aprendes mais aqui: segue @erikson_sequeira.",
     "O Gemini responde em 0,39 s. Seguir @erikson_sequeira é ainda mais rápido.",
@@ -981,6 +989,7 @@
     "Aqui não há marca de água escondida, só dicas verificadas: segue @erikson_sequeira.",
     "Apanhaste o bichinho da tecnologia? Segue @erikson_sequeira, sem debug.",
     "Leis resumidas aí, ideias resumidas aqui: segue @erikson_sequeira.",
-    "O Yogurt resume reuniões. Aqui resumimos a tecnologia: segue @erikson_sequeira."
+    "O Yogurt resume reuniões. Aqui resumimos a tecnologia: segue @erikson_sequeira.",
+    "Esta oferta é real e sem letras pequenas: seguir @erikson_sequeira é grátis."
   ]
 }

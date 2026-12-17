@@ -1,0 +1,17 @@
+{
+  "tipo": "noticia",
+  "pilar": "ia",
+  "tema": "Anthropic, OpenAI e Meta expõem empresa russa (SKALA) que usou IA em falsas ofertas para levar africanos à guerra",
+  "titulo": "IA usada em ofertas de emprego falsas para levar africanos à guerra",
+  "texto": "Anthropic, OpenAI e Meta revelaram a 15/12 que uma empresa russa usou IA para atrair homens de 16 países africanos para a guerra. Oferta boa demais? Confirma na embaixada.",
+  "destaque": "16 países",
+  "fonte_nome": "Reuters",
+  "convite_seguir": "Esta oferta é real e sem letras pequenas: seguir @erikson_sequeira é grátis.",
+  "fontes": [
+    "https://3news.com/tech/russian-firm-ai-lure-foreign-fighters",
+    "https://www.taipeitimes.com/News/world/archives/2026/12/17/2003869634",
+    "https://meduza.io/en/feature/2026/12/16/a-russian-it-firm-used-chatgpt-and-claude-to-recruit-foreigners-for-the-war-in-ukraine-it-barely-recruited-anyone-and-ended-up-getting-scammed-itself",
+    "https://www.technology.org/2026/12/16/anthropic-openai-meta-skala-russian-war-recruitment-scheme-ai/"
+  ],
+  "modo": "info"
+}
