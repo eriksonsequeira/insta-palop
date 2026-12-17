@@ -29,6 +29,8 @@ SLOTS = [
     ("herois_madrugada", "01:30", "herois.yml", 5, {"acao": "criar"}),  # quota de imagens renovada à meia-noite UTC
     ("herois_manha", "09:00", "herois.yml", 3, {"acao": "criar"}),  # quota da voz renovada às 08:00 UTC
     ("herois_refazer", "12:00", "herois.yml", 5, {"acao": "criar"}),  # mais uma tentativa (a reserva cheia não gasta nada)
+    ("herois_story_almoco", "12:30", "herois-stories.yml", 3, {"acao": "publicar"}),  # "Sabias que…?" (curiosidade)
+    ("herois_story_noite", "21:00", "herois-stories.yml", 2.5, {"acao": "publicar"}),
     ("herois_semanal", "10:00", "herois.yml", 8, {"acao": "semanal", "_dias": [6]}),  # domingo: compilação longa no YouTube
     ("herois_relatorio", "09:00", "herois.yml", 10, {"acao": "relatorio", "_dias": [0]}),  # segunda: relatório semanal
 ]

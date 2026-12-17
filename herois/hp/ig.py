@@ -39,3 +39,26 @@ def publicar_reel(video_url: str, legenda: str, thumb_ms: int, as_: float | None
         time.sleep(as_ - time.time())
     mid = _req("POST", f"{USER}/media_publish", creation_id=c)["id"]
     return _req("GET", mid, fields="permalink").get("permalink", mid)
+
+
+def publicar_story(image_url: str) -> str:
+    """Publica uma imagem como Story (fica 24 h)."""
+    if not USER:
+        raise RuntimeError("Falta HEROIS_IG_USER_ID")
+    for tentativa in range(4):  # a imagem acabou de ser enviada para o GitHub: pode demorar a ficar visível
+        try:
+            c = _req("POST", f"{USER}/media", media_type="STORIES", image_url=image_url)["id"]
+            break
+        except RuntimeError as e:
+            if tentativa == 3:
+                raise
+            print(f"[ig] story: {e}; nova tentativa")
+            time.sleep(30)
+    for _ in range(30):
+        st = _req("GET", c, fields="status_code").get("status_code")
+        if st == "FINISHED":
+            break
+        if st == "ERROR":
+            raise RuntimeError(f"o Instagram recusou o story: {_req('GET', c, fields='status')}")
+        time.sleep(5)
+    return _req("POST", f"{USER}/media_publish", creation_id=c)["id"]

@@ -1,0 +1,76 @@
+name: Heróis de África (Stories curiosidades)
+
+on:
+  # lançado pela Agenda (ip/agenda.py, slots "herois_story_*")
+  workflow_dispatch:
+    inputs:
+      acao:
+        description: "publicar = publica o próximo (cria um lote antes se a reserva estiver quase vazia) | criar = só cria um lote"
+        default: "publicar"
+
+concurrency:
+  group: herois-stories
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  story:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    defaults:
+      run:
+        working-directory: herois
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Ver a reserva
+        id: st
+        # cria um lote novo quando restam menos de 2 stories prontos (cada lote = 1 pesquisa + 1 verificação)
+        run: echo "criar=$(python -c "import json,os;f='curiosidades.json';n=len(json.load(open(f))['pendentes']) if os.path.exists(f) else 0;print(1 if n<2 else 0)")" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.st.outputs.criar == '1' || inputs.acao == 'criar'
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: herois/studio/package-lock.json
+      - name: Criar curiosidades
+        if: steps.st.outputs.criar == '1' || inputs.acao == 'criar'
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji
+          pip install pydantic requests >/dev/null
+          npm install -g @anthropic-ai/claude-code
+          (cd studio && npm ci && npx remotion browser ensure)
+          python -m hp.main story_criar
+          git config user.name "herois-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add curiosidades.json stories && git commit -qm "Heróis: novas curiosidades para os Stories" && bash ../scripts/push.sh || true
+      - name: Publicar story
+        if: inputs.acao == 'publicar'
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.HEROIS_IG_TOKEN }}
+          HEROIS_IG_USER_ID: ${{ vars.HEROIS_IG_USER_ID }}
+        run: |
+          pip install pydantic requests >/dev/null
+          git pull -q --rebase
+          python -m hp.main story
+          git config user.name "herois-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A curiosidades.json stories && git commit -qm "Heróis: story publicado" && bash ../scripts/push.sh || true
+      - name: Avisar se falhou
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create herois --color E8A33D 2>/dev/null || true
+          gh issue create --label herois --title "Heróis de África: story falhou ($(date -u +%F\ %H:%M))" \
+            --body "Ver registo: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

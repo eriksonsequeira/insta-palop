@@ -6,6 +6,7 @@
   python -m hp.main legendas   → gera as legendas em falta
   python -m hp.main semanal    → compilação semanal (vídeo longo) no YouTube
   python -m hp.main relatorio  → relatório semanal (aviso no GitHub)
+  python -m hp.main story_criar / story → curiosidades "Sabias que…?" nos Stories (hp/curiosidades.py)
 """
 import json
 import re
@@ -285,6 +286,16 @@ def semanal() -> None:
     sem.correr(load(), HERE, save)
 
 
+def story() -> None:
+    from . import curiosidades
+    curiosidades.publicar()
+
+
+def story_criar() -> None:
+    from . import curiosidades
+    curiosidades.criar()
+
+
 def relatorio() -> None:
     """Segunda-feira: relatório de seguidores/visualizações (aviso no GitHub)."""
     from . import relatorio as rel
@@ -295,4 +306,4 @@ def relatorio() -> None:
 
 if __name__ == "__main__":
     {"criar": criar, "publicar": publicar, "youtube": youtube, "legendas": legendas,
-     "semanal": semanal, "relatorio": relatorio}[sys.argv[1]]()
+     "semanal": semanal, "relatorio": relatorio, "story": story, "story_criar": story_criar}[sys.argv[1]]()
