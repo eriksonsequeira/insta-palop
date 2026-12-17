@@ -957,10 +957,18 @@
       "pilar": "ia",
       "tema": "Anthropic, OpenAI e Meta expõem empresa russa (SKALA) que usou IA em falsas ofertas para levar africanos à guerra",
       "status": "publicado"
+    },
+    {
+      "id": "s20261217-1305",
+      "created": "2026-12-17T13:06+00:00",
+      "tipo": "hype",
+      "modo": "info",
+      "pilar": "negocios",
+      "tema": "«Dunesday»: Avengers: Doomsday e Dune 3 estreiam no mesmo dia (18/12) com previsão de mais de mil milhões e a lição de que um rival ao lado pode trazer clientes",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Até 10 tarefas agendadas grátis. A 11.ª é fácil: seguir @erikson_sequeira.",
     "O Google aprende menos contigo. Tu aprendes mais aqui: segue @erikson_sequeira.",
     "O Gemini responde em 0,39 s. Seguir @erikson_sequeira é ainda mais rápido.",
     "Estaciona primeiro. Depois segue @erikson_sequeira para mais boleias de IA.",
@@ -999,6 +1007,7 @@
     "Apanhaste o bichinho da tecnologia? Segue @erikson_sequeira, sem debug.",
     "Leis resumidas aí, ideias resumidas aqui: segue @erikson_sequeira.",
     "O Yogurt resume reuniões. Aqui resumimos a tecnologia: segue @erikson_sequeira.",
-    "Esta oferta é real e sem letras pequenas: seguir @erikson_sequeira é grátis."
+    "Esta oferta é real e sem letras pequenas: seguir @erikson_sequeira é grátis.",
+    "Doomsday ou Dune? Aqui não tens de escolher: segue @erikson_sequeira."
   ]
 }
