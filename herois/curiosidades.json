@@ -11,23 +11,21 @@
     "https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/wx/Welwitschia"
    ],
    "ig": "18156941068545708"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 2,
    "titulo": "O campeão olímpico que correu descalço",
    "texto": "Nos Jogos Olímpicos de Roma, em 1960, o etíope Abebe Bikila correu a maratona descalço e venceu, com recorde mundial de 2:15:16.2. Foi o primeiro africano subsariano a ganhar ouro olímpico. Em Tóquio, em 1964, voltou a vencer.",
-   "emoji": "🏃🏾",
    "pais": "Etiópia",
-   "fonte": "World Athletics",
    "fontes": [
     "https://worldathletics.org/heritage/news/abebe-bikila-1960-olympic-marathon-victory",
     "https://olympics.com/en/news/barefooted-bikila-steps-in-for-heroic-marathon-triumph",
     "https://en.wikipedia.org/wiki/Athletics_at_the_1960_Summer_Olympics_%E2%80%93_Men%27s_marathon"
    ],
-   "numero": 2,
-   "img": "c0002.jpg"
-  },
+   "ig": "18057059102645395"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "Muralhas de pedra sem cimento",
    "texto": "O Grande Zimbabwe foi construído entre os séculos XI e XV, no sul de África. As suas enormes muralhas foram erguidas com blocos de pedra encaixados, sem qualquer argamassa. É Património Mundial da UNESCO desde 1986.",
