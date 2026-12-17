@@ -78,7 +78,7 @@ def criar() -> None:
     boas = [lote[i] for i in v.aprovadas if 0 <= i < len(lote)]
     boas += [c for i, c in zip(v.indices_corrigidos, v.corrigidas) if i not in v.aprovadas]
     for prob in v.problemas:
-        print(f"[story] rejeitada: {prob}")
+        print(f"[story] verificação: {prob}")
     PASTA.mkdir(exist_ok=True)
     studio = HERE / "studio"
     for c in boas:
