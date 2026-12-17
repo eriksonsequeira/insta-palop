@@ -1,0 +1,82 @@
+{
+ "heroi": "Josina Machel",
+ "datas": "1945 – 1971",
+ "paises": "Moçambique",
+ "personagem": "Young Black African woman, about 23 years old, dark brown skin, slim build, short natural black afro hair, oval face with high cheekbones, warm brown eyes, calm determined gaze and a gentle confident smile; wears a 1960s olive-green guerrilla field uniform (buttoned shirt with chest pockets, rolled sleeves, matching trousers, canvas belt, sturdy boots), small round earrings",
+ "titulo_ecra": "PRESA AOS 18. FUGIU OUTRA VEZ.",
+ "cenas": [
+  {
+   "texto": "Fugiu aos 18 anos para lutar pela liberdade. Foi presa. E voltou a fugir.",
+   "ano": null,
+   "prompt": "HERO standing tall at dawn on a hill above the African savanna, wind in her short hair, looking toward the horizon with firm determination, golden sunrise light behind her, dramatic sky, heroic low-angle composition, empty grassland in the lower third"
+  },
+  {
+   "texto": "Chamava-se Josina Machel. Nasceu em 1945, em Vilankulo, Inhambane, no sul de Moçambique.",
+   "ano": "1945",
+   "prompt": "Coastal town of Vilankulo in 1940s Mozambique, turquoise Indian Ocean, wooden dhow sailing boats on the beach, palm trees, a young Black African mother with dark brown skin in a colourful capulana cloth holding twin babies wrapped in cloth, warm afternoon light"
+  },
+  {
+   "texto": "Aos 15 anos, entrou no NESAM, um núcleo clandestino de estudantes criado por Eduardo Mondlane.",
+   "ano": null,
+   "prompt": "Night scene in 1960 Lourenço Marques: a 15-year-old Black African girl with dark brown skin, short hair and a simple school dress, sitting with a small group of Black African teenage students with dark brown skin around a kerosene lamp, whispering secretly in a modest room, shutters closed, warm lamplight and deep shadows"
+  },
+  {
+   "texto": "Aos 18, fugiu com outros estudantes para se juntar à FRELIMO. Foram apanhados perto das Cataratas Vitória.",
+   "ano": null,
+   "prompt": "HERO, wearing a simple 1960s civilian dress and carrying a small cloth bag, walking with a group of young Black African students with dark brown skin along a misty path near the immense Victoria Falls, spray and rainbow in the air, tense watchful mood"
+  },
+  {
+   "texto": "Passou meses na prisão. Libertada, não desistiu: fugiu outra vez e chegou à Tanzânia.",
+   "ano": null,
+   "prompt": "HERO in a simple civilian dress walking with resolve along a long dusty road through East African bush toward a distant town at sunset, small travel bag on her shoulder, long shadow, sense of endurance and hope"
+  },
+  {
+   "texto": "Recusou uma bolsa no estrangeiro. Preferiu o Destacamento Feminino e treinou como guerrilheira.",
+   "ano": null,
+   "prompt": "HERO in her olive-green uniform marching proudly at the front of a line of young Black African women with dark brown skin in matching olive uniforms and caps, training camp in the Tanzanian bush with simple thatched huts, morning sun, rifles slung on backs and pointed at no one"
+  },
+  {
+   "texto": "Em 1969, dirigiu os Assuntos Sociais da FRELIMO e casou com Samora Machel.",
+   "ano": "1969",
+   "prompt": "HERO standing confidently under a large tree speaking to a gathered group of Black African women and children with dark brown skin in colourful clothes, she gestures warmly, listeners attentive and smiling, bush camp with tents in the background, soft daylight"
+  },
+  {
+   "texto": "Adoeceu gravemente e perdeu a vida em 1971. Tinha apenas 25 anos.",
+   "ano": "1971",
+   "prompt": "Quiet tribute scene: a single candle and a small bouquet of white flowers on a wooden table by an open window overlooking Dar es Salaam at dusk, palm silhouettes, soft melancholic purple and orange sky, no people"
+  },
+  {
+   "texto": "Em sua honra, o dia 7 de abril é o Dia da Mulher Moçambicana. A sua coragem continua a inspirar.",
+   "ano": null,
+   "prompt": "Joyful modern celebration in a Maputo square: many Black African women and girls with dark brown skin wearing bright patterned capulanas, singing and dancing together, holding flowers, a large painted mural portrait of HERO on a wall behind them, bright sunny day"
+  },
+  {
+   "texto": "Josina Machel. Heroína de África.",
+   "ano": null,
+   "prompt": "Iconic portrait of HERO, chest-up, looking proudly at the viewer, glowing golden sunset light behind her over the Mozambican landscape, epic and dignified, clean space in the lower third"
+  }
+ ],
+ "legenda": "Presa aos 18 anos por querer a liberdade do seu povo. Saiu… e fugiu outra vez. 🇲🇿\nJosina Machel nasceu em 1945, em Inhambane. Ainda estudante, juntou-se à luta pela independência de Moçambique.\nRecusou uma bolsa no estrangeiro para entrar no Destacamento Feminino da FRELIMO e lutou para que as mulheres fossem iguais na luta.\nMorreu aos 25 anos, em 1971. Desde então, o dia 7 de abril é o Dia da Mulher Moçambicana.\nQue mulher da tua família ou do teu país merecia um dia em sua honra? Conta-nos nos comentários 👇\nSegue @herois_africanos para conheceres mais heróis e heroínas de África.",
+ "hashtags": [
+  "JosinaMachel",
+  "HeroisDeAfrica",
+  "Mocambique",
+  "DiaDaMulherMocambicana",
+  "HistoriaAfricana",
+  "PALOP",
+  "MulheresNaHistoria",
+  "Independencia"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Josina_Machel",
+  "https://www.marxists.org/portugues/dicionario/verbetes/m/machel_josina.htm",
+  "https://www.ufrgs.br/africanas/josina-machel-1945/",
+  "https://www.infopedia.pt/$josina-machel",
+  "https://aimnews.org/2025/04/07/educar-uma-mulher-e-educar-uma-nacao-chapo/",
+  "https://blackpast.org/global-african-history/josina-machel-1945-1971"
+ ],
+ "numero": 20,
+ "fila": "Josina Machel",
+ "proximo": "O IMPERADOR QUE VENCEU ITÁLIA|e salvou a Etiópia da colonização em Adwa, 1896",
+ "thumb_ms": 96600
+}
