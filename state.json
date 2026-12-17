@@ -975,10 +975,18 @@
       "pilar": "ia",
       "tema": "Dica complementar à ideia #02: pesquisar a loja no Google e no Maps e mostrar o print ao dono antes de propor a loja online",
       "status": "publicado"
+    },
+    {
+      "id": "s20261217-1818",
+      "created": "2026-12-17T18:18+00:00",
+      "tipo": "ideia",
+      "modo": "info",
+      "pilar": "negocios",
+      "tema": "Ideia de negócio: serviço de fotos de produto com IA no telemóvel para quem vende online",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "O Google aprende menos contigo. Tu aprendes mais aqui: segue @erikson_sequeira.",
     "O Gemini responde em 0,39 s. Seguir @erikson_sequeira é ainda mais rápido.",
     "Estaciona primeiro. Depois segue @erikson_sequeira para mais boleias de IA.",
     "Os GPTs reformam-se a 11/12. Esta página não: segue @erikson_sequeira.",
@@ -1017,6 +1025,7 @@
     "Leis resumidas aí, ideias resumidas aqui: segue @erikson_sequeira.",
     "O Yogurt resume reuniões. Aqui resumimos a tecnologia: segue @erikson_sequeira.",
     "Esta oferta é real e sem letras pequenas: seguir @erikson_sequeira é grátis.",
-    "Doomsday ou Dune? Aqui não tens de escolher: segue @erikson_sequeira."
+    "Doomsday ou Dune? Aqui não tens de escolher: segue @erikson_sequeira.",
+    "Sem fundo, sem ruído, só ideias nítidas: segue @erikson_sequeira."
   ]
 }
