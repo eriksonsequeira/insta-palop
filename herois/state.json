@@ -173,15 +173,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhBKpboRleG/",
    "data": "2026-12-16T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 16,
    "heroi": "Rei Mandume",
    "fila": "Mandume ya Ndemufayo",
-   "pasta": "media/ep16-mandume-ya-ndemufayo"
-  },
+   "pasta": "media/ep16-mandume-ya-ndemufayo",
+   "youtube": "https://youtube.com/shorts/2-QOf765ewY",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DhDvoyaCYoC/",
+   "data": "2026-12-17T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 17,
    "heroi": "Wangari Maathai",
