@@ -984,6 +984,15 @@
       "pilar": "negocios",
       "tema": "Ideia de negócio: serviço de fotos de produto com IA no telemóvel para quem vende online",
       "status": "publicado"
+    },
+    {
+      "id": "s20261217-2211",
+      "created": "2026-12-17T22:11+00:00",
+      "tipo": "pergunta",
+      "modo": "prox",
+      "pilar": "ia",
+      "tema": "Pergunta aos seguidores: já ficaram sem resposta de um restaurante e foram a outro sítio (ligação à ideia #01)",
+      "status": "rascunho"
     }
   ],
   "convites": [
