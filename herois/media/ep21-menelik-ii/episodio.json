@@ -1,0 +1,81 @@
+{
+ "heroi": "Menelik II",
+ "datas": "1844 – 1913",
+ "paises": "Etiópia",
+ "personagem": "Black African Ethiopian man in his early 50s, dark brown skin, strong broad face, short black beard with touches of grey, short dark hair, calm piercing eyes, dignified posture; wears a white Ethiopian cotton shamma wrapped over a dark embroidered silk tunic, a richly decorated black velvet ceremonial cape (lemd) with gold embroidery, and on campaign a lion-mane headdress; late 19th-century Ethiopian imperial attire",
+ "titulo_ecra": "UMA PALAVRA QUASE ROUBOU UM PAÍS",
+ "cenas": [
+  {
+   "texto": "Uma só palavra mal traduzida quase lhe roubou o país. E ele venceu um império.",
+   "ano": null,
+   "prompt": "HERO standing tall on a rocky Ethiopian highland ridge at sunrise, lion-mane headdress, cape blowing in the wind, firm proud gaze toward the horizon, dramatic golden sky and mountains behind, heroic low-angle shot, empty foreground in the lower third"
+  },
+  {
+   "texto": "Menelik Segundo nasceu em 1844, em Shewa, no coração da Etiópia.",
+   "ano": null,
+   "prompt": "Green highland landscape of Shewa, Ethiopia, in the 1840s, round thatched tukul houses on a hillside, eucalyptus-free juniper trees, morning mist over mountains, a Black African mother with dark brown skin in white cotton dress holding a newborn baby at the door of a hut"
+  },
+  {
+   "texto": "Ainda criança, foi levado como refém para a fortaleza de Magdala, pelo imperador Tewodros.",
+   "ano": null,
+   "prompt": "A Black African Ethiopian boy of about eleven, dark brown skin, short hair, wearing a white cotton shamma, standing calm and dignified on the high flat-topped mountain fortress of Magdala, looking out over deep valleys, guards in traditional Ethiopian dress in the distance, cloudy dramatic sky"
+  },
+  {
+   "texto": "Em 1865, fugiu durante a noite. Regressou a Shewa e foi proclamado rei.",
+   "ano": null,
+   "prompt": "HERO as a young man riding a horse at night down a mountain path under a bright moon, then in the background a crowd of Black African Ethiopians with dark brown skin in white shammas cheering and welcoming him at dawn in the highlands"
+  },
+  {
+   "texto": "Em 1889, tornou-se imperador e assinou um tratado de amizade com a Itália.",
+   "ano": null,
+   "prompt": "HERO seated with dignity at a wooden table inside a large Ethiopian royal tent in 1889, signing a document with blank pages, a European diplomat in a 19th-century suit seated opposite, Ethiopian nobles in white shammas and embroidered capes watching, warm light"
+  },
+  {
+   "texto": "Mas a versão italiana dizia outra coisa: a Etiópia seria um protetorado. Menelik recusou ser colónia de ninguém.",
+   "ano": null,
+   "prompt": "HERO standing firmly in a royal hall, holding a document with no readable text, frowning with determination, rejecting it with a raised open hand, Ethiopian advisers in white shammas behind him looking resolute, dramatic side lighting"
+  },
+  {
+   "texto": "A Itália invadiu. Menelik uniu o país e reuniu cerca de cem mil combatentes.",
+   "ano": null,
+   "prompt": "HERO on horseback on a high ridge overlooking a vast gathering of Black African Ethiopian warriors with dark brown skin, wearing white shammas and lion-mane headdresses, carrying round shields, marching across the highlands, banners-free, epic wide shot"
+  },
+  {
+   "texto": "A 1 de março de 1896, em Adwa, derrotou o exército italiano. A Itália teve de reconhecer a independência etíope, e a Europa também.",
+   "ano": "1896",
+   "prompt": "HERO standing victorious on a hill near the jagged mountains of Adwa, Ethiopian warriors in white shammas raising shields in celebration around him, dust and morning light over the valley, no weapons pointed at anyone, triumphant atmosphere"
+  },
+  {
+   "texto": "Modernizou a Etiópia e fez de Addis Abeba a capital. Adwa tornou-se o orgulho de toda a África.",
+   "ano": null,
+   "prompt": "HERO looking over early Addis Ababa around 1900, with a steam train arriving in the distance, new stone buildings and a school, Black African Ethiopian children with dark brown skin in white clothes walking to class, highland hills around, hopeful golden light"
+  },
+  {
+   "texto": "Menelik Segundo. Herói de África.",
+   "ano": null,
+   "prompt": "Majestic portrait of HERO in full imperial attire with gold-embroidered cape, standing proud against the Ethiopian highlands at golden hour, serene and powerful expression, space left in the lower third"
+  }
+ ],
+ "legenda": "Uma só palavra mal traduzida quase fez da Etiópia uma colónia. 🇪🇹\nMenelik II foi refém em criança, fugiu e tornou-se imperador.\nQuando a Itália quis mandar no seu país, uniu a Etiópia e venceu em Adwa, a 1 de março de 1896.\nAdwa tornou-se o orgulho de toda a África.\nJá tinhas ouvido falar da batalha de Adwa? Conta-nos nos comentários 👇\nSegue @herois_africanos para conheceres mais heróis da nossa história.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "MenelikII",
+  "Etiopia",
+  "Adwa",
+  "HistoriaAfricana",
+  "PALOP",
+  "OrgulhoAfricano"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Menelik_II",
+  "https://en.wikipedia.org/wiki/Treaty_of_Wuchale",
+  "https://encyclopedia.com/people/history/african-history-biographies/menelik-ii",
+  "https://new.blackpast.org/?p=67500",
+  "https://www.thecollector.com/treaty-wuchale-bad-translation-caused-war/",
+  "https://library.au.int/fr/protectorate-paragraph-wichale-treaty-2"
+ ],
+ "numero": 21,
+ "fila": "Menelik II",
+ "proximo": "O POETA DAS MORNAS DE CABO VERDE|que escreveu mornas em crioulo na ilha Brava",
+ "thumb_ms": 94700
+}
