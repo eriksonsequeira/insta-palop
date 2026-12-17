@@ -1,20 +1,19 @@
 {
- "publicadas": [],
- "pendentes": [
+ "publicadas": [
   {
+   "numero": 1,
    "titulo": "A planta que só tem duas folhas",
    "texto": "A Welwitschia mirabilis vive no deserto do Namibe, entre Angola e a Namíbia. Tem apenas duas folhas, que crescem durante toda a vida da planta. Foi registada pela ciência em 1859, no sul de Angola. Muitos exemplares têm vários séculos.",
-   "emoji": "🌿",
    "pais": "Angola",
-   "fonte": "SANBI",
    "fontes": [
     "https://pza.sanbi.org/node/11111",
     "https://conservatory.cals.cornell.edu/plants/welwitschia-mirabilis",
     "https://herbaria.plants.ox.ac.uk/bol/plants400/Profiles/wx/Welwitschia"
    ],
-   "numero": 1,
-   "img": "c0001.jpg"
-  },
+   "ig": "18156941068545708"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "O campeão olímpico que correu descalço",
    "texto": "Nos Jogos Olímpicos de Roma, em 1960, o etíope Abebe Bikila correu a maratona descalço e venceu, com recorde mundial de 2:15:16.2. Foi o primeiro africano subsariano a ganhar ouro olímpico. Em Tóquio, em 1964, voltou a vencer.",
