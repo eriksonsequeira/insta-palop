@@ -1,0 +1,104 @@
+{
+  "id": "20261217-1201",
+  "pilar": "negocios",
+  "formato": "v2-ideias-negocio",
+  "design": {
+    "paleta": "roxo-rosa",
+    "capa": "bloco",
+    "layout": "b",
+    "fonte": "bricolage"
+  },
+  "tema": "4 ideias de negócio com tecnologia para começar em Moçambique com pouco dinheiro, copiadas de modelos que já resultam noutros países africanos (Wecyclers, Hello Tractor, Badili, Eneza)",
+  "legenda": "Ideias de negócio em Moçambique: não precisas de inventar nada. Precisas de adaptar o que já resulta ao lado.\n\nSegundo o African Youth Survey 2026, 73% dos jovens moçambicanos acham que a IA e a tecnologia vão dificultar encontrar emprego. Percebo o receio. Mas a mesma tecnologia que fecha portas também abre negócios.\n\nAs 4 ideias deste carrossel têm uma coisa em comum: já funcionam noutro país africano, com problemas muito parecidos com os de Moçambique.\n\n♻️ Lixo que vira rendimento (Wecyclers, Nigéria)\n🚜 Tratores partilhados para quem não tem dinheiro para comprar um (Hello Tractor)\n📱 Telemóveis usados com garantia, em vez de \"compra e reza\" (Badili, Quénia)\n📚 Explicações escolares que chegam a qualquer telemóvel (Eneza, Quénia)\n\nTrês regras antes de começares:\n1. Testa pequeno. Um bairro, uma aldeia, uma turma. Só depois cresces.\n2. Recebe por M-Pesa, e-Mola ou mKesh desde o primeiro dia. Fica tudo registado e ganhas confiança.\n3. Confirma licenças e regras locais (sobretudo em resíduos e revenda de telemóveis) antes de investir.\n\nComo empreendedor cabo-verdiano, vejo o mesmo nas ilhas: os melhores negócios para pequenas empresas resolvem um problema do dia a dia, não seguem modas.\n\nQual destas ideias de negócio abrias na tua cidade? Comenta NEGÓCIO e diz-me qual.\n\nGuarda este post e partilha com quem está em Moçambique a pensar empreender.\n\nFonte: Ecofin Agency, TechCrunch, MIT News, IITA, Pioneers Post",
+  "hashtags": [
+    "ideiasdenegocio",
+    "mocambique",
+    "empreendedorismoafricano",
+    "startupsafricanas",
+    "negociodigital"
+  ],
+  "fontes": [
+    "https://www.ecofinagency.com/news-digital/0812-61613-most-young-africans-use-ai-regularly-but-nearly-half-say-it-will-make-job-hunting-harder",
+    "https://news.mit.edu/index%2Ephp/2015/wecyclers-cargo-bike-recycling-nigeria-0305",
+    "https://propas.iita.org/en/solutions/contract-mechanization-apps-eg-hello-tractor/75/details/",
+    "https://techcrunch.com/2022/12/01/smartphone-re-commerce-startup-badili-raises-2-1m-pre-seed-funding",
+    "https://pioneerspost.com/news-views/20210104/the-largest-classroom-africa-how-text-messages-mean-millions-of-children-can",
+    "https://website-api.vm.co.mz/uploads/Termos_e_Condicoes_XITIQUE_M_Pesa_Portugues_543a5ff64c.pdf"
+  ],
+  "alt_text": "Ideias de negócio em Moçambique: o que já resulta — 4 modelos testados em África que cabem em Maputo, Beira ou Nampula",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "v2": {
+    "formato": "ideias-negocio",
+    "tema": "4 ideias de negócio com tecnologia para começar em Moçambique com pouco dinheiro, copiadas de modelos que já resultam noutros países africanos (Wecyclers, Hello Tractor, Badili, Eneza)",
+    "capa_titulo": "Ideias de negócio em Moçambique: o que já resulta",
+    "capa_sub": "4 modelos testados em África que cabem em Maputo, Beira ou Nampula",
+    "slides": [
+      {
+        "tipo": "dica",
+        "titulo": "Recolha de recicláveis com pontos",
+        "texto": "Para bairros sem recolha seletiva. Pagas às famílias por quilo e vendes o material a recicladoras. Em Lagos, a Wecyclers recolhe de bicicleta e dá pontos por SMS.",
+        "extra": "",
+        "url": "",
+        "chip": "Balança, carrinho e comprador",
+        "resultado": "Fecha o preço por quilo com uma recicladora",
+        "icone": "♻️"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Agente de reservas de tratores",
+        "texto": "Para zonas agrícolas. Juntas pedidos de vários camponeses e reservas o trator. Na Hello Tractor (Nigéria, Quénia), os agentes ganham uma comissão paga pelo camponês.",
+        "extra": "",
+        "url": "",
+        "chip": "Telemóvel e confiança na zona",
+        "resultado": "Encontra quem tem trator e acerta a comissão",
+        "icone": "🚜"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Telemóveis usados com garantia",
+        "texto": "Para quem quer smartphone sem pagar novo. Compras, testas, reparas e revendes com garantia. No Quénia, a Badili dá 1 ano de garantia e pede ID a quem vende.",
+        "extra": "",
+        "url": "",
+        "chip": "Técnico de confiança",
+        "resultado": "Revende 5 telemóveis testados e regista o IMEI",
+        "icone": "📱"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Explicações escolares pelo telemóvel",
+        "texto": "Para alunos e pais. Envias lições curtas e testes do programa e cobras por semana via M-Pesa ou e-Mola. No Quénia, a Eneza faz isto por SMS e chegou a 10 milhões.",
+        "extra": "",
+        "url": "",
+        "chip": "Telemóvel e uma disciplina",
+        "resultado": "Abre um grupo-piloto de Matemática da 10.ª",
+        "icone": "📚"
+      }
+    ],
+    "cta_titulo": "Guarda para quando fores começar o teu",
+    "cta_comentario": "NEGÓCIO",
+    "legenda": "Ideias de negócio em Moçambique: não precisas de inventar nada. Precisas de adaptar o que já resulta ao lado.\n\nSegundo o African Youth Survey 2026, 73% dos jovens moçambicanos acham que a IA e a tecnologia vão dificultar encontrar emprego. Percebo o receio. Mas a mesma tecnologia que fecha portas também abre negócios.\n\nAs 4 ideias deste carrossel têm uma coisa em comum: já funcionam noutro país africano, com problemas muito parecidos com os de Moçambique.\n\n♻️ Lixo que vira rendimento (Wecyclers, Nigéria)\n🚜 Tratores partilhados para quem não tem dinheiro para comprar um (Hello Tractor)\n📱 Telemóveis usados com garantia, em vez de \"compra e reza\" (Badili, Quénia)\n📚 Explicações escolares que chegam a qualquer telemóvel (Eneza, Quénia)\n\nTrês regras antes de começares:\n1. Testa pequeno. Um bairro, uma aldeia, uma turma. Só depois cresces.\n2. Recebe por M-Pesa, e-Mola ou mKesh desde o primeiro dia. Fica tudo registado e ganhas confiança.\n3. Confirma licenças e regras locais (sobretudo em resíduos e revenda de telemóveis) antes de investir.\n\nComo empreendedor cabo-verdiano, vejo o mesmo nas ilhas: os melhores negócios para pequenas empresas resolvem um problema do dia a dia, não seguem modas.\n\nQual destas ideias de negócio abrias na tua cidade? Comenta NEGÓCIO e diz-me qual.\n\nGuarda este post e partilha com quem está em Moçambique a pensar empreender.\n\nFonte: Ecofin Agency, TechCrunch, MIT News, IITA, Pioneers Post",
+    "hashtags": [
+      "ideiasdenegocio",
+      "mocambique",
+      "empreendedorismoafricano",
+      "startupsafricanas",
+      "negociodigital"
+    ],
+    "fontes": [
+      "https://www.ecofinagency.com/news-digital/0812-61613-most-young-africans-use-ai-regularly-but-nearly-half-say-it-will-make-job-hunting-harder",
+      "https://news.mit.edu/index%2Ephp/2015/wecyclers-cargo-bike-recycling-nigeria-0305",
+      "https://propas.iita.org/en/solutions/contract-mechanization-apps-eg-hello-tractor/75/details/",
+      "https://techcrunch.com/2022/12/01/smartphone-re-commerce-startup-badili-raises-2-1m-pre-seed-funding",
+      "https://pioneerspost.com/news-views/20210104/the-largest-classroom-africa-how-text-messages-mean-millions-of-children-can",
+      "https://website-api.vm.co.mz/uploads/Termos_e_Condicoes_XITIQUE_M_Pesa_Portugues_543a5ff64c.pdf"
+    ],
+    "pilar": "negocios"
+  }
+}
