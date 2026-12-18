@@ -46,23 +46,21 @@
     "https://en.wikipedia.org/wiki/Rock-Hewn_Churches,_Lalibela"
    ],
    "ig": "18354553501249583"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 5,
    "titulo": "O desenho mais antigo do mundo",
    "texto": "Na gruta de Blombos, na África do Sul, encontrou-se um padrão cruzado feito com um lápis de ocre numa pequena pedra. Tem cerca de 73 000 anos. É o desenho humano mais antigo conhecido, 30 000 anos mais velho do que os anteriores.",
-   "emoji": "🖍️",
    "pais": "África do Sul",
-   "fonte": "Nature",
    "fontes": [
     "https://pubmed.ncbi.nlm.nih.gov/30209394/",
     "https://www.cnrs.fr/en/press/discovery-earliest-drawing",
     "https://www.nationalgeographic.com/science/article/news-ancient-humans-art-hashtag-ochre-south-africa-archaeology"
    ],
-   "numero": 5,
-   "img": "c0005.jpg"
-  },
+   "ig": "17924986719497501"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "Os leões que fizeram história",
    "texto": "A 10 de dezembro de 2022, no Catar, Marrocos venceu Portugal por 1-0. Tornou-se a primeira seleção africana a chegar às meias-finais de um Mundial de futebol. O golo foi de Youssef En-Nesyri, aos 42 minutos.",
