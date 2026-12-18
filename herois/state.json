@@ -221,6 +221,12 @@
    "heroi": "Menelik II",
    "fila": "Menelik II",
    "pasta": "media/ep21-menelik-ii"
+  },
+  {
+   "numero": 22,
+   "heroi": "Eugénio Tavares",
+   "fila": "Eugénio Tavares",
+   "pasta": "media/ep22-eugenio-tavares"
   }
  ]
 }

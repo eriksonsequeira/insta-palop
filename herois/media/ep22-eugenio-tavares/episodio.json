@@ -1,0 +1,77 @@
+{
+ "heroi": "Eugénio Tavares",
+ "datas": "1867 – 1930",
+ "paises": "Cabo Verde",
+ "personagem": "Cape Verdean man of mixed African and European descent, about 40 years old, warm light brown skin, short dark wavy hair slightly receding at the temples, thick dark moustache, thoughtful deep-set dark eyes, dignified poet's expression; wears an early 1900s dark three-piece suit with high white starched collar and dark necktie, a pocket-watch chain on the waistcoat, often holding a fountain pen or a sheet of handwritten paper",
+ "titulo_ecra": "A CANÇÃO DE TODAS AS DESPEDIDAS",
+ "cenas": [
+  {
+   "texto": "Conheceu o exílio e escreveu a canção de todas as despedidas. E ela ainda se canta hoje.",
+   "ano": null,
+   "prompt": "HERO standing alone on the deck of an early 1900s sailing ship at golden sunset, looking back with longing at a green volcanic island with small white houses on the hills, wind in his coat, holding a folded sheet of paper to his chest, dramatic sky, cinematic close-medium shot, empty sea in the lower third"
+  },
+  {
+   "texto": "Chamava-se Eugénio Tavares. Nasceu em 1867, em Nova Sintra, na ilha Brava, em Cabo Verde.",
+   "ano": "1867",
+   "prompt": "Wide view of the small town of Nova Sintra on Brava island, Cape Verde, in the 1860s: colourful colonial houses with tiled roofs among flowering gardens and hibiscus, green misty volcanic mountains, the Atlantic ocean in the distance, peaceful morning light"
+  },
+  {
+   "texto": "Ficou sem o pai ainda menino, numa ilha marcada pela fome. Estudou pouco na escola, mas aprendeu quase tudo sozinho.",
+   "ano": null,
+   "prompt": "A young Cape Verdean boy of about 10, light brown skin, curly dark hair, simple 1870s shirt and trousers, sitting on a stone wall by candlelight reading an old book with no legible text, a modest stone house behind him, dry terraced hills under a starry sky, mood of determination"
+  },
+  {
+   "texto": "Tornou-se jornalista e poeta. Escrevia na língua do povo: o crioulo da Brava.",
+   "ano": null,
+   "prompt": "HERO at a wooden desk by an open window overlooking the sea, writing with a fountain pen by lamplight, sheets of paper with illegible handwriting around him, a small guitar leaning against the wall, warm late 1890s interior"
+  },
+  {
+   "texto": "Com a pena, criticou as autoridades da colónia. Acusado e perseguido, em 1900 partiu para os Estados Unidos.",
+   "ano": "1900",
+   "prompt": "HERO standing firm and dignified on a small harbour pier at dawn with a travel suitcase, looking straight ahead with a determined gaze, an early 1900s steamship waiting in the bay, distant uniformed colonial officials blurred in the background, misty light"
+  },
+  {
+   "texto": "Em New Bedford, fundou o jornal A Alvorada. Lá longe, continuou a lutar com a pena por Cabo Verde.",
+   "ano": null,
+   "prompt": "HERO in an early 1900s print shop in New Bedford, Massachusetts, proudly holding up a freshly printed newspaper with no legible text, an old printing press beside him, Cape Verdean emigrants with Black African dark brown skin and mixed-heritage features in period work clothes gathered around, smiling, brick harbour town and whaling ships visible through the window"
+  },
+  {
+   "texto": "Nas mornas, cantou o mar, o amor e a saudade. \"Hora di bai, hora di dor\" tornou-se o hino de quem parte.",
+   "ano": null,
+   "prompt": "Evening gathering in a Cape Verdean courtyard in the 1910s: HERO reciting a poem while a musician with Black African dark brown skin plays the guitar and another plays the violin, women and men in elegant period clothes listening with emotion, lanterns glowing, the moonlit sea behind"
+  },
+  {
+   "texto": "Hoje, a morna é Património da Humanidade. E o seu rosto já esteve nas notas de Cabo Verde.",
+   "ano": null,
+   "prompt": "Modern-day Cape Verde at night: a young singer with Black African dark brown skin in an elegant dress singing a morna on an outdoor stage by the sea, a guitarist beside her, a large warm painted portrait of HERO glowing on a wall behind them, audience of all ages swaying, festive lights"
+  },
+  {
+   "texto": "Eugénio Tavares. Herói de África.",
+   "ano": null,
+   "prompt": "Heroic portrait of HERO standing on a green cliff of Brava island at sunset, sheet of paper in hand, wind in his hair, looking proudly towards the horizon over the Atlantic, flowers around his feet, epic golden light"
+  }
+ ],
+ "legenda": "Escreveu a canção de despedida de todo um povo. E ainda hoje se canta. 🎶\nEugénio Tavares nasceu em 1867 na ilha Brava e aprendeu quase tudo sozinho.\nJornalista e poeta, criticou as autoridades da colónia com a pena e, perseguido, partiu em 1900 para os EUA, onde fundou o jornal A Alvorada.\nAs suas mornas em crioulo, como \"Hora di bai\", deram voz à saudade cabo-verdiana.\nQual é a morna que te faz lembrar casa? Conta-nos nos comentários 👇\nSegue @herois_africanos para conheceres mais heróis de África.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "EugenioTavares",
+  "CaboVerde",
+  "Morna",
+  "HoraDiBai",
+  "Crioulo",
+  "PALOP",
+  "HistoriaAfricana"
+ ],
+ "fontes": [
+  "https://pt.wikipedia.org/wiki/Eug%C3%A9nio_Tavares",
+  "https://en.wikipedia.org/wiki/Eug%C3%A9nio_Tavares",
+  "https://expoimprensacolonial.fcsh.unl.pt/node/949",
+  "https://www.aljazeera.com/amp/features/2021/5/23/morna-the-music-of-displacement-and-return",
+  "https://en.wikipedia.org/wiki/Mornas_(Eug%C3%A9nio_Tavares_collection)",
+  "https://core.ac.uk/download/268349831.pdf"
+ ],
+ "numero": 22,
+ "fila": "Eugénio Tavares",
+ "proximo": "A RAINHA GUERREIRA DOS HAUÇÁS|cujas muralhas de terra ainda têm o seu nome",
+ "thumb_ms": 95300
+}
