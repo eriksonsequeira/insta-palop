@@ -184,15 +184,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhDvoyaCYoC/",
    "data": "2026-12-17T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 17,
    "heroi": "Wangari Maathai",
    "fila": "Wangari Maathai",
-   "pasta": "media/ep17-wangari-maathai"
-  },
+   "pasta": "media/ep17-wangari-maathai",
+   "youtube": "https://youtube.com/shorts/jrWOa883ZdU",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DhGVFCsSY0n/",
+   "data": "2026-12-18T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 18,
    "heroi": "Rei Amador",
