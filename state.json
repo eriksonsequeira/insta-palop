@@ -1020,10 +1020,18 @@
       "pilar": "ia",
       "tema": "Opinião: as melhores ideias de negócio com IA resolvem problemas simples e aborrecidos, não exigem inventar nada (ligação às ideias #01 e #02)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261218-1807",
+      "created": "2026-12-18T18:07+00:00",
+      "tipo": "dica",
+      "modo": "info",
+      "pilar": "ia",
+      "tema": "Quick Write do Claude (17/12/2026): ditar em qualquer app no computador e deixar a IA redigir a resposta ao email",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Os GPTs reformam-se a 11/12. Esta página não: segue @erikson_sequeira.",
     "Já tens fontes favoritas. Falta a página favorita: segue @erikson_sequeira.",
     "Rótulo desta página: dicas reais, zero alcance perdido. Segue @erikson_sequeira.",
     "Muda de voz, não de página: segue @erikson_sequeira.",
@@ -1062,6 +1070,7 @@
     "Doomsday ou Dune? Aqui não tens de escolher: segue @erikson_sequeira.",
     "Sem fundo, sem ruído, só ideias nítidas: segue @erikson_sequeira.",
     "Os céticos também são bem-vindos: tira as dúvidas sobre IA a seguir @erikson_sequeira.",
-    "As vendas de telemóveis descem. Aqui só sobe o que aprendes: segue @erikson_sequeira."
+    "As vendas de telemóveis descem. Aqui só sobe o que aprendes: segue @erikson_sequeira.",
+    "Tu falas, o Claude escreve. A ti só te falta um toque em Seguir: @erikson_sequeira."
   ]
 }

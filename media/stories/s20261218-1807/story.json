@@ -1,0 +1,15 @@
+{
+  "tipo": "dica",
+  "pilar": "ia",
+  "tema": "Quick Write do Claude (17/12/2026): ditar em qualquer app no computador e deixar a IA redigir a resposta ao email",
+  "titulo": "Responde a emails só a falar: o Claude escreve por ti",
+  "texto": "Quick Write (beta, também no plano grátis) na app Claude do computador: clica onde queres escrever, mantém o atalho e diz «quinta serve, mas pode ser às 14h?». Ele redige.",
+  "destaque": "60 línguas",
+  "fonte_nome": "TechCrunch",
+  "convite_seguir": "Tu falas, o Claude escreve. A ti só te falta um toque em Seguir: @erikson_sequeira.",
+  "fontes": [
+    "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+    "https://www.digit.in/news/general/anthropic-claude-ai-now-lets-users-write-and-edit-text-without-typing-gets-more-new-features.html"
+  ],
+  "modo": "info"
+}
