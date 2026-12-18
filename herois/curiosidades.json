@@ -50,7 +50,63 @@
    ],
    "numero": 4,
    "img": "c0004.jpg"
+  },
+  {
+   "titulo": "O desenho mais antigo do mundo",
+   "texto": "Na gruta de Blombos, na África do Sul, encontrou-se um padrão cruzado feito com um lápis de ocre numa pequena pedra. Tem cerca de 73 000 anos. É o desenho humano mais antigo conhecido, 30 000 anos mais velho do que os anteriores.",
+   "emoji": "🖍️",
+   "pais": "África do Sul",
+   "fonte": "Nature",
+   "fontes": [
+    "https://pubmed.ncbi.nlm.nih.gov/30209394/",
+    "https://www.cnrs.fr/en/press/discovery-earliest-drawing",
+    "https://www.nationalgeographic.com/science/article/news-ancient-humans-art-hashtag-ochre-south-africa-archaeology"
+   ],
+   "numero": 5,
+   "img": "c0005.jpg"
+  },
+  {
+   "titulo": "Os leões que fizeram história",
+   "texto": "A 10 de dezembro de 2022, no Catar, Marrocos venceu Portugal por 1-0. Tornou-se a primeira seleção africana a chegar às meias-finais de um Mundial de futebol. O golo foi de Youssef En-Nesyri, aos 42 minutos.",
+   "emoji": "⚽",
+   "pais": "Marrocos",
+   "fonte": "Guinness World Records",
+   "fontes": [
+    "https://www.guinnessworldrecords.com/world-records/729998-first-african-national-team-to-make-it-to-the-fifa-world-cup-semi-finals",
+    "https://www.aljazeera.com/sports/2022/12/10/how-morocco-rewrote-world-cup-history-books-against-portugal",
+    "https://www.si.com/soccer/2022/12/10/portugal-morocco-world-cup-live-lineups-highlights-recap-ronaldo"
+   ],
+   "numero": 6,
+   "img": "c0006.jpg"
+  },
+  {
+   "titulo": "As ilhas que o mundo protege",
+   "texto": "Em julho de 2025, a UNESCO declarou o Arquipélago dos Bijagós Património Mundial. É o primeiro sítio da Guiné-Bissau na lista. Protege ecossistemas costeiros e marinhos únicos, onde vivem tartarugas marinhas e centenas de milhares de aves migratórias.",
+   "emoji": "🐢",
+   "pais": "Guiné-Bissau",
+   "fonte": "UNESCO",
+   "fontes": [
+    "https://whc.unesco.org/en/list/1431/documents",
+    "https://iucn.org/press-release/202507/rainforests-reefs-new-world-heritage-sites-signal-conservation-breakthroughs",
+    "https://www.npr.org/2025/07/18/nx-s1-5471428/unesco-world-heritage-sites-2025"
+   ],
+   "numero": 7,
+   "img": "c0007.jpg"
+  },
+  {
+   "titulo": "Um país, 16 línguas oficiais",
+   "texto": "A Constituição do Zimbabué, de 2013, reconhece 16 línguas oficiais. Entre elas estão o shona, o ndebele, o inglês, o tonga, o venda e até a língua gestual. É um dos países com mais línguas oficiais do mundo.",
+   "emoji": "🗣️",
+   "pais": "Zimbabué",
+   "fonte": "Constitute Project",
+   "fontes": [
+    "https://www.constituteproject.org/constitution/Zimbabwe_2017.html",
+    "https://www.unicef.org/esa/sites/unicef.org.esa/files/2018-09/UNICEF-2017-Language-and-Learning-Zimbabwe.pdf",
+    "https://www.heraldonline.co.zw/know-your-constitution-what-the-constitution-says-about-official-languages-of-zimbabwe/"
+   ],
+   "numero": 8,
+   "img": "c0008.jpg"
   }
  ],
- "n": 4
+ "n": 8
 }
