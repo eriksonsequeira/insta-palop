@@ -1,0 +1,17 @@
+{
+  "tipo": "dado",
+  "pilar": "tecnologia",
+  "tema": "Previsão Omdia: preço médio recorde dos smartphones (636 dólares) em 2027 e menos telemóveis baratos",
+  "titulo": "Telemóvel médio a 636 dólares em 2027: recorde de sempre",
+  "texto": "Previsão da Omdia: com a memória mais cara, os telemóveis abaixo de 200 dólares caem de 40,6% das vendas (2025) para 25,1% em 2027. Se o teu ainda aguenta, cuida bem dele.",
+  "destaque": "636 $",
+  "fonte_nome": "Omdia",
+  "convite_seguir": "As vendas de telemóveis descem. Aqui só sobe o que aprendes: segue @erikson_sequeira.",
+  "fontes": [
+    "https://finance.yahoo.com/technology/articles/omdia-global-smartphone-shipments-fall-102000420.html",
+    "https://en.sedaily.com/business/2026/12/17/memory-prices-hit-budget-phones-2027-shipments-to-fall",
+    "https://www.iphoneincanada.ca/2026/12/10/omdia-smartphone-shipments-below-1-billion-2027/",
+    "https://news.symplexia.com/pt-br/2026/12/tecnologia-inovacao/dispositivos/mercado-global-de-celulares-deve-ficar-abaixo-de-1-bilhao-de-unidades-em-2027/"
+  ],
+  "modo": "info"
+}
