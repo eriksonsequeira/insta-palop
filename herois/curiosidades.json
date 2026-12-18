@@ -34,23 +34,21 @@
     "https://www.metmuseum.org/perspectives/great-zimbabwe"
    ],
    "ig": "18135510461479660"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 4,
    "titulo": "Igrejas escavadas na própria rocha",
    "texto": "Em Lalibela, na Etiópia, há onze igrejas medievais talhadas na rocha vulcânica, atribuídas ao século XIII. Quatro estão totalmente separadas da rocha à volta, como blocos únicos. Ainda hoje recebem fiéis e peregrinos. São Património Mundial da UNESCO desde 1978.",
-   "emoji": "⛪",
    "pais": "Etiópia",
-   "fonte": "UNESCO",
    "fontes": [
     "https://whc.unesco.org/en/list/18",
     "https://www.metmuseum.org/essays/the-rock-hewn-churches-of-lalibela",
     "https://en.wikipedia.org/wiki/Rock-Hewn_Churches,_Lalibela"
    ],
-   "numero": 4,
-   "img": "c0004.jpg"
-  },
+   "ig": "18354553501249583"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "O desenho mais antigo do mundo",
    "texto": "Na gruta de Blombos, na África do Sul, encontrou-se um padrão cruzado feito com um lápis de ocre numa pequena pedra. Tem cerca de 73 000 anos. É o desenho humano mais antigo conhecido, 30 000 anos mais velho do que os anteriores.",
