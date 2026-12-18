@@ -1029,6 +1029,15 @@
       "pilar": "ia",
       "tema": "Quick Write do Claude (17/12/2026): ditar em qualquer app no computador e deixar a IA redigir a resposta ao email",
       "status": "publicado"
+    },
+    {
+      "id": "s20261218-2157",
+      "created": "2026-12-18T21:57+00:00",
+      "tipo": "lembrete",
+      "modo": "prox",
+      "pilar": "ia",
+      "tema": "Lembrete do vídeo da ideia de negócio #02: lojas online para as lojas do bairro",
+      "status": "rascunho"
     }
   ],
   "convites": [
