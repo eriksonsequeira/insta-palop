@@ -70,23 +70,21 @@
     "https://www.si.com/soccer/2022/12/10/portugal-morocco-world-cup-live-lineups-highlights-recap-ronaldo"
    ],
    "ig": "18142965625758697"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 7,
    "titulo": "As ilhas que o mundo protege",
    "texto": "Em julho de 2025, a UNESCO declarou o Arquipélago dos Bijagós Património Mundial. É o primeiro sítio da Guiné-Bissau na lista. Protege ecossistemas costeiros e marinhos únicos, onde vivem tartarugas marinhas e centenas de milhares de aves migratórias.",
-   "emoji": "🐢",
    "pais": "Guiné-Bissau",
-   "fonte": "UNESCO",
    "fontes": [
     "https://whc.unesco.org/en/list/1431/documents",
     "https://iucn.org/press-release/202507/rainforests-reefs-new-world-heritage-sites-signal-conservation-breakthroughs",
     "https://www.npr.org/2025/07/18/nx-s1-5471428/unesco-world-heritage-sites-2025"
    ],
-   "numero": 7,
-   "img": "c0007.jpg"
-  },
+   "ig": "17936523096164093"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "Um país, 16 línguas oficiais",
    "texto": "A Constituição do Zimbabué, de 2013, reconhece 16 línguas oficiais. Entre elas estão o shona, o ndebele, o inglês, o tonga, o venda e até a língua gestual. É um dos países com mais línguas oficiais do mundo.",
