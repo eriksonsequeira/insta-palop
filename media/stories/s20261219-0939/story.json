@@ -1,0 +1,16 @@
+{
+  "tipo": "curiosidade",
+  "pilar": "tecnologia",
+  "tema": "A Nokia nasceu em 1865 como fábrica de pasta de madeira para papel, antes de borracha, cabos e telemóveis",
+  "titulo": "Antes dos telemóveis, a Nokia fazia… pasta de papel",
+  "texto": "Em 1865, Fredrik Idestam abriu uma fábrica de pasta de madeira na Finlândia. Depois vieram botas de borracha, pneus e cabos. Os telemóveis só chegaram nos anos 80.",
+  "destaque": "1865",
+  "fonte_nome": "Wikipedia (História da Nokia)",
+  "convite_seguir": "Da pasta de papel ao telemóvel foi um salto. Seguir @erikson_sequeira é só um toque.",
+  "fontes": [
+    "https://en.wikipedia.org/wiki/History_of_Nokia",
+    "https://en.wikipedia.org/wiki/Fredrik_Idestam",
+    "https://en.wikipedia.org/wiki/Nokia"
+  ],
+  "modo": "info"
+}
