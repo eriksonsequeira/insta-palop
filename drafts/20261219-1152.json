@@ -1,0 +1,111 @@
+{
+  "id": "20261219-1152",
+  "pilar": "tecnologia",
+  "formato": "v2-noticia-explicada",
+  "design": {
+    "paleta": "terra",
+    "capa": "numero",
+    "layout": "c",
+    "fonte": "serif"
+  },
+  "tema": "Muse, o agente de IA da Meta que faz compras e tarefas por ti, espalha-se pelo mundo (UE, Brasil, Índia); a DECO testou-o e alerta: pelos termos, os erros e as perdas de dinheiro são responsabilidade do utilizador. O que mudar antes de usar.",
+  "legenda": "Agente de IA da Meta: o Muse já faz compras em teu nome e, se errar, a conta é tua.\n\nO Muse saiu nos EUA em setembro e este mês chegou à União Europeia, ao Brasil e à Índia. Em Portugal está disponível desde 7 de dezembro, para maiores de 18 anos, na app, em muse.ai e dentro do WhatsApp. Segundo estimativas da Sensor Tower, já soma cerca de 43 milhões de downloads.\n\nUm agente de IA não se fica pela resposta. Abre o teu email, mexe no calendário, preenche formulários e paga. É aqui que muda tudo: um erro de um chatbot é uma frase errada, um erro de um agente pode ser uma compra errada.\n\nA DECO PROteste analisou os termos e fez uma reserva de teste. Encontrou três coisas: o agente não explicou porque escolheu aquele alojamento, os termos põem do teu lado a responsabilidade pelos erros (incluindo perdas de dinheiro) e o uso das conversas para treinar a IA vem ligado por defeito. A DECO já levou o caso às autoridades.\n\nOutro dado: a Meta afastou do WhatsApp agentes de IA de outras empresas, como o Instinct. Quem controla a app de mensagens onde já estás tem vantagem para pôr lá o seu agente.\n\nComo empreendedor cabo-verdiano, vejo isto como um aviso para quem vende: um dia, quem compra na tua loja online pode ser um agente de inteligência artificial a comparar preços por um cliente.\n\nPara já, a regra é simples. Aprovação manual nas compras, limites de pagamento e treino desligado.\n\nGuarda este post para quando o Muse aparecer no teu WhatsApp. E comenta MUSE: deixavas uma IA pagar coisas por ti?\n\nFonte: DECO PROteste, SAPO Tek, CNN Portugal, TechCrunch",
+  "hashtags": [
+    "agentesdeia",
+    "metaai",
+    "museai",
+    "segurancadigital",
+    "comprasonline"
+  ],
+  "fontes": [
+    "https://tek.sapo.pt/noticias/internet/artigos/o-agente-de-ia-da-meta-ja-faz-compras-por-si-em-portugal-a-deco-avaliou-o-muse-e-deixa-alertas/",
+    "https://cnnportugal.iol.pt/inteligencia-artificial/muse/a-nova-ia-da-meta-pode-fazer-compras-por-si-mas-quem-paga-se-cometer-um-erro/20261218/6b24faf50cf22114c912b7e9",
+    "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+    "https://rr.pt/noticia/pais/2026/12/18/muse-da-meta-deco-alerta-para-riscos-e-responsabilidade-por-erros-da-ia/498055/"
+  ],
+  "alt_text": "Agente de IA da Meta: o Muse já compra por ti — O que é, o que a DECO descobriu e o que mudar antes de o usares",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "v2": {
+    "formato": "noticia-explicada",
+    "tema": "Muse, o agente de IA da Meta que faz compras e tarefas por ti, espalha-se pelo mundo (UE, Brasil, Índia); a DECO testou-o e alerta: pelos termos, os erros e as perdas de dinheiro são responsabilidade do utilizador. O que mudar antes de usar.",
+    "capa_titulo": "Agente de IA da Meta: o Muse já compra por ti",
+    "capa_sub": "O que é, o que a DECO descobriu e o que mudar antes de o usares",
+    "slides": [
+      {
+        "tipo": "dado",
+        "titulo": "Muse: a grande aposta da Meta em agentes",
+        "texto": "Downloads estimados desde que saiu nos EUA, em setembro. Em dezembro chegou à UE (Portugal a 7/12), ao Brasil e à Índia, também dentro do WhatsApp.",
+        "extra": "43 mi",
+        "url": "",
+        "chip": "",
+        "resultado": "Sensor Tower, via TechCrunch",
+        "icone": "📈"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "Não só conversa: faz tarefas por ti",
+        "texto": "Gere o email e o calendário, compara produtos, preenche formulários e faz compras em teu nome. Em Portugal está na app, em muse.ai e no WhatsApp, a partir dos 18 anos.",
+        "extra": "",
+        "url": "",
+        "chip": "1 min",
+        "resultado": "Percebes a diferença entre agente e chatbot",
+        "icone": "🤖"
+      },
+      {
+        "tipo": "dica",
+        "titulo": "O que a DECO viu ao testá-lo",
+        "texto": "Numa reserva simulada, o Muse sugeriu um alojamento sem dizer porquê nem com quem ia ser feito o contrato. E usar as tuas conversas para treinar a IA vem ligado.",
+        "extra": "",
+        "url": "",
+        "chip": "2 min",
+        "resultado": "Sabes onde um agente pode falhar",
+        "icone": "🔍"
+      },
+      {
+        "tipo": "erro",
+        "titulo": "Achar que, se a IA errar, paga a Meta",
+        "texto": "Pelos termos, és tu o responsável pelo que o agente faz, incluindo perdas de dinheiro, e renuncias a reclamar contra a Meta. A DECO diz que isto vai contra a lei portuguesa.",
+        "extra": "",
+        "url": "",
+        "chip": "",
+        "resultado": "Não assumes um risco que não leste",
+        "icone": "⚠️"
+      },
+      {
+        "tipo": "passo",
+        "titulo": "Antes de usares, muda isto",
+        "texto": "Desliga o treino em «Controlos de dados». Mantém a aprovação prévia de compras e define limites de pagamento. Vale para qualquer agente de IA, da Praia a Lisboa.",
+        "extra": "",
+        "url": "",
+        "chip": "5 min",
+        "resultado": "Usas o agente sem perder o controlo",
+        "icone": "🔒"
+      }
+    ],
+    "cta_titulo": "Deixavas uma IA pagar coisas por ti? Responde aí",
+    "cta_comentario": "MUSE",
+    "legenda": "Agente de IA da Meta: o Muse já faz compras em teu nome e, se errar, a conta é tua.\n\nO Muse saiu nos EUA em setembro e este mês chegou à União Europeia, ao Brasil e à Índia. Em Portugal está disponível desde 7 de dezembro, para maiores de 18 anos, na app, em muse.ai e dentro do WhatsApp. Segundo estimativas da Sensor Tower, já soma cerca de 43 milhões de downloads.\n\nUm agente de IA não se fica pela resposta. Abre o teu email, mexe no calendário, preenche formulários e paga. É aqui que muda tudo: um erro de um chatbot é uma frase errada, um erro de um agente pode ser uma compra errada.\n\nA DECO PROteste analisou os termos e fez uma reserva de teste. Encontrou três coisas: o agente não explicou porque escolheu aquele alojamento, os termos põem do teu lado a responsabilidade pelos erros (incluindo perdas de dinheiro) e o uso das conversas para treinar a IA vem ligado por defeito. A DECO já levou o caso às autoridades.\n\nOutro dado: a Meta afastou do WhatsApp agentes de IA de outras empresas, como o Instinct. Quem controla a app de mensagens onde já estás tem vantagem para pôr lá o seu agente.\n\nComo empreendedor cabo-verdiano, vejo isto como um aviso para quem vende: um dia, quem compra na tua loja online pode ser um agente de inteligência artificial a comparar preços por um cliente.\n\nPara já, a regra é simples. Aprovação manual nas compras, limites de pagamento e treino desligado.\n\nGuarda este post para quando o Muse aparecer no teu WhatsApp. E comenta MUSE: deixavas uma IA pagar coisas por ti?\n\nFonte: DECO PROteste, SAPO Tek, CNN Portugal, TechCrunch",
+    "hashtags": [
+      "agentesdeia",
+      "metaai",
+      "museai",
+      "segurancadigital",
+      "comprasonline"
+    ],
+    "fontes": [
+      "https://tek.sapo.pt/noticias/internet/artigos/o-agente-de-ia-da-meta-ja-faz-compras-por-si-em-portugal-a-deco-avaliou-o-muse-e-deixa-alertas/",
+      "https://cnnportugal.iol.pt/inteligencia-artificial/muse/a-nova-ia-da-meta-pode-fazer-compras-por-si-mas-quem-paga-se-cometer-um-erro/20261218/6b24faf50cf22114c912b7e9",
+      "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "https://rr.pt/noticia/pais/2026/12/18/muse-da-meta-deco-alerta-para-riscos-e-responsabilidade-por-erros-da-ia/498055/"
+    ],
+    "pilar": "tecnologia"
+  }
+}
