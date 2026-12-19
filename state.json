@@ -1056,10 +1056,18 @@
       "pilar": "tecnologia",
       "tema": "A Nokia nasceu em 1865 como fábrica de pasta de madeira para papel, antes de borracha, cabos e telemóveis",
       "status": "publicado"
+    },
+    {
+      "id": "s20261219-1314",
+      "created": "2026-12-19T13:15+00:00",
+      "tipo": "ideia",
+      "modo": "info",
+      "pilar": "negocios",
+      "tema": "Ideia de negócio: formação prática de IA de 2 h dada dentro das pequenas empresas (o fosso entre pessoas e empresas que usam IA em Portugal)",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Rótulo desta página: dicas reais, zero alcance perdido. Segue @erikson_sequeira.",
     "Muda de voz, não de página: segue @erikson_sequeira.",
     "A Google mede os teus cliques. Aqui medes a tua evolução: segue @erikson_sequeira.",
     "Move os projetos para o Claude. E o polegar para Seguir: @erikson_sequeira.",
@@ -1098,6 +1106,7 @@
     "Os céticos também são bem-vindos: tira as dúvidas sobre IA a seguir @erikson_sequeira.",
     "As vendas de telemóveis descem. Aqui só sobe o que aprendes: segue @erikson_sequeira.",
     "Tu falas, o Claude escreve. A ti só te falta um toque em Seguir: @erikson_sequeira.",
-    "Da pasta de papel ao telemóvel foi um salto. Seguir @erikson_sequeira é só um toque."
+    "Da pasta de papel ao telemóvel foi um salto. Seguir @erikson_sequeira é só um toque.",
+    "As empresas ficaram nos 19,6%. Tu podes ir à frente: segue @erikson_sequeira."
   ]
 }

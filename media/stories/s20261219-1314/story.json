@@ -1,0 +1,17 @@
+{
+  "tipo": "ideia",
+  "pilar": "negocios",
+  "tema": "Ideia de negócio: formação prática de IA de 2 h dada dentro das pequenas empresas (o fosso entre pessoas e empresas que usam IA em Portugal)",
+  "titulo": "54,4% das pessoas usam IA. Só 19,6% das empresas. Há aqui negócio",
+  "texto": "Vai às oficinas, clínicas e contabilistas e ensina a equipa, em 2 h, 5 tarefas reais com IA. Cobras por sessão + dúvidas por WhatsApp ao mês. O IAPMEI testa algo parecido.",
+  "destaque": "Um portátil",
+  "fonte_nome": "INE / Eurostat (ECO) e IAPMEI (programa AI Dive for Business, Shaken Academy)",
+  "convite_seguir": "As empresas ficaram nos 19,6%. Tu podes ir à frente: segue @erikson_sequeira.",
+  "fontes": [
+    "https://tek.sapo.pt/noticias/computadores/artigos/ia-ganha-mais-terreno-no-dia-a-dia-dos-portugueses-do-que-no-trabalho-uso-para-fins-pessoais-chega-aos-502/",
+    "https://eco.sapo.pt/2026/12/15/ia-chega-a-mais-empresas-europeias-mas-portugal-continua-a-perder-terreno/",
+    "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/ha-mais-empresas-a-usar-ia-mas-portugal-continua-na-cauda-da-europa",
+    "https://portugal.gov.pt/gc25/comunicacao/comunicados/projeto-piloto-de-capacitacao-em-ia-para-micro-e-pme-arranca-na-regiao-de-leiria-com-50-participantes"
+  ],
+  "modo": "info"
+}
