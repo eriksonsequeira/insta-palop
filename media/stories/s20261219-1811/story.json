@@ -1,0 +1,17 @@
+{
+  "tipo": "ferramenta",
+  "pilar": "ia",
+  "tema": "Modo Imersivo dos resumos em áudio do Gemini Notebook (ex-NotebookLM, 16/12/2026): notas e PDFs viram programa de rádio com música, efeitos e várias vozes",
+  "titulo": "O teu PDF aborrecido pode virar um programa de rádio",
+  "texto": "Gemini Notebook (ex-NotebookLM): carregas notas ou PDFs e o novo modo Imersivo cria um áudio com música, efeitos e várias vozes. Beta, +18, a chegar aos poucos.",
+  "destaque": "16/12",
+  "fonte_nome": "Google",
+  "convite_seguir": "O teu PDF vira rádio. Este Story vira hábito se seguires @erikson_sequeira.",
+  "fontes": [
+    "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+    "https://thenextweb.com/news/google-gemini-notebook-immersive-audio-overviews-beta",
+    "https://9to5google.com/2026/12/16/gemini-notebook-immersive-audio-overviews/",
+    "https://en.wikipedia.org/wiki/NotebookLM"
+  ],
+  "modo": "info"
+}

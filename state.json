@@ -1074,10 +1074,18 @@
       "pilar": "ia",
       "tema": "Pergunta aos seguidores: que pessoa conhecida, como familiar ou amigo com restaurante ou loja, precisava das ideias #01 ou #02",
       "status": "publicado"
+    },
+    {
+      "id": "s20261219-1811",
+      "created": "2026-12-19T18:12+00:00",
+      "tipo": "ferramenta",
+      "modo": "info",
+      "pilar": "ia",
+      "tema": "Modo Imersivo dos resumos em áudio do Gemini Notebook (ex-NotebookLM, 16/12/2026): notas e PDFs viram programa de rádio com música, efeitos e várias vozes",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Muda de voz, não de página: segue @erikson_sequeira.",
     "A Google mede os teus cliques. Aqui medes a tua evolução: segue @erikson_sequeira.",
     "Move os projetos para o Claude. E o polegar para Seguir: @erikson_sequeira.",
     "Os cortes acertam no ritmo. Acerta tu no botão Seguir: @erikson_sequeira.",
@@ -1116,6 +1124,7 @@
     "As vendas de telemóveis descem. Aqui só sobe o que aprendes: segue @erikson_sequeira.",
     "Tu falas, o Claude escreve. A ti só te falta um toque em Seguir: @erikson_sequeira.",
     "Da pasta de papel ao telemóvel foi um salto. Seguir @erikson_sequeira é só um toque.",
-    "As empresas ficaram nos 19,6%. Tu podes ir à frente: segue @erikson_sequeira."
+    "As empresas ficaram nos 19,6%. Tu podes ir à frente: segue @erikson_sequeira.",
+    "O teu PDF vira rádio. Este Story vira hábito se seguires @erikson_sequeira."
   ]
 }
