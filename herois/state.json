@@ -195,15 +195,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhGVFCsSY0n/",
    "data": "2026-12-18T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 18,
    "heroi": "Rei Amador",
    "fila": "Rei Amador",
-   "pasta": "media/ep18-rei-amador"
-  },
+   "pasta": "media/ep18-rei-amador",
+   "youtube": "https://youtube.com/shorts/arXQwRmAJCQ",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DhI4DpQgGhv/",
+   "data": "2026-12-19T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 19,
    "heroi": "Kwame Nkrumah",
