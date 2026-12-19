@@ -1083,6 +1083,15 @@
       "pilar": "ia",
       "tema": "Modo Imersivo dos resumos em áudio do Gemini Notebook (ex-NotebookLM, 16/12/2026): notas e PDFs viram programa de rádio com música, efeitos e várias vozes",
       "status": "publicado"
+    },
+    {
+      "id": "s20261219-2158",
+      "created": "2026-12-19T21:59+00:00",
+      "tipo": "dica",
+      "modo": "prox",
+      "pilar": "ia",
+      "tema": "Dica complementar à ideia #01: antes de criar o assistente, ver as mensagens do restaurante e anotar as 10 perguntas mais repetidas",
+      "status": "rascunho"
     }
   ],
   "convites": [
