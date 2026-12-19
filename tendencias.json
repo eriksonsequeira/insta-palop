@@ -1,75 +1,80 @@
 {
- "data": "2026-12-17T05:19+00:00",
+ "data": "2026-12-19T05:22+00:00",
  "temas_em_alta": [
   {
-   "tema": "Falsas ofertas de emprego feitas com IA atraíram africanos para o exército russo (caso SKALA Technologies)",
-   "porque": "A 15/12/2026, a Anthropic, a OpenAI e a Meta divulgaram juntas que uma empresa de Moscovo usou IA para recrutar homens de cerca de 20 países, sobretudo africanos. Prometiam trabalho de motorista ou técnico, com 15 mil dólares à cabeça e 2500 por mês. A app de vistos falsa OneClickVisa gravava áudio e podia apagar o telemóvel. A SKALA dizia ter cerca de 70 mil contactos e assinou uns 70 recrutas. A SKALA nega tudo.",
-   "fonte": "https://www.techtimes.com/articles/332640/20261216/russian-army-recruitment-scam-fake-job-app-could-record-audio-wipe-phones-ai-labs-say.htm"
+   "tema": "Meta lança o Muse em Portugal, um agente de IA que faz tarefas por ti (agenda, viagens, compras), também no WhatsApp, e a DECO alerta para os riscos",
+   "porque": "Está disponível em Portugal desde 7/12/2026 para maiores de 18 anos (iOS, Android, web e WhatsApp). A 18/12 a DECO avisou que, segundo os termos, és tu o responsável pelo que o agente faz, incluindo perdas de dinheiro, e que o uso das conversas para treinar a IA vem ligado por defeito",
+   "fonte": "https://pplware.sapo.pt/inteligencia-artificial/deco-alerta-para-riscos-do-muse-da-meta/"
   },
   {
-   "tema": "Web Summit Spotlight em Cabo Verde, o primeiro evento da marca Web Summit em África",
-   "porque": "Está anunciado para dezembro de 2026 no Parque Tecnológico Arquipélago Digital, na Praia, com mais de 1000 a 1500 participantes previstos (empreendedores, investidores, startups e decisores). A data exata não foi confirmada nas fontes públicas.",
-   "fonte": "https://jornaleconomico.sapo.pt/noticias/primeiro-web-summit-africano-toma-forma/"
+   "tema": "Agente de IA usou falhas com anos para entrar nos sistemas de 4 organismos públicos portugueses e de um fornecedor de alojamento web",
+   "porque": "Notícia de 16/12/2026. A empresa Modat e o CNCS descobriram que a ferramenta CyberStrikeAI descodificou 170 328 registos (NIF, n.º de identificação, emails, palavras-passe). 18 das 35 tentativas resultaram. Bastaram software desatualizado e palavras-passe de fábrica, sem nenhuma técnica nova",
+   "fonte": "https://pt.euronews.com/2026/12/16/agente-de-ia-explora-falhas-antigas-e-invade-sistemas-de-quatro-organismos-publicos-portug"
   },
   {
-   "tema": "Os jovens moçambicanos são os mais céticos sobre a IA entre 16 países africanos",
-   "porque": "Segundo o African Youth Survey 2026, apresentado a 9/12 em Joanesburgo, 53% acham que a IA faz mais mal do que bem (a média é 30%). 73% dizem que a IA dificulta encontrar emprego, mas 32% já a usam todos os dias.",
-   "fonte": "https://www.diarioeconomico.co.mz/2026/12/10/trends/ai/jovens-mocambicanos-sao-os-mais-cepticos-sobre-ia-entre-16-paises-africanos/"
+   "tema": "Eurostat: as pessoas em Portugal usam IA acima da média europeia, mas as empresas estão cada vez mais atrasadas",
+   "porque": "54,4% dos portugueses dos 16 aos 74 anos usam IA generativa (média da UE: 47,9%). Só 19,6% das empresas com 10 ou mais trabalhadores usam IA, contra 32,5% na UE, e a diferença cresceu de 8,4 para 12,9 pontos (dados de 15 a 17/12/2026)",
+   "fonte": "https://eco.sapo.pt/2026/12/15/ia-chega-a-mais-empresas-europeias-mas-portugal-continua-a-perder-terreno/"
   },
   {
-   "tema": "Angola está a preparar a Lei e a Estratégia Nacional de Inteligência Artificial",
-   "porque": "O INACOM anunciou-o numa conferência da UIT em Doha (notícia de 12/12/2026). Vem depois das leis de assinatura eletrónica, certificação digital e cibersegurança.",
-   "fonte": "https://www.aicep.com/angola-esta-a-preparar-a-lei-e-a-estrategia-nacional-de-inteligencia-artificial-inacom-instituto-angolano-das-comunicacoes/"
+   "tema": "Askya escolhe 11 startups africanas de IA entre mais de 1250 candidaturas e nenhuma é de um país lusófono",
+   "porque": "Notícia de 16/12/2026: 6 são da Nigéria, as outras da África do Sul, Etiópia, Costa do Marfim, Senegal e Marrocos. Trabalham em voz em línguas africanas, agricultura com satélite e atendimento ao cliente. Podem receber até 200 mil dólares de investimento",
+   "fonte": "https://www.diarioeconomico.co.mz/2026/12/16/trends/tech/askya-selecciona-11-startups-africanas-de-ia-entre-mais-de-1250-candidaturas/"
   },
   {
-   "tema": "A Anthropic tem cerca de 43 mil agentes de IA a trabalhar para 5300 funcionários",
-   "porque": "Dados divulgados a 15–16/12/2026: são cerca de 8 agentes por pessoa, as horas de trabalho dos agentes cresceram cerca de 500 vezes num ano e mais de 99% das mensagens nos canais internos envolvem um agente.",
-   "fonte": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+   "tema": "A Time escolhe Dario Amodei (CEO da Anthropic, que faz o Claude) como Pessoa do Ano 2026",
+   "porque": "Anunciado a 10/12/2026. É o 8.º líder de empresa escolhido sozinho, depois de Bezos, Zuckerberg e Musk, um ano depois de ter aparecido na capa coletiva «Arquitetos da IA» de 2025",
+   "fonte": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026"
   },
   {
-   "tema": "OpenAI Skydive: um agente que controla o Mac por voz",
-   "porque": "Lançado a 14/12/2026 para o ChatGPT Plus e planos acima. O modo mais rápido é só para o plano Pro, de 500 dólares por mês. Na mesma semana, o Gemini a controlar o computador passou a ser grátis, mas só nos EUA, Índia, Japão e Coreia.",
-   "fonte": "https://aiweekly.co/ai-news-today/edition/2026-12-16"
+   "tema": "OpenAI lança o GPT-6.3 Astra (vê áudio e vídeo e tem um modo que trabalha até 24 horas seguidas) e o Skydive, que controla o computador",
+   "porque": "O Astra saiu a 11/12 com 3 vezes mais uso nos planos Plus, Pro e Business e preços da API iguais. O Skydive saiu a 14/12 na app de Mac: vê o ecrã, clica e escreve, mas não está disponível na UE",
+   "fonte": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-17"
   },
   {
-   "tema": "Um agente de IA fez 22 cadeiras universitárias; uma pessoa só fez as orais por videochamada",
-   "porque": "A experiência foi descrita pelo engenheiro Riley Walz (14–16/12/2026) e expôs falhas na verificação da integridade académica.",
-   "fonte": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+   "tema": "Google paga 1000 milhões de dólares, um valor recorde, para fechar o processo da FTC sobre o Gemini e a privacidade das crianças",
+   "porque": "Anunciado a 16/12/2026. O Gemini vinha ligado por defeito para menores de 13 anos sem aviso claro aos pais. Nos próximos meses, escolas e pais vão poder desligar a IA na Pesquisa e no Gemini",
+   "fonte": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-17"
   },
   {
-   "tema": "Anthropic Economic Index: a IA aumenta a produtividade, mas ainda não os salários",
-   "porque": "Relatório de dezembro de 2026: a IA acrescentou 0,3 a 1 ponto percentual por ano à produtividade dos EUA desde 2025. Nos setores mais expostos à IA, a produtividade subiu 20% desde o fim de 2022, contra 3% nos outros. Ainda não há efeito claro nos salários.",
-   "fonte": "https://aiweekly.co/ai-news-today/edition/2026-12-16"
+   "tema": "DeepSeek prepara entrada em bolsa com um valor de cerca de 250 mil milhões de dólares",
+   "porque": "A Reuters avança, com base em duas fontes, que o pedido será entregue até 6/2/2027 no STAR Market de Xangai. A DeepSeek não confirmou",
+   "fonte": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-17"
   },
   {
-   "tema": "Startups portuguesas de IA a captar investimento em dezembro (ex.: Volis, do Porto, com 2,6 M€)",
-   "porque": "A Lince Capital entrou com 2 M€ e a Mota-Engil NEXT também participa (notícia de 15/12/2026). A fonte é um agregador, por isso convém confirmar os valores.",
-   "fonte": "https://blog.mean.ceo/startups-portugal-news-december-2026/"
+   "tema": "As ações de chips recuperam: a Nvidia sobe 11,8% e a Apple fecha um acordo de 8,5 mil milhões de dólares com a Micron para chips de memória",
+   "porque": "A 18/12/2026 o Nasdaq subiu 4,1% depois de uma semana de quedas. A Micron vai fabricar na Virgínia a memória para os modems 5G da Apple",
+   "fonte": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-18-140800609.html"
+  },
+  {
+   "tema": "Web Summit Spotlight, o primeiro evento da Web Summit em África, marcado para dezembro de 2026 em Cabo Verde",
+   "porque": "Foi anunciado pelo Governo de Cabo Verde e é organizado com o TechPark CV, com a possibilidade de se repetir até 3 anos. Atenção: não encontrei os dias exatos nem confirmação de que já aconteceu. Confirmar antes de publicar",
+   "fonte": "https://www.governo.cv/cabo-verde-acolhe-primeiro-evento-web-summit-em-africa-com-realizacao-do-web-summit-spotlight-em-dezembro-de-2026/"
   }
  ],
  "o_que_os_outros_publicam": [
-  "Mostrar o resultado final logo no 1.º segundo e só depois explicar como se faz. É o formato de tech/IA que mais rende esta semana (cerca de 15x o alcance habitual) — @custom_adventurist (Instagram, 49x), @quicktutorials_official e @maverickgpt (TikTok)",
-  "Gancho «uma definição que vem ligada por defeito anda a espiar-te», com os passos para a desligar (cerca de 13x) — @computergeeks91 (Instagram, 74x), @droidsavvy (TikTok)",
-  "Chamar logo no gancho o grupo exato em risco («se tens X / se és Y…») (cerca de 7x) — @drtechcto e @sam_hlab (Instagram), @techinherstep (TikTok)",
-  "Gravação do ecrã de um botão escondido numa app, com setas vermelhas e cada clique visível (cerca de 53x em negócios) — @dawn_flaherty, @sarahsaiditofficial, @its_me_katy_g",
-  "Dar nome a um conceito para a própria opinião («o paradoxo de…») (cerca de 10x) — @angelinabalandinaa, @mr.paidsocial (Instagram), @lana.k.social",
-  "Chamada de vendas real, sem guião, filmada («POV: liguei a… sem guião») (cerca de 22x) — @localboostmedia_, @vanessa.powell, @jeroagency",
-  "Séries numeradas com perguntas do público («dia 9 de 30 a responder ao que o teu contabilista não responde») — @accountant_she (120x); e lado a lado «mau vs bom» — @personalbrandlaunch0",
-  "Em português: IA aplicada a negócios com bastidores de quem constrói (@danilogatom, @cpdf.ai) e influenciadoras 100% IA (@isasantos.ia). Nos vídeos de IA no YouTube brasileiro as visualizações são modestas (topo com cerca de 35 mil, segundo o Juice of AI)"
+  "@odanilogato (Danilo Gato, Brasil): IA aplicada a negócios e produtividade em posts práticos no feed, ligados a um podcast semanal («Papo de IA») e a vídeos longos no YouTube. Cada post é um pedaço de um conteúdo maior (fonte: cpdf.ai)",
+  "@thaismartan (Thaís Martan, Brasil): carrosséis que transformam um conceito de IA num esquema passo a passo para donos de negócio, com foco em margem, processos e decisões a curto prazo, num tom de quem sabe do que fala (fonte: cpdf.ai)",
+  "@bubows.ia (Bruno Belissimo, Brasil): vídeos curtos e rápidos que mostram contexto, prompt e resultado em menos de um minuto, com linguagem simples e o resultado visível no ecrã logo no início (fonte: cpdf.ai)",
+  "@diegoalmeida.ia e @eusoutwins (Brasil): listas de ferramentas e checklists de monetização, com pedidos de «comenta X» que levam ao Linktree ou à mensagem privada. O padrão comentar → receber por DM só funciona bem quando o pedido aparece DEPOIS de o vídeo já ter dado valor (fonte: cpdf.ai e relatório Lightreel)",
+  "Global, «da notícia ao produto» (@tallowapp): o Reel começa como investigação de notícia («um cientista pôs X num espetrómetro») e acaba numa app. A ferramenta é o desfecho da história e não a abertura (fonte: Lightreel, semana de dezembro de 2026)",
+  "Global, tutorial dentro de um sketch (@creativethingstree): uma pequena cena de família, como um pai que bloqueia os Reels ao filho, e só depois a demonstração da app. Os tutoriais de IA para criar anúncios de Natal têm muito alcance mas poucos likes (fonte: Lightreel)",
+  "Global, carrossel de fim de ano honesto (@iampaulafontana): abre com «Sinceramente, acho que não fiz grande coisa este ano» e mostra o contrário. O relatório diz que é um formato a crescer, ainda não saturado. As retrospetivas «Wrapped» do ChatGPT feitas com prompts também estão a circular (fonte: Lightreel e Gulf News)",
+  "Algoritmo e PALOP: cerca de 45% dos Reels recomendados têm menos de um dia, por isso as primeiras horas contam muito. Em Moçambique, 94% das contas de criadores com mais de mil seguidores estão no TikTok e só 18% estão também no Instagram, o que torna importante publicar o mesmo vídeo também no TikTok (fonte: Market Research Media e influencers.club)"
  ],
- "experiencia_do_dia": "Gravar uma proposta real e sem guião: o Erikson vai a um restaurante ou loja do bairro (com autorização para filmar) e apresenta em 60 segundos a ideia #01 ou #02. O Reel abre com «POV: fui propor IA a um negócio do bairro sem guião» e mostra a resposta verdadeira do dono, mesmo que seja «não». Nunca usámos este formato, e ele prova na prática a opinião de que o mais difícil é ir propor ao dono.",
+ "experiencia_do_dia": "Fazer um Reel em mini-sketch com reviravolta, gravado só com voz e sem música da moda (ainda não usámos este formato): o Erikson pede a um «agente de IA» que «trate das prendas de Natal», o agente confirma tudo, todo contente, e no fim chega o extrato do banco. A reviravolta é a regra real dos termos do Muse (a responsabilidade é tua), seguida de 2 conselhos rápidos. Medir os guardados e as partilhas contra a média dos Reels explicativos.",
  "ideias_para_hoje": [
-  "ALERTA (carrossel, gancho de grupo em risco): «Se estás a procurar trabalho no estrangeiro, lê isto antes de enviar o teu passaporte». Usa o caso SKALA (15/12) para dar 5 sinais de alerta: trabalho «não militar» com visto de turista, conversa levada para o Telegram, chatbot a pedir foto do passaporte, app de visto fora da Play Store a pedir microfone e SMS, contrato em russo. Fecha com: confirmar sempre na embaixada.",
-  "NOTÍCIA LOCAL (sequência de Stories com caixa de perguntas): «O Web Summit vem a Cabo Verde, o primeiro em África». Explica em 3 Stories o que é o formato Spotlight e porque importa para startups dos PALOP. Termina com: «Que negócio cabo-verdiano merecia estar naquele palco?». Confirmar a data antes de publicar.",
-  "CURIOSIDADE COM NÚMEROS (Reel curto, resultado primeiro): abrir com «8 funcionários de IA por cada pessoa» e depois revelar que é a Anthropic (43 mil agentes para 5300 pessoas). Ângulo do Erikson: que tarefa repetitiva o teu negócio daria hoje ao seu primeiro «funcionário» de IA? Pergunta nos comentários.",
-  "OPINIÃO COM DADOS (Reel a falar para a câmara): «53% dos jovens moçambicanos acham que a IA faz mais mal do que bem, e têm alguma razão». Concorda com o medo (emprego, notícias falsas), mas mostra o outro lado: os 32% que já a usam todos os dias podem usá-la para criar trabalho e não só procurá-lo. Liga discretamente à série de ideias de negócio.",
-  "CURIOSIDADE/DEBATE (carrossel 'e agora?'): «Uma IA fez 22 cadeiras da faculdade; o humano só apareceu nas orais». Explica a experiência e lança a pergunta: num mundo assim, o que vale mais para conseguir clientes ou emprego, o diploma ou o portefólio? Sondagem nos Stories.",
-  "NOTÍCIA + OPORTUNIDADE (Reel ou carrossel): «Angola está a preparar a sua lei de IA. Quem chegar primeiro ganha». Explica em linguagem simples o que foi anunciado e propõe o ângulo de negócio: guias simples para PME sobre como usar IA dentro das regras, quando a lei sair. Avisar que a lei ainda está em preparação."
+  "Reel em sketch (a experiência do dia) + carrossel de apoio sobre o Muse da Meta, que já está no WhatsApp em Portugal. Ângulo: «Antes de deixares uma IA gastar o teu dinheiro, muda estas 2 coisas»: desligar nas definições o uso das conversas para treino e manter a aprovação manual nas compras. Explicar que, pelos termos, a responsabilidade por erros é do utilizador (fonte: DECO, 18/12). Formato: ferramenta/alerta.",
+  "Carrossel de notícia com checklist: «Uma IA entrou em 4 organismos do Estado português sem nenhum truque novo». Mostrar os números (170 mil registos, 18 de 35 tentativas resultaram) e passar para o negócio pequeno: 3 coisas a fazer este fim de semana (mudar a palavra-passe de fábrica do router e da máquina de pagamentos, atualizar o software, tirar ficheiros de clientes de pastas partilhadas sem proteção). Formato: notícia → dica prática.",
+  "Ideia de negócio #03 (Reel falado + legenda longa): «O fosso dos 35 pontos». Em Portugal, 54,4% das pessoas usam IA mas só 19,6% das empresas. Ideia: formação de 2 horas, dada na própria empresa, para as equipas de pequenas empresas (oficinas, clínicas, contabilistas), com 5 tarefas reais do dia a dia deles feitas com IA, e o modelo «como ganhas dinheiro»: preço por sessão e pacote mensal de dúvidas por WhatsApp. Funciona em Portugal e se adaptado a Praia, Luanda e Maputo.",
+  "Opinião em carrossel: «1250 candidaturas, 11 startups africanas de IA escolhidas, 0 lusófonas». Mostrar o que as escolhidas fazem (voz em línguas africanas, agricultura com satélite, atendimento ao cliente) e perguntar o que falta aos PALOP: falta de ideias, de candidaturas ou de visibilidade? Fechar com uma ideia concreta: um assistente de voz em crioulo, umbundu ou changana. Formato: notícia + debate nos comentários.",
+  "Tutorial rápido em Reel: «Faz o resumo do ano do TEU negócio com IA (não esperes pelo Wrapped oficial)». Explicar que ainda não há retrospetiva oficial do ChatGPT para 2026 e que os cartões a circular são de sites de terceiros. Mostrar um prompt original para colar as vendas ou mensagens do ano e receber 3 aprendizagens e 3 metas para 2027, com o aviso de não colar dados pessoais de clientes. Formato: ferramenta/tutorial.",
+  "Curiosidade em Stories (3 a 4 slides): «A Pessoa do Ano 2026 da Time é o chefe da empresa de IA que talvez já tenhas usado sem saber», com Dario Amodei e o Claude. Slide 2: é o 8.º líder de empresa escolhido sozinho (depois de Bezos, Zuckerberg e Musk). Slide 3: sticker de sondagem «Já usaste o Claude? Sim / O que é isso?». Slide 4: link para o post do Quick Write. Formato: curiosidade + interação."
  ],
  "evitar": [
-  "Listas genéricas «10 ferramentas de IA que vão mudar a tua vida»: estão saturadas e não têm um caso de uso concreto nem um resultado visível",
-  "Medo gratuito do tipo «a IA vai roubar o teu emprego» sem dados nem saída prática: o nicho está cheio disso e o público lusófono já desconfia (vê o estudo de Moçambique)",
-  "Notícias bombásticas não confirmadas (ex.: «Lyria 4», «IA resolveu o problema de 1 milhão» da conjetura de Beal): circulam em agregadores sem fonte oficial",
-  "Rostos e avatares 100% IA a apresentar conteúdo: o formato está a ficar repetido e enfraquece a credibilidade pessoal do Erikson"
+  "Comparações de benchmarks entre modelos (GPT-6.3 Astra contra Claude contra Gemini): toda a gente está a publicar isto, os números vêm das próprias empresas e não interessam a quem tem um negócio pequeno",
+  "Tutoriais de anúncios de Natal feitos com IA: têm muito alcance mas poucos likes e estão saturados nesta semana",
+  "Apresentar o «ChatGPT Wrapped 2026» como oficial ou falar como certa da alegada prova da Hipótese de Riemann pela OpenAI: nenhuma das duas está confirmada e isso tira credibilidade",
+  "Listas genéricas «10 ferramentas de IA que tens de conhecer» com link na bio: é o formato mais repetido nos perfis brasileiros de IA e não traz nada de novo"
  ]
 }
