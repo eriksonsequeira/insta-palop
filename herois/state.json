@@ -213,15 +213,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhI4DpQgGhv/",
    "data": "2026-12-19T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 19,
    "heroi": "Kwame Nkrumah",
    "fila": "Kwame Nkrumah",
-   "pasta": "media/ep19-kwame-nkrumah"
-  },
+   "pasta": "media/ep19-kwame-nkrumah",
+   "youtube": "https://youtube.com/shorts/9_DZPkwnfwM",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DhLdrtmTXiz/",
+   "data": "2026-12-20T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 20,
    "heroi": "Josina Machel",
