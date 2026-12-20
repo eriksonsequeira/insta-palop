@@ -1128,6 +1128,15 @@
       "pilar": "tecnologia",
       "tema": "O QR code foi criado em 1994 por Masahiro Hara (Denso) para seguir peças de automóveis, com a ideia tirada do jogo Go",
       "status": "publicado"
+    },
+    {
+      "id": "s20261220-2236",
+      "created": "2026-12-20T22:37+00:00",
+      "tipo": "pergunta",
+      "modo": "prox",
+      "pilar": "ia",
+      "tema": "Pergunta aos seguidores: se tivessem de escolher, começavam pela ideia #01 (restaurantes) ou pela #02 (lojas do bairro) e porquê",
+      "status": "rascunho"
     }
   ],
   "convites": [
