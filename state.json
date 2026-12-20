@@ -1101,10 +1101,18 @@
       "pilar": "tecnologia",
       "tema": "ChatGPT ganha videochamada em direto com o GPT-Live-1.2 (18/12/2026): vê pela câmara e pelo ecrã partilhado",
       "status": "publicado"
+    },
+    {
+      "id": "s20261220-1317",
+      "created": "2026-12-20T13:17+00:00",
+      "tipo": "hype",
+      "modo": "info",
+      "pilar": "ia",
+      "tema": "Vídeos virais do GPT-6.3 Astra (ler lábios, adivinhar códigos) testados pelo The Verge: quase tudo falhou",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Move os projetos para o Claude. E o polegar para Seguir: @erikson_sequeira.",
     "Os cortes acertam no ritmo. Acerta tu no botão Seguir: @erikson_sequeira.",
     "O Reflect mostra onde vai o teu tempo. Investe-o bem: segue @erikson_sequeira.",
     "15 segundos chegam para um anúncio. Basta 1 para seguires @erikson_sequeira.",
@@ -1143,6 +1151,7 @@
     "Da pasta de papel ao telemóvel foi um salto. Seguir @erikson_sequeira é só um toque.",
     "As empresas ficaram nos 19,6%. Tu podes ir à frente: segue @erikson_sequeira.",
     "O teu PDF vira rádio. Este Story vira hábito se seguires @erikson_sequeira.",
-    "Aponta a câmara ao botão Seguir: o resto explica-te @erikson_sequeira."
+    "Aponta a câmara ao botão Seguir: o resto explica-te @erikson_sequeira.",
+    "A IA não te lê os lábios, mas aqui lês tudo verificado: segue @erikson_sequeira."
   ]
 }

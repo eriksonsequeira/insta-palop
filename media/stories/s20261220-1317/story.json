@@ -1,0 +1,17 @@
+{
+  "tipo": "hype",
+  "pilar": "ia",
+  "tema": "Vídeos virais do GPT-6.3 Astra (ler lábios, adivinhar códigos) testados pelo The Verge: quase tudo falhou",
+  "titulo": "Vídeo viral: a nova IA lê lábios? O teste diz que não",
+  "texto": "Vídeos virais diziam que a nova IA da OpenAI lê lábios e adivinha códigos. O The Verge testou: falhou. Só leu a escrita pelo movimento da caneta. Antes de partilhar, desconfia.",
+  "destaque": "Mito",
+  "fonte_nome": "The Verge",
+  "convite_seguir": "A IA não te lê os lábios, mas aqui lês tudo verificado: segue @erikson_sequeira.",
+  "fontes": [
+    "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+    "https://aiweekly.co/alerts/openais-gpt-63-astra-viral-surveillance-clips-mostly-hype",
+    "https://explainx.ai/blog/verge-tested-viral-gpt-6-3-astra-surveillance-clips-handwriting-lip-reading-passwords-december-2026",
+    "https://aiweekly.co/ai-news-today/edition/2026-12-18"
+  ],
+  "modo": "info"
+}
