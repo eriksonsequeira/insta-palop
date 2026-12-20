@@ -1092,10 +1092,18 @@
       "pilar": "ia",
       "tema": "Dica complementar à ideia #01: antes de criar o assistente, ver as mensagens do restaurante e anotar as 10 perguntas mais repetidas",
       "status": "publicado"
+    },
+    {
+      "id": "s20261220-0945",
+      "created": "2026-12-20T09:45+00:00",
+      "tipo": "noticia",
+      "modo": "info",
+      "pilar": "tecnologia",
+      "tema": "ChatGPT ganha videochamada em direto com o GPT-Live-1.2 (18/12/2026): vê pela câmara e pelo ecrã partilhado",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "A Google mede os teus cliques. Aqui medes a tua evolução: segue @erikson_sequeira.",
     "Move os projetos para o Claude. E o polegar para Seguir: @erikson_sequeira.",
     "Os cortes acertam no ritmo. Acerta tu no botão Seguir: @erikson_sequeira.",
     "O Reflect mostra onde vai o teu tempo. Investe-o bem: segue @erikson_sequeira.",
@@ -1134,6 +1142,7 @@
     "Tu falas, o Claude escreve. A ti só te falta um toque em Seguir: @erikson_sequeira.",
     "Da pasta de papel ao telemóvel foi um salto. Seguir @erikson_sequeira é só um toque.",
     "As empresas ficaram nos 19,6%. Tu podes ir à frente: segue @erikson_sequeira.",
-    "O teu PDF vira rádio. Este Story vira hábito se seguires @erikson_sequeira."
+    "O teu PDF vira rádio. Este Story vira hábito se seguires @erikson_sequeira.",
+    "Aponta a câmara ao botão Seguir: o resto explica-te @erikson_sequeira."
   ]
 }

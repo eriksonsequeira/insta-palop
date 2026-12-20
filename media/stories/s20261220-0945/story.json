@@ -1,0 +1,15 @@
+{
+  "tipo": "noticia",
+  "pilar": "tecnologia",
+  "tema": "ChatGPT ganha videochamada em direto com o GPT-Live-1.2 (18/12/2026): vê pela câmara e pelo ecrã partilhado",
+  "titulo": "O ChatGPT já vê pela câmara do teu telemóvel, em direto",
+  "texto": "A OpenAI lançou a 18/12 o GPT-Live-1.2: apontas a câmara ou partilhas o ecrã e conversas com a IA sobre o que ela vê. Ex.: traduzir um menu. Só nos planos pagos.",
+  "destaque": "18/12",
+  "fonte_nome": "TechCrunch",
+  "convite_seguir": "Aponta a câmara ao botão Seguir: o resto explica-te @erikson_sequeira.",
+  "fontes": [
+    "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+    "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/"
+  ],
+  "modo": "info"
+}
