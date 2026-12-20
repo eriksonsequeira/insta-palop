@@ -1,0 +1,17 @@
+{
+  "tipo": "curiosidade",
+  "pilar": "tecnologia",
+  "tema": "O QR code foi criado em 1994 por Masahiro Hara (Denso) para seguir peças de automóveis, com a ideia tirada do jogo Go",
+  "titulo": "O QR code com que pagas nasceu de um jogo de tabuleiro",
+  "texto": "Em 1994, Masahiro Hara, engenheiro da Denso, criou o QR code para seguir peças de automóveis. A ideia veio-lhe a jogar Go ao almoço: pedras pretas e brancas num tabuleiro.",
+  "destaque": "1994",
+  "fonte_nome": "IEEE Spectrum",
+  "convite_seguir": "Este não precisa de câmara: um toque em Seguir e @erikson_sequeira entra no teu jogo.",
+  "fontes": [
+    "https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code",
+    "https://en.wikipedia.org/wiki/Masahiro_Hara",
+    "https://epo.org/learning-events/european-inventor/finalists/2014/hara.html",
+    "https://www.thestar.com.my/news/true-or-not/2025/11/25/quickcheck-was-the-invention-of-the-qr-code-inspired-by-a-board-game"
+  ],
+  "modo": "info"
+}
