@@ -1,0 +1,83 @@
+{
+ "heroi": "Agostinho Neto",
+ "datas": "1922 – 1979",
+ "paises": "Angola",
+ "personagem": "Black African man in his early 50s, dark brown skin, short black curly hair slightly receding at the temples, a few grey strands, neat thin black mustache, calm intellectual face with gentle but determined eyes, wearing thick dark-rimmed rectangular glasses, dressed in a 1970s dark grey suit, white shirt and dark tie, sometimes carrying a small notebook and pen",
+ "titulo_ecra": "DE PRESO A PAI DA NAÇÃO",
+ "cenas": [
+  {
+   "texto": "Um poeta preso tornou-se o pai de uma nação. Como?",
+   "ano": null,
+   "prompt": "Dramatic low-angle portrait of HERO standing tall and dignified at dawn, holding a small notebook and pen, golden sunrise light behind him over Luanda bay with palm trees and colonial-era rooftops, confident hopeful gaze toward the horizon, clear empty sky in the lower third"
+  },
+  {
+   "texto": "Chamava-se Agostinho Neto. Nasceu em 1922, em Kaxicane, Ícolo e Bengo, Angola.",
+   "ano": "1922",
+   "prompt": "Peaceful rural village of Kaxicane in Ícolo e Bengo, Angola, 1920s, small houses with thatched roofs among baobab trees and green fields near the Bengo river, Black African villagers with dark brown skin in simple period clothing, warm morning light"
+  },
+  {
+   "texto": "Filho de um pastor metodista, cresceu entre livros e fé. Partiu para Portugal para estudar Medicina.",
+   "ano": null,
+   "prompt": "A Black African boy with dark brown skin, about ten years old, in a clean white shirt and shorts, reading a book by lamplight beside his father, a Black African Methodist pastor with dark brown skin in a dark suit, inside a simple wooden house in 1930s Angola; through the window a ship on the sea at sunset"
+  },
+  {
+   "texto": "Em Lisboa, ao lado de Amílcar Cabral, sonhava com uma África livre. E escrevia poemas de esperança.",
+   "ano": null,
+   "prompt": "Young HERO in his late twenties with a 1940s suit, sitting at a café table in old Lisbon with a group of young Black African students with dark brown skin in period suits, talking passionately, HERO writing in a notebook, cobbled street and tram outside at dusk"
+  },
+  {
+   "texto": "A polícia política prendeu-o várias vezes. Em 1960, prenderam-no em Luanda e desterraram-no para Cabo Verde.",
+   "ano": "1960",
+   "prompt": "HERO standing upright with calm dignity on the deck of a ship, looking at volcanic mountain islands of Cape Verde rising from the Atlantic ocean, dramatic clouds, wind in his jacket, solitary and determined, no other people"
+  },
+  {
+   "texto": "Sob pressão internacional, saiu da prisão para residência fixa. Em 1962, fugiu de Portugal com a família e assumiu a liderança do MPLA.",
+   "ano": "1962",
+   "prompt": "HERO in a long coat walking at night along a quiet harbour with his wife, a woman in a 1960s coat and headscarf, holding the hands of two small children, soft lamplight, a boat waiting, tense but hopeful atmosphere"
+  },
+  {
+   "texto": "Durante anos, guiou a luta pela liberdade. A 11 de novembro de 1975, proclamou a independência de Angola.",
+   "ano": "1975",
+   "prompt": "HERO standing at a podium on a stage at night in Luanda, arms raised in triumph, a huge joyful crowd of Black African people with dark brown skin in 1970s clothing celebrating below, fireworks lighting the sky, no flags, no text"
+  },
+  {
+   "texto": "Foi o primeiro Presidente do país. Morreu em 1979, mas os seus versos continuam vivos.",
+   "ano": "1979",
+   "prompt": "HERO seated at a wooden desk in a modest presidential office, writing poetry by the light of a desk lamp, window open to the night lights of Luanda, pages without readable text scattered softly, contemplative and serene mood"
+  },
+  {
+   "texto": "Hoje, o dia em que nasceu é o Dia do Herói Nacional em Angola.",
+   "ano": null,
+   "prompt": "Modern Luanda waterfront on a sunny day, Black African children and young people with dark brown skin in contemporary colourful clothes reading poetry together and smiling, a large bronze statue of HERO in the background against blue sky, no text"
+  },
+  {
+   "texto": "Agostinho Neto. Herói de África.",
+   "ano": null,
+   "prompt": "Heroic portrait of HERO standing on a hill overlooking Angola at golden sunset, rolling savanna, baobab trees and the distant city, wind gently moving his jacket, proud and peaceful expression, open sky in the lower third"
+  }
+ ],
+ "legenda": "Um poeta preso pela polícia política tornou-se o pai de uma nação. 🇦🇴\nAgostinho Neto nasceu em 1922, em Kaxicane, Angola. Estudou Medicina em Portugal, escreveu versos de esperança e foi preso várias vezes pela PIDE, chegando a ser desterrado para Cabo Verde.\nEm 1962 fugiu com a família, passou a liderar o MPLA e, a 11 de novembro de 1975, proclamou a independência de Angola.\nHoje, o dia em que nasceu é o Dia do Herói Nacional em Angola.\nConheces algum poema de Agostinho Neto? Deixa-o nos comentários 👇\nSegue @herois_africanos para mais histórias que a escola não te contou.",
+ "hashtags": [
+  "AgostinhoNeto",
+  "Angola",
+  "HeroisDeAfrica",
+  "HistoriaAfricana",
+  "PALOP",
+  "Independencia",
+  "PoesiaAfricana",
+  "CaboVerde"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Agostinho_Neto",
+  "https://www.infopedia.pt/apoio/artigos/$agostinho-neto",
+  "https://www.museudoaljube.pt/en/2024/09/17/agostinho-neto-2/",
+  "https://poetryfoundation.org/poets/agostinho-neto",
+  "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/neto-antonio-agostinho-1922-1979",
+  "https://www.universalis.fr/encyclopedie/agostinho-neto/",
+  "https://www.marxists.org/portugues/dicionario/verbetes/n/neto_agostinho.htm"
+ ],
+ "numero": 24,
+ "fila": "Agostinho Neto",
+ "proximo": "A VOZ QUE DESAFIOU O APARTHEID|a primeira africana a ganhar um Grammy",
+ "thumb_ms": 96300
+}
