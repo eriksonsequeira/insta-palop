@@ -1,0 +1,80 @@
+{
+ "heroi": "Miriam Makeba",
+ "datas": "1932 – 2008",
+ "paises": "África do Sul",
+ "personagem": "Miriam Makeba as an adult woman in her early 30s (1960s), Black African, dark brown skin, warm radiant smile, high cheekbones, expressive dark eyes, short natural afro hair worn close to the head, large gold hoop earrings, layered traditional South African beaded necklaces in white, red and blue, elegant long dress in bold African print fabric, graceful and confident posture of a world-famous singer",
+ "titulo_ecra": "PRESA COM 18 DIAS DE VIDA",
+ "cenas": [
+  {
+   "texto": "Com dezoito dias de vida, já estava numa prisão. E a sua voz abalou um regime.",
+   "ano": null,
+   "prompt": "HERO standing alone on a grand concert stage under a single golden spotlight, singing passionately into a vintage 1960s microphone, eyes closed, one hand raised, dark theatre background with warm light rays, powerful and dignified, empty lower third of the frame"
+  },
+  {
+   "texto": "Chamava-se Miriam Makeba. Nasceu em 1932, perto de Joanesburgo, na África do Sul.",
+   "ano": "1932",
+   "prompt": "Wide view of a 1930s township near Johannesburg at sunrise, small houses with corrugated iron roofs, dusty streets, Black African families with dark brown skin in period clothing starting their day, golden morning light, hopeful atmosphere"
+  },
+  {
+   "texto": "A mãe foi presa por vender cerveja caseira. A bebé ficou seis meses na cela com ela.",
+   "ano": null,
+   "prompt": "A tender moment: a Black African mother with dark brown skin, dressed in a simple 1930s dress and headscarf, sitting calmly on a bench in a plain bare room with a small barred window, holding her newborn baby wrapped in a blanket close to her chest, soft beam of light through the window, love and resilience"
+  },
+  {
+   "texto": "Cresceu sob o apartheid, a cantar. Em 1959, um filme levou-a ao mundo.",
+   "ano": "1959",
+   "prompt": "HERO in her twenties in a 1950s township shebeen-style room, singing with a small group of Black African musicians with dark brown skin playing guitar and saxophone, a vintage film camera on a tripod filming her, warm lamplight, joyful energy"
+  },
+  {
+   "texto": "Em 1960, a mãe morreu. Ao tentar voltar, descobriu que o passaporte tinha sido anulado.",
+   "ano": "1960",
+   "prompt": "HERO standing in a 1960s airport hall, holding a closed small passport in her hand, looking out a large window at an airplane on the runway, sad but firm expression, dignified posture, muted blue tones"
+  },
+  {
+   "texto": "Foram cerca de trinta anos de exílio. Nas Nações Unidas, denunciou o apartheid.",
+   "ano": null,
+   "prompt": "HERO standing at a speaker's podium in a large modern 1960s international assembly hall, speaking with conviction, diplomats in suits of many origins listening attentively in rows, wooden panels and soft light, no signs or text"
+  },
+  {
+   "texto": "Em 1966, com Harry Belafonte, foi a primeira artista africana a ganhar um Grammy. Com Pata Pata, pôs o mundo a dançar.",
+   "ano": "1966",
+   "prompt": "HERO on a glamorous 1960s stage holding a golden gramophone-shaped trophy, beaming with joy, an audience of diverse people dancing happily in front of the stage, colourful stage lights, celebratory atmosphere"
+  },
+  {
+   "texto": "Vários países lhe deram passaporte. Em 1990, incentivada por Mandela, voltou finalmente a casa.",
+   "ano": "1990",
+   "prompt": "HERO, now an older woman in her late 50s with short grey natural hair and beaded necklaces, stepping out of an airport into the South African sunshine, arms open wide, crowd of Black African people with dark brown skin welcoming her with joy, flowers and smiles"
+  },
+  {
+   "texto": "Chamaram-lhe Mama África. Provou que uma canção pode vencer o medo.",
+   "ano": null,
+   "prompt": "Silhouette-style scene of HERO singing on a hilltop at sunset over a vast African landscape, crowds of Black African people with dark brown skin of all ages singing together below her, warm orange and gold sky, sense of unity and legacy"
+  },
+  {
+   "texto": "Miriam Makeba. Heroína de África.",
+   "ano": null,
+   "prompt": "Majestic portrait of HERO smiling proudly, wearing her beaded necklaces and gold hoop earrings, against a glowing golden African sunset sky, soft musical notes of light floating in the air, empty lower third"
+  }
+ ],
+ "legenda": "Com 18 dias de vida, já estava numa prisão. 🎶\nMiriam Makeba nasceu em 1932 na África do Sul. Em 1960, o regime do apartheid anulou-lhe o passaporte e ela viveu 30 anos no exílio.\nDenunciou o apartheid nas Nações Unidas, foi a primeira artista africana a ganhar um Grammy e pôs o mundo a dançar com \"Pata Pata\".\nVoltou a casa em 1990. Para sempre, a \"Mama África\".\nQual é a tua canção preferida da Miriam Makeba? Conta-nos nos comentários! 👇\nSegue @herois_africanos para conheceres mais heróis do nosso continente.",
+ "hashtags": [
+  "MiriamMakeba",
+  "MamaAfrica",
+  "HeroisDeAfrica",
+  "AfricaDoSul",
+  "HistoriaAfricana",
+  "PALOP",
+  "PataPata",
+  "Antiapartheid"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Miriam_Makeba",
+  "https://sahistory.org.za/people/miriam-makeba",
+  "https://www.archives.gov/research/african-americans/individuals/miriam-makeba",
+  "https://www.blackpast.org/gah/makeba-miriam-1932-2008"
+ ],
+ "numero": 25,
+ "fila": "Miriam Makeba",
+ "proximo": "O SÁBIO DE TOMBUCTU|que perdeu cerca de 1600 livros ao ser exilado",
+ "thumb_ms": 92900
+}
