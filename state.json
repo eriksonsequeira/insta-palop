@@ -1173,6 +1173,15 @@
       "pilar": "negocios",
       "tema": "O Slack nasceu do chat interno de um jogo falhado (Glitch, da Tiny Speck) e foi vendido à Salesforce por 27,7 mil milhões de dólares",
       "status": "publicado"
+    },
+    {
+      "id": "s20261221-2204",
+      "created": "2026-12-21T22:04+00:00",
+      "tipo": "reflexao",
+      "modo": "prox",
+      "pilar": "ia",
+      "tema": "Opinião: nas ideias #01 e #02 o difícil não é a IA, é ter coragem de ir propor ao negócio do bairro",
+      "status": "rascunho"
     }
   ],
   "convites": [
