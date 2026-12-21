@@ -105,23 +105,21 @@
     "https://www.atlasobscura.com/places/the-equator-sao-tome"
    ],
    "ig": "17993649774089473"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 10,
    "titulo": "O milésimo tesouro do mundo",
    "texto": "A 22 de junho de 2014, o Delta do Okavango, no Botsuana, tornou-se o 1000.º sítio da lista do Património Mundial da UNESCO. É um delta enorme que corre para o interior, sem nunca chegar ao mar.",
-   "emoji": "🐘",
    "pais": "Botsuana",
-   "fonte": "UNESCO",
    "fontes": [
     "https://whc.unesco.org/en/news/1159",
     "https://iucn.org/node/13441",
     "https://www.smithsonianmag.com/smart-news/unesco-just-announced-1000th-world-heritage-site-180951919/"
    ],
-   "numero": 10,
-   "img": "c0010.jpg"
-  },
+   "ig": "18143964637712290"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "A avó que tem 3,2 milhões de anos",
    "texto": "A 24 de novembro de 1974, em Hadar, na Etiópia, foi descoberta Lucy: um esqueleto de Australopithecus afarensis com cerca de 3,2 milhões de anos. Na Etiópia chamam-lhe Dinkinesh, que significa «és maravilhosa».",
