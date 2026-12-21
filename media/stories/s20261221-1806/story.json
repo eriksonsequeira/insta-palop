@@ -1,0 +1,17 @@
+{
+  "tipo": "curiosidade",
+  "pilar": "negocios",
+  "tema": "O Slack nasceu do chat interno de um jogo falhado (Glitch, da Tiny Speck) e foi vendido à Salesforce por 27,7 mil milhões de dólares",
+  "titulo": "O Slack nasceu de um jogo que falhou",
+  "texto": "A Tiny Speck lançou o jogo Glitch em 2011. Fracassou e fechou em 2012. Sobrou o chat interno da equipa: virou o Slack, que a Salesforce comprou em 2021 por 27,7 mil milhões de dólares.",
+  "destaque": "27,7 mil M$",
+  "fonte_nome": "TechCrunch",
+  "convite_seguir": "Do jogo falhado ao chat milionário: o próximo plot twist está em @erikson_sequeira.",
+  "fontes": [
+    "https://techcrunch.com/2019/05/30/the-slack-origin-story",
+    "https://en.wikipedia.org/wiki/Glitch_(video_game)",
+    "https://salesforce.com/news/salesforce-in-the-news/salesforce-completes-27-7b-slack-acquisition",
+    "https://www.engadget.com/slack-salesforce-acquisition-complete-060457876.html"
+  ],
+  "modo": "info"
+}

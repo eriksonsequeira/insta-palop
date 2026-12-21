@@ -1164,10 +1164,18 @@
       "pilar": "ia",
       "tema": "Dica complementar à ideia #01: definir quando o assistente do restaurante passa a conversa a uma pessoa (alergias, queixas, grupos grandes)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261221-1806",
+      "created": "2026-12-21T18:07+00:00",
+      "tipo": "curiosidade",
+      "modo": "info",
+      "pilar": "negocios",
+      "tema": "O Slack nasceu do chat interno de um jogo falhado (Glitch, da Tiny Speck) e foi vendido à Salesforce por 27,7 mil milhões de dólares",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Pergunta em voz alta onde há dicas destas. Resposta: segue @erikson_sequeira.",
     "O fundo sai da foto. Tu ficas em primeiro plano: segue @erikson_sequeira.",
     "A tua marca ganha estilo próprio. O teu feed ganha esta página: segue @erikson_sequeira.",
     "Na foto, só muda o que tocas. Aqui, toca em Seguir: @erikson_sequeira.",
@@ -1206,6 +1214,7 @@
     "A IA não te lê os lábios, mas aqui lês tudo verificado: segue @erikson_sequeira.",
     "Este não precisa de câmara: um toque em Seguir e @erikson_sequeira entra no teu jogo.",
     "Brinquedo que fala demais, não. Aqui só o que interessa: segue @erikson_sequeira.",
-    "Investimento mínimo, retorno diário: um toque em Seguir @erikson_sequeira."
+    "Investimento mínimo, retorno diário: um toque em Seguir @erikson_sequeira.",
+    "Do jogo falhado ao chat milionário: o próximo plot twist está em @erikson_sequeira."
   ]
 }
