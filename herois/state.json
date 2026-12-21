@@ -224,15 +224,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhLdrtmTXiz/",
    "data": "2026-12-20T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 20,
    "heroi": "Josina Machel",
    "fila": "Josina Machel",
-   "pasta": "media/ep20-josina-machel"
-  },
+   "pasta": "media/ep20-josina-machel",
+   "youtube": "https://youtube.com/shorts/3LKztBEgIOI",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DhOBxtduaqB/",
+   "data": "2026-12-21T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 21,
    "heroi": "Menelik II",
