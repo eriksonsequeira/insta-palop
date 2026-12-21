@@ -1146,10 +1146,18 @@
       "pilar": "ia",
       "tema": "Amazon, Walmart, Macy's e eBay retiram brinquedos com chatbot de IA após testes da PIRG (facas, lixívia, temas sexuais)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261221-1316",
+      "created": "2026-12-21T13:17+00:00",
+      "tipo": "dado",
+      "modo": "info",
+      "pilar": "tecnologia",
+      "tema": "Financiamento de startups africanas jan.–nov. 2026: Nigéria lidera com 877 M$, PALOP fora do top 5 (TechCabal)",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "15 segundos chegam para um anúncio. Basta 1 para seguires @erikson_sequeira.",
     "Pergunta em voz alta onde há dicas destas. Resposta: segue @erikson_sequeira.",
     "O fundo sai da foto. Tu ficas em primeiro plano: segue @erikson_sequeira.",
     "A tua marca ganha estilo próprio. O teu feed ganha esta página: segue @erikson_sequeira.",
@@ -1188,6 +1196,7 @@
     "Aponta a câmara ao botão Seguir: o resto explica-te @erikson_sequeira.",
     "A IA não te lê os lábios, mas aqui lês tudo verificado: segue @erikson_sequeira.",
     "Este não precisa de câmara: um toque em Seguir e @erikson_sequeira entra no teu jogo.",
-    "Brinquedo que fala demais, não. Aqui só o que interessa: segue @erikson_sequeira."
+    "Brinquedo que fala demais, não. Aqui só o que interessa: segue @erikson_sequeira.",
+    "Investimento mínimo, retorno diário: um toque em Seguir @erikson_sequeira."
   ]
 }
