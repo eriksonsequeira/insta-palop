@@ -117,23 +117,21 @@
     "https://www.smithsonianmag.com/smart-news/unesco-just-announced-1000th-world-heritage-site-180951919/"
    ],
    "ig": "18143964637712290"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 11,
    "titulo": "A avó que tem 3,2 milhões de anos",
    "texto": "A 24 de novembro de 1974, em Hadar, na Etiópia, foi descoberta Lucy: um esqueleto de Australopithecus afarensis com cerca de 3,2 milhões de anos. Na Etiópia chamam-lhe Dinkinesh, que significa «és maravilhosa».",
-   "emoji": "🦴",
    "pais": "Etiópia",
-   "fonte": "National Geographic",
    "fontes": [
     "https://education.nationalgeographic.org/resource/lucy-discovered-africa",
     "https://www.history.com/this-day-in-history/lucy-fossil-discovered",
     "https://www.livescience.com/archaeology/human-evolution/science-history-iconic-lucy-fossil-discovered-transforming-our-understanding-of-human-evolution-nov-24-1974"
    ],
-   "numero": 11,
-   "img": "c0011.jpg"
-  },
+   "ig": "18358231423269283"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "A mesquita refeita todos os anos",
    "texto": "A Grande Mesquita de Djenné, no Mali, é o maior edifício de adobe do mundo. A estrutura atual foi concluída em 1907. Todos os anos, antes das chuvas, a comunidade junta-se numa festa, o crépissage, para lhe dar nova camada de barro.",
