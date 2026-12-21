@@ -1,75 +1,75 @@
 {
- "data": "2026-12-20T05:23+00:00",
+ "data": "2026-12-21T05:26+00:00",
  "temas_em_alta": [
   {
-   "tema": "Nova regra do Instagram e do Facebook: imagens realistas feitas com IA passam a precisar de rótulo",
-   "porque": "Foi anunciada pela Meta a 2/12/2026. Antes só o vídeo e o áudio realistas precisavam de rótulo, agora as imagens também. Os posts sem rótulo deixam de ser recomendados a quem não segue a conta, e quem repete pode ficar com o perfil inteiro sem recomendações. Ilustrações e edições pequenas não contam.",
-   "fonte": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/"
+   "tema": "OpenAI lança o Skydive: o ChatGPT passa a controlar o Mac em tempo real, por voz ou texto",
+   "porque": "Lançado a 14/12/2026 com o GPT-6.1 Terra. A OpenAI diz que é mais de 10 vezes mais rápido do que o modo anterior de uso do computador e pede confirmação antes de enviar mensagens ou apagar ficheiros. Só está disponível para utilizadores Pro fora do EEE, do Reino Unido e da Suíça, e para Business Premium. Fica de fora quem está em Portugal; Windows chega «em breve».",
+   "fonte": "https://macrumors.com/2026/12/14/openai-skydive-real-time-mac-control"
   },
   {
-   "tema": "Roubo de cripto bate recorde de cerca de 10 mil milhões de dólares em 2026",
-   "porque": "Segundo a Chainalysis, citada pela Cointelegraph a 17/12, o valor roubado praticamente duplicou em relação aos cerca de 3,4 mil milhões de 2025. Os hackers ligados à Coreia do Norte foram o maior motor e o maior ataque do ano foi à Binance. A CertiK aponta um valor um pouco mais baixo (9,6 mil milhões).",
-   "fonte": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis"
+   "tema": "Google aceita pagar mil milhões de dólares à FTC por ter aberto o Gemini a crianças com menos de 13 anos sem consentimento dos pais",
+   "porque": "Proposta de acordo anunciada a 16/12/2026, a maior multa de sempre ao abrigo da COPPA. A Google tem de criar uma versão do Gemini para menores de 13 e deixar pais e escolas desligarem as funções de IA, incluindo os AI Overviews na pesquisa.",
+   "fonte": "https://www.mediapost.com/publications/article/420161/ftc-fines-google-1b-over-gemini-chatbot-for-child.html"
   },
   {
-   "tema": "Muse, o agente de IA da Meta que age por ti, chegou a Portugal e a DECO deixa avisos",
-   "porque": "Está disponível na UE desde 7/12/2026 para maiores de 18 anos. Abre sites, preenche formulários e pode fazer compras por ti. A DECO PROteste avisa que pode perceber mal uma instrução ou escolher uma oferta errada. O Idec (Brasil) alerta para o acesso a emails, agenda e compras.",
-   "fonte": "https://www.deco.proteste.pt/tecnologia/computadores/noticias/muse-ai-novo-agente-meta-promete-tomar-conta-vida-utilizador"
+   "tema": "Dario Amodei (CEO da Anthropic) é a Pessoa do Ano 2026 da revista Time",
+   "porque": "Anunciado a 10/12/2026. É o único escolhido, depois de os «Arquitetos da IA» terem sido escolhidos em grupo em 2025. A Time apresenta-o pelo lado da promessa e pelo do perigo da IA. Continua a gerar debate esta semana, depois da entrevista de Amodei ao 60 Minutes.",
+   "fonte": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026"
   },
   {
-   "tema": "Google vai pagar uma multa recorde de mil milhões de dólares nos EUA por causa do Gemini e das crianças",
-   "porque": "A FTC anunciou o acordo a 16/12/2026. Em causa estão o Gemini e o chatbot da Pesquisa, que ficaram ativos por defeito para menores de 13 anos sem aviso claro nem consentimento. A Google promete que pais e escolas vão poder desligar a IA na Pesquisa e no Gemini.",
-   "fonte": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-17"
+   "tema": "«ChatGPT Wrapped 2026»: as pessoas fazem a retrospetiva do ano com prompts e sites de terceiros, porque a OpenAI ainda não lançou a oficial",
+   "porque": "A versão oficial de 2025 saiu a 22/12/2025. Para 2026 ainda não há anúncio (verificação de 14–15/12). Circulam cartões não oficiais, e há avisos de privacidade sobre carregar a exportação das conversas em sites de terceiros.",
+   "fonte": "https://gulfnews.com/technology/chatgpt-wrapped-2026-what-happened-to-your-year-end-recap-1.500784088"
   },
   {
-   "tema": "OpenAI lança o GPT-6.3 Astra e o Skydive, que mexe no computador por ti",
-   "porque": "O Astra saiu a 11/12: aceita áudio e vídeo diretamente e tem um modo Persistent que trabalha até 24 h no mesmo problema. Quem paga Plus, Pro ou Business tem 3x mais uso. O Skydive (14/12, app de Mac) vê o ecrã, clica e escreve, mas está limitado aos planos Pro (fora do EEE, Reino Unido e Suíça) e Business Premium.",
-   "fonte": "https://goremy.ai/blog/articles/ai-news-this-week-2026-12-17"
+   "tema": "Angola: a faturação eletrónica passa a ser obrigatória para todas as empresas dos regimes geral e simplificado do IVA a 1 de janeiro de 2027",
+   "porque": "A AGT exige um software certificado, as chaves de faturação do portal e a comunicação das faturas em tempo real. Os novos grandes contribuintes têm até 31/12/2026. Já aderiram voluntariamente 28.949 contribuintes, que emitem entre 250 mil e 500 mil faturas eletrónicas por dia (Diário Económico, 8/12/2026).",
+   "fonte": "https://www.diarioeconomico.co.mz/2026/12/08/mundo/angola/angola-facturacao-electronica-torna-se-obrigatoria-para-todas-as-empresas-a-partir-de-janeiro/"
   },
   {
-   "tema": "Angola está a preparar uma lei e uma estratégia nacional de inteligência artificial",
-   "porque": "O ministro das Telecomunicações anunciou-o numa conferência da UIT em Doha (notícia de 12/12/2026). No mesmo mês, a Forbes África Lusófona (18/12) publicou o alerta de um especialista angolano: a IA obriga as empresas a repensar a gestão para chegarem competitivas a 2027.",
-   "fonte": "https://www.aicep.com/angola-esta-a-preparar-a-lei-e-a-estrategia-nacional-de-inteligencia-artificial-inacom-instituto-angolano-das-comunicacoes/"
+   "tema": "Cabo Verde recebe em dezembro de 2026 o primeiro Web Summit Spotlight em África",
+   "porque": "Organizado com o Parque Tecnológico de Cabo Verde, num formato mais pequeno pensado para ligar startups locais a investidores internacionais. O Governo criou uma comissão organizadora em maio. Não confirmei os dias exatos nem o local.",
+   "fonte": "https://www.inforpress.cv/en/article-8597"
   },
   {
-   "tema": "Estudo Microsoft: o Brasil usa mais IA no trabalho do que a média mundial",
-   "porque": "Divulgado a 17/12/2026. 20,2% da população brasileira em idade ativa usa IA generativa, contra 18,8% no resto do mundo, e 27% dos utilizadores brasileiros são avançados (16% no mundo). 29% dos funcionários usam IA que a empresa não autorizou.",
-   "fonte": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/19/brasil-usa-mais-ia-trabalho-media-mundial"
+   "tema": "IA africana em línguas locais: a startup Cynoia lança o assistente Hannibal AI com tradução para wolof, suaíli, hauçá, iorubá e zulu",
+   "porque": "Noticiado a 9/12/2026. A Cynoia foi fundada em 2022 na Tunísia e tem mais de 7.000 utilizadores, sobretudo na África Ocidental. Na mesma semana, a Anthropic lançou em beta (17/12) a tradução ao vivo do Claude nas 50 línguas de voz que suporta. Fica a pergunta: quando chegam o crioulo e as línguas dos PALOP?",
+   "fonte": "https://www.diarioeconomico.co.mz/2026/12/09/trends/ai/startup-africana-lanca-assistente-de-ia-que-integra-linguas-locais/"
   },
   {
-   "tema": "Paradoxo: quem usa mais IA diz que tem mais trabalho, não menos",
-   "porque": "É o estudo Wellhub/QuestionPro, com 5.021 trabalhadores em 10 países, noticiado pelo Diário Económico de Moçambique a 15/12/2026. 40% dos utilizadores avançados dizem que a IA lhes aumentou o trabalho (15% entre os principiantes) e 24% têm sintomas diários de burnout. 34% dizem que a empresa não tem política de IA. Nas empresas com regras claras, 77% sentem-se resilientes; nas outras, 39%.",
-   "fonte": "https://www.diarioeconomico.co.mz/2026/12/15/negocios/carreiras/estudo-revela-aumento-da-sobrecarga-entre-utilizadores-de-ia/"
+   "tema": "IA nas folhas de cálculo e nos orçamentos: o Gemini Helium chega ao Google Sheets e o Claude Sheets fica disponível também no plano grátis",
+   "porque": "O Gemini Helium começou a chegar ao Sheets a 18/12. O Claude Sheets saiu da beta a 17/12 e vai chegar a todos os planos, incluindo o grátis. Além disso, o ChatGPT (Plus, Pro e Business) já pode enviar emails a fornecedores e juntar orçamentos. São ferramentas práticas para pequenos negócios.",
+   "fonte": "https://www.lilachbullock.com/ai-news-this-week-for-small-business-20-december-2026/"
   },
   {
-   "tema": "Debate em Cabo Verde: a IA pode criar uma nova desigualdade e dependência tecnológica",
-   "porque": "Artigo de opinião de João Vieira-Baptista no jornal A Nação a 19/12/2026. Diz que Cabo Verde arrisca ser só consumidor de IA estrangeira e que setores como a banca, os seguros, a contabilidade e a administração pública podem ser automatizados. Pede uma estratégia nacional que envolva também a diáspora.",
-   "fonte": "https://www.anacao.cv/noticia/2026/12/19/a-ia-e-a-nova-geografia-da-desigualdade/"
+   "tema": "Financiamento de startups africanas em 2026: a Nigéria lidera com 877 milhões de dólares e o Quénia é 4.º com 327 milhões",
+   "porque": "Balanço da TechCabal de 17/12/2026 (dados de janeiro a novembro). Os PALOP não aparecem entre os destinos principais, o que dá um ângulo lusófono óbvio.",
+   "fonte": "https://techcabal.com/2026/12/17/african-tech-funding-2026/"
   }
  ],
  "o_que_os_outros_publicam": [
-  "Mostrar o resultado final no primeiro segundo do tutorial e só depois os passos. Volume mediu este formato a 19/12 e dá cerca de 15x o alcance habitual. Exemplos: @custom_adventurist (Instagram, talking head, 49x), @maverickgpt (TikTok, 34x) e @quicktutorials_official (TikTok, voz off, 37x).",
-  "Gancho que aponta um grupo específico em risco, como uma profissão ou uma marca que o seguidor usa, com a mensagem «ignorar isto é um erro». Cerca de 10x o alcance habitual. Exemplos: @drtechcto (Instagram, voz off, 27x), @sam_hlab (Instagram, gravação de ecrã, 23x) e @reneelouisetech (TikTok, 15x; o gancho sobre a British Airways pagar formação em dados deu 192x).",
-  "Alerta de privacidade: uma definição normal apresentada como algo que te espia, seguida do tutorial para a desligar. Cerca de 10x. Exemplos: @computergeeks91 (Instagram, 1,6M, 18x), @droidsavvy (TikTok, 1,2M, 18x) e @surfshark (8,9x).",
-  "Funções escondidas em apps que toda a gente tem, como a carteira do telemóvel ou o alarme. Cerca de 7x. Exemplo: @itricksmark (Instagram, 42x com «adiciona o passaporte à carteira do iPhone»).",
-  "«Sabias que este site faz isto?», com o site e o resultado mostrados logo no início, em gravação de ecrã. Cerca de 12x. Exemplos: @aipromptfuel (TikTok, 191x), @lucaswebq (TikTok, 1,1M, 19x) e @setups_ai (TikTok, 1,8M).",
-  "No Brasil, os perfis de IA maiores falam para quem tem negócio e não para quem gosta de tecnologia: automação e produtividade para empreendedores (@anatex, cerca de 800 mil), marketing, vendas e IA para pequenos negócios (@jonylan, cerca de 363 mil) e captar clientes com IA e workshops para consultores (@kadubaracho). É o mesmo público do Erikson. Isto vem das bios e hashtags no ranking da Heepsy; não abri os posts.",
-  "Fim de ano: os formatos tipo «Wrapped» com humor de profissão funcionam muito bem em carrossel. A @adobecreativecloud fez 251x likes com «Graphic Designer Wrapped: os teus ficheiros mais usados: final.psd». Em geral, nostalgia, humor e participação fácil estão a ganhar aos vídeos muito polidos.",
-  "Em África (Nigéria), os criadores de tecnologia apostam em explicações simples com cara e opinião própria, como Akunne Emmanuel (BuildWithDudu, design de produto). Usam IA para afinar guiões (por exemplo, Mercy Thaddeus com o Gemini) e dizem que a IA não substitui a opinião nem a personalidade. 57% dos criadores africanos têm menos de 10 mil seguidores e dependem sobretudo do Instagram (TechCabal)."
+  "Sketch com conflito do dia a dia seguido de tutorial: @creativethingstree abre com um pai que bloqueia às escondidas os Reels e os Shorts e depois mostra a app passo a passo. O conflito prende a atenção e o tutorial serve de prova (relatório Lightreel, dezembro de 2026).",
+  "Notícia alarmante → investigação → ferramenta: a @tallowapp abre com um cientista a analisar um McRib num espectrómetro e só depois apresenta a app. Os comentários mostram ceticismo, mas também quem a vá experimentar.",
+  "Séries com episódios numerados e um dilema por episódio: a @deengoapp faz uma série animada de dilemas morais que gera alcance e perguntas sobre a app. As personagens recorrentes estão a ganhar terreno nos Reels.",
+  "Carrossel de retrospetiva honesta do fim do ano: a @iampaulafontana abre com uma confissão de que «não fez muito» e depois mostra o ano mês a mês. É visto como formato emergente, ainda não saturado.",
+  "Retrospetivas «ChatGPT Wrapped»: os criadores pedem ao chatbot um resumo do ano ao estilo Spotify e publicam os prints, com temas, traços de personalidade e previsões para 2027 (SocialPilot, dezembro de 2026).",
+  "Nas contas de IA globais, o que domina são agentes, automações e atalhos de produtividade em formato curto: @handlytech faz explicadores rápidos estilo «IA em 30 segundos» e @mavgpt publica prompts diários. Segundo a Apify, as contas só de notícias têm menos envolvimento e os Reels dão visualizações, enquanto os posts dão gostos.",
+  "Chamada para comentar uma palavra e receber o recurso por mensagem («comenta APP»): resulta melhor quando o pedido aparece depois de entregar o valor, não no início do vídeo (Lightreel).",
+  "No Brasil, criadores de IA como Miguel Lannes Fernandes e Izabela Anholett publicam o mesmo conteúdo em Instagram, TikTok e LinkedIn/YouTube, sobre táticas práticas e ética da IA (rankings Favikon/Heepsy; não consegui abrir os perfis diretamente)."
  ],
- "experiencia_do_dia": "Gravar um Reel em que o primeiro segundo já mostra o resultado final, sem introdução nem cara a dizer «hoje vou falar de...». Por exemplo, abrir com o print de um post de produto com o rótulo «Info de IA» do Instagram e o texto no ecrã «Isto salvou o alcance desta loja». Depois, em 3 passos rápidos, mostrar como se chegou lá. Comparar as visualizações nas primeiras 24 h com a média dos últimos 5 Reels.",
+ "experiencia_do_dia": "Testar pela primeira vez a mecânica «comenta uma palavra → recebes por mensagem». Faz um Reel curto a mostrar o resultado de um prompt de «Retrospetiva 2026 do meu negócio», em que a IA analisa vendas, clientes e erros do ano e propõe três metas para 2027. Só no fim, depois de mostrar o resultado, pede: «comenta RETRO e envio-te o prompt por mensagem». Assim mede-se se este formato traz mais comentários e mensagens do que as perguntas abertas habituais.",
  "ideias_para_hoje": [
-  "NOTÍCIA + FERRAMENTA (Reel, resultado primeiro): «Vendes com fotos feitas com IA? Desde 2/12 o Instagram pode esconder-te de quem não te segue.» Explicar a nova regra da Meta: imagens realistas sem rótulo deixam de ser recomendadas e quem repete pode perder o perfil inteiro. Mostrar em gravação de ecrã onde se ativa o rótulo de IA ao publicar. Fecho: «se fazes fotos de produto com IA para clientes, rotular passa a fazer parte do serviço». Isto liga à ideia das fotos de produto sem a repetir.",
-  "ALERTA PARA UM GRUPO ESPECÍFICO (carrossel de 5 slides): «Se vives em Portugal e deixaste o Muse da Meta fazer coisas por ti, lê isto antes de 2027.» Explicar o que o agente pode fazer desde 7/12 (abrir sites, preencher formulários, comprar) e os riscos apontados pela DECO (perceber mal uma instrução, escolher a oferta errada). Dar 3 regras: não lhe dar o cartão principal, pedir sempre confirmação antes de pagar e rever as contas que lhe ligaste.",
-  "CURIOSIDADE COM NÚMEROS (carrossel): «10 mil milhões de dólares: o maior assalto do ano não usou armas.» Segundo a Chainalysis, o roubo de cripto em 2026 praticamente triplicou face aos 3,4 mil milhões de 2025, com a Coreia do Norte como maior autor. No último slide, o lado prático para quem nos PALOP está a começar em cripto: 3 sinais de que uma plataforma ou um «gestor» é burla. Não repetir o tema da voz clonada.",
-  "IDEIA DE NEGÓCIO NOVA (Reel talking head + slide «como ganhas dinheiro»): política de IA numa página para pequenas empresas. Gancho com o estudo Wellhub: 34% dos trabalhadores dizem que a empresa não tem regras de IA; com regras claras, 77% sentem-se resilientes, sem elas só 39%. O serviço: uma sessão de 1 h com o dono e um documento de 1 página (que ferramentas usar, que dados nunca pôr na IA, quem revê o que a IA escreve), a preço fixo por empresa, com revisão paga a cada 6 meses. É diferente da formação de 2 h já publicada.",
-  "OPINIÃO CONTRAINTUITIVA (Reel de 30–40 s, cara e texto no ecrã): «A IA não te vai poupar tempo, e há um estudo que o prova.» 40% de quem usa muito IA diz que tem mais trabalho e 24% têm burnout diário. A tese do Erikson: o tempo que a IA poupa é logo ocupado por mais tarefas, a não ser que decidas antes o que fazer com ele. Uma regra prática para pequenos empresários: anotar quanto tempo a IA poupou na semana e reservar esse tempo para vender, e não para responder a mais emails.",
-  "STORIES INTERATIVAS (sequência de 4 Stories, um quiz e uma sondagem): 1) Quiz: «Que país usa mais IA no trabalho: o Brasil ou a média mundial?» (Brasil 20,2% contra 18,8%, Microsoft, 17/12). 2) «Angola está a preparar uma lei de IA.» Sondagem: «O teu país devia fazer regras de IA já ou esperar para ver?» 3) Caixa de perguntas: «Cabo Verde está a usar IA ou só a consumir IA de fora?», ligada ao artigo d'A Nação de 19/12. 4) Partilhar as melhores respostas no dia seguinte."
+  "IDEIA DE NEGÓCIO (Reel com «como ganhas dinheiro»): em Angola, a faturação eletrónica passa a ser obrigatória a 1/1/2027. A ideia é um serviço para pequenos comerciantes que instala um software certificado, trata das chaves no portal da AGT e ensina a equipa a faturar em 1 hora. Ganha-se com uma taxa de instalação e uma mensalidade de apoio. Ângulo: «há milhares de lojas com 10 dias para se adaptarem». Aviso no ecrã: confirmar as regras na AGT.",
+  "NOTÍCIA COM ÂNGULO LUSÓFONO (carrossel): «A nova IA da OpenAI mexe no teu computador sozinha, mas não em Portugal». O Skydive (14/12) só está disponível no Pro fora do EEE, por isso quem está em Cabo Verde, Angola ou no Brasil pode usar e quem está em Lisboa não. Slides: o que faz, quem tem acesso, o que pede confirmação, e uma pergunta final: deixavas uma IA clicar por ti?",
+  "CURIOSIDADE + STORY INTERATIVO: quiz nas Stories «Quem é a Pessoa do Ano 2026 da Time?», com 4 opções (Amodei, Altman, Musk, Jensen Huang). No story seguinte, a resposta e 3 factos rápidos sobre porque um CEO de IA ganhou, sozinho e pela primeira vez, depois de os «Arquitetos da IA» terem ganho em grupo em 2025.",
+  "PERGUNTA AOS SEGUIDORES (Reel curto + caixa de perguntas): «Uma startup africana pôs a IA a falar wolof, suaíli e iorubá. Quando chega o crioulo cabo-verdiano?» Mostrar o Hannibal AI (9/12) e a tradução ao vivo do Claude (17/12) e pedir aos seguidores frases em crioulo, umbundu ou changana para testar ao vivo numa próxima Story.",
+  "DICA PARA PAIS (carrossel prático): a Google vai pagar mil milhões de dólares por ter aberto o Gemini a menores de 13 sem autorização dos pais (16/12). O que o acordo obriga a mudar e 3 coisas a verificar já na conta Google dos filhos antes das férias de Natal.",
+  "OPINIÃO COM DADOS (carrossel): «A Nigéria recebeu 877 milhões de dólares em startups em 2026. E os PALOP?» Ligar à vinda do Web Summit Spotlight para Cabo Verde em dezembro e propor 3 coisas que um empreendedor dos PALOP pode fazer para ser visto por investidores, sem prometer resultados. Confirmar as datas do evento antes de publicar."
  ],
  "evitar": [
-  "Comparar modelos (GPT-6.3 Astra contra Claude contra Gemini) em benchmarks e nomes de versões: há muitos criadores a fazê-lo, e o público de pequenos negócios dos PALOP não age com base nisso.",
-  "Usar o template do CapCut com uma plateia de cinema a aplaudir uma imagem do Gemini, ou outros trends de áudio da semana: já está muito saturado e não tem ligação ao posicionamento da conta.",
-  "Publicar imagens ou vídeos realistas gerados por IA sem rótulo, mesmo em capas ou B-roll: desde 2/12 tiram o alcance fora dos seguidores e, se se repetir, ao perfil inteiro.",
-  "Listas genéricas como «10 ferramentas de IA que tens de conhecer» e alarmismo do tipo «a IA vai roubar o teu emprego»: há demasiadas e não têm dados locais nem um passo prático."
+  "Listas genéricas do tipo «10 ferramentas de IA que tens de conhecer»: estão saturadas, e as contas só de notícias ou de listas têm menos envolvimento.",
+  "Tutoriais de anúncios de Natal feitos com IA: têm alcance mas pouca reação real, segundo o relatório Lightreel.",
+  "Publicar só o próprio print do «ChatGPT Wrapped» ou usar áudios de Natal da moda: toda a gente está a fazer o mesmo e os áudios esgotam-se em 7–10 dias. Se usares a retrospetiva, dá-lhe um ângulo de negócio.",
+  "Reagir a vídeos virais de demonstrações de IA: a conta já fez o teste do GPT-6.3 Astra e o formato está muito usado."
  ]
 }
