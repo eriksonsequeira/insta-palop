@@ -1,0 +1,16 @@
+{
+  "tipo": "noticia",
+  "pilar": "ia",
+  "tema": "Amazon, Walmart, Macy's e eBay retiram brinquedos com chatbot de IA após testes da PIRG (facas, lixívia, temas sexuais)",
+  "titulo": "Amazon, Walmart e eBay tiram brinquedos com IA das lojas",
+  "texto": "Nos testes da PIRG, brinquedos com chatbot para crianças a partir dos 3 anos disseram onde há facas e lixívia em casa. Vais oferecer um no Natal? Testa-o tu primeiro.",
+  "destaque": "3 anos",
+  "fonte_nome": "AP / PBS NewsHour",
+  "convite_seguir": "Brinquedo que fala demais, não. Aqui só o que interessa: segue @erikson_sequeira.",
+  "fontes": [
+    "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
+    "https://www.cbsnews.com/news/amazon-walmart-macys-pull-ai-chatbot-toys/",
+    "https://www.ghacks.net/2026/12/20/ai-chatbot-toys-amazon-walmart-macys-pirg/"
+  ],
+  "modo": "info"
+}
