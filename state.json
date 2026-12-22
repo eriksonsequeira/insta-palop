@@ -1218,10 +1218,18 @@
       "pilar": "ia",
       "tema": "Lembrete do vídeo da ideia de negócio #01: assistentes virtuais de IA para restaurantes",
       "status": "publicado"
+    },
+    {
+      "id": "s20261222-1811",
+      "created": "2026-12-22T18:12+00:00",
+      "tipo": "ferramenta",
+      "modo": "info",
+      "pilar": "ia",
+      "tema": "Proton Translate (21/12/2026): tradutor de IA grátis para texto, fotos e documentos em 75 línguas, sem registos",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "Na foto, só muda o que tocas. Aqui, toca em Seguir: @erikson_sequeira.",
     "Isto não precisa de tradução: segue @erikson_sequeira.",
     "A Cora desenha o cartaz. Tu só tens de fazer um gesto: Seguir @erikson_sequeira.",
     "Anúncio pronto, cliente acompanhado. Agora muda-te para cá: segue @erikson_sequeira.",
@@ -1260,6 +1268,7 @@
     "Investimento mínimo, retorno diário: um toque em Seguir @erikson_sequeira.",
     "Do jogo falhado ao chat milionário: o próximo plot twist está em @erikson_sequeira.",
     "A AGT quer faturas em tempo real. Ideias assim chegam-te a seguir @erikson_sequeira.",
-    "Desliga o que não reconheces. Liga-te a quem te protege: segue @erikson_sequeira."
+    "Desliga o que não reconheces. Liga-te a quem te protege: segue @erikson_sequeira.",
+    "75 línguas no tradutor, uma só para ideias claras: segue @erikson_sequeira."
   ]
 }
