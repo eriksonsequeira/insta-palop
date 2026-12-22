@@ -1182,10 +1182,18 @@
       "pilar": "ia",
       "tema": "Opinião: nas ideias #01 e #02 o difícil não é a IA, é ter coragem de ir propor ao negócio do bairro",
       "status": "publicado"
+    },
+    {
+      "id": "s20261222-0934",
+      "created": "2026-12-22T09:34+00:00",
+      "tipo": "ideia",
+      "modo": "info",
+      "pilar": "negocios",
+      "tema": "Ideia de negócio: técnico de fatura eletrónica para pequenas empresas angolanas (obrigatória a 1/1/2027)",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "O fundo sai da foto. Tu ficas em primeiro plano: segue @erikson_sequeira.",
     "A tua marca ganha estilo próprio. O teu feed ganha esta página: segue @erikson_sequeira.",
     "Na foto, só muda o que tocas. Aqui, toca em Seguir: @erikson_sequeira.",
     "Isto não precisa de tradução: segue @erikson_sequeira.",
@@ -1224,6 +1232,7 @@
     "Este não precisa de câmara: um toque em Seguir e @erikson_sequeira entra no teu jogo.",
     "Brinquedo que fala demais, não. Aqui só o que interessa: segue @erikson_sequeira.",
     "Investimento mínimo, retorno diário: um toque em Seguir @erikson_sequeira.",
-    "Do jogo falhado ao chat milionário: o próximo plot twist está em @erikson_sequeira."
+    "Do jogo falhado ao chat milionário: o próximo plot twist está em @erikson_sequeira.",
+    "A AGT quer faturas em tempo real. Ideias assim chegam-te a seguir @erikson_sequeira."
   ]
 }

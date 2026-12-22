@@ -1,0 +1,16 @@
+{
+  "tipo": "ideia",
+  "pilar": "negocios",
+  "tema": "Ideia de negócio: técnico de fatura eletrónica para pequenas empresas angolanas (obrigatória a 1/1/2027)",
+  "titulo": "Ideia de negócio: o técnico da fatura eletrónica em Angola",
+  "texto": "A 1/1/2027 todas as empresas do IVA têm de faturar eletronicamente. Só 28 949 aderiram até agora. Instalas software certificado AGT, tratas das chaves e do registo e cobras por empresa.",
+  "destaque": "Um portátil",
+  "fonte_nome": "Mercado (Angola)",
+  "convite_seguir": "A AGT quer faturas em tempo real. Ideias assim chegam-te a seguir @erikson_sequeira.",
+  "fontes": [
+    "https://mercado.co.ao/facturacao-electronica-obrigatoria-para-todas-as-empresas-a-partir-de-1-de-janeiro/",
+    "https://www.diarioeconomico.co.mz/2026/12/08/mundo/angola/angola-facturacao-electronica-torna-se-obrigatoria-para-todas-as-empresas-a-partir-de-janeiro/",
+    "https://www.plmj.com/xms/files/03_Novidades_legislativas/2026/NI_Facturacao_Electronica_Angola.pdf"
+  ],
+  "modo": "info"
+}
