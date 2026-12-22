@@ -145,7 +145,63 @@
    ],
    "numero": 12,
    "img": "c0012.jpg"
+  },
+  {
+   "titulo": "A capital de um reino africano",
+   "texto": "Mbanza Kongo, no norte de Angola, foi a capital política e espiritual do Reino do Kongo, entre os séculos XIV e XIX. Em julho de 2017, a UNESCO inscreveu-a como Património Mundial. Foi o primeiro sítio angolano na lista.",
+   "emoji": "👑",
+   "pais": "Angola",
+   "fonte": "UNESCO",
+   "fontes": [
+    "https://whc.unesco.org/en/list/1511",
+    "https://whc.unesco.org/en/news/1687",
+    "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Angola"
+   ],
+   "numero": 13,
+   "img": "c0013.jpg"
+  },
+  {
+   "titulo": "Uma maratona em menos de 2 horas",
+   "texto": "A 12 de outubro de 2019, em Viena, o queniano Eliud Kipchoge correu 42,195 km em 1:59:40. Foi o primeiro ser humano a correr uma maratona abaixo das duas horas. Não conta como recorde oficial, por ter sido uma prova especial.",
+   "emoji": "🏃🏿‍♂️",
+   "pais": "Quénia",
+   "fonte": "World Athletics",
+   "fontes": [
+    "https://worldathletics.org/news/report/eliud-kipchoge-breaks-two-hours-vienna",
+    "https://olympics.com/en/news/eliud-kipchoge-first-sub-two-hour-marathon",
+    "https://www.npr.org/2019/10/12/769732863/eliud-kipchoge-dashes-past-2-hour-marathon-barrier-in-assisted-event"
+   ],
+   "numero": 14,
+   "img": "c0014.jpg"
+  },
+  {
+   "titulo": "O lago com mais peixes do mundo",
+   "texto": "O Lago Niassa, partilhado por Moçambique, Malawi e Tanzânia, tem mais espécies de peixes do que qualquer outro lago do planeta. A maioria são ciclídeos coloridos que não existem em mais nenhum lugar da Terra.",
+   "emoji": "🐠",
+   "pais": "Moçambique, Malawi e Tanzânia",
+   "fonte": "Guinness World Records",
+   "fontes": [
+    "https://www.guinnessworldrecords.com/world-records/720749-lake-with-most-fish-species",
+    "https://whc.unesco.org/en/list/289",
+    "https://worldheritageoutlook.iucn.org/explore-sites/lake-malawi-national-park"
+   ],
+   "numero": 15,
+   "img": "c0015.jpg"
+  },
+  {
+   "titulo": "A escola mais antiga ainda ativa",
+   "texto": "Em 859, Fatima al-Fihri fundou a Al-Qarawiyyin, em Fez, Marrocos. Começou como mesquita e centro de estudo. O Guinness considera-a a mais antiga instituição de ensino ainda em funcionamento. Uma mulher africana está na origem deste recorde.",
+   "emoji": "📚",
+   "pais": "Marrocos",
+   "fonte": "World History Encyclopedia",
+   "fontes": [
+    "https://www.worldhistory.org/article/2662/fatima-al-fihri-and-al-qarawiyyin-university/",
+    "https://www.dailysabah.com/life/history/al-qarawiyyin-worlds-oldest-continually-operating-university-was-founded-by-a-muslim-woman",
+    "https://www.ebsco.com/research-starters/history/university-al-quaraouiyine"
+   ],
+   "numero": 16,
+   "img": "c0016.jpg"
   }
  ],
- "n": 12
+ "n": 16
 }
