@@ -1,0 +1,15 @@
+{
+  "tipo": "dica",
+  "pilar": "tecnologia",
+  "tema": "Verificar em 1 minuto os dispositivos ligados ao WhatsApp e terminar sessão nos que não reconheces",
+  "titulo": "Alguém pode estar a ler o teu WhatsApp. Confirma em 1 minuto",
+  "texto": "WhatsApp → Definições → Dispositivos ligados. Vês um computador ou browser que não conheces? Toca nele e termina a sessão. Podem estar até 4 ligados à tua conta.",
+  "destaque": "até 4",
+  "fonte_nome": "Central de Ajuda do WhatsApp",
+  "convite_seguir": "Desliga o que não reconheces. Liga-te a quem te protege: segue @erikson_sequeira.",
+  "fontes": [
+    "https://faq.whatsapp.com/378279804439436",
+    "https://allaboutcookies.org/whatsapp-security-settings-to-prevent-scams"
+  ],
+  "modo": "info"
+}

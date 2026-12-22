@@ -1200,10 +1200,18 @@
       "pilar": "negocios",
       "tema": "Ideia de negócio: técnico de fatura eletrónica para pequenas empresas angolanas (obrigatória a 1/1/2027)",
       "status": "publicado"
+    },
+    {
+      "id": "s20261222-1307",
+      "created": "2026-12-22T13:07+00:00",
+      "tipo": "dica",
+      "modo": "info",
+      "pilar": "tecnologia",
+      "tema": "Verificar em 1 minuto os dispositivos ligados ao WhatsApp e terminar sessão nos que não reconheces",
+      "status": "rascunho"
     }
   ],
   "convites": [
-    "A tua marca ganha estilo próprio. O teu feed ganha esta página: segue @erikson_sequeira.",
     "Na foto, só muda o que tocas. Aqui, toca em Seguir: @erikson_sequeira.",
     "Isto não precisa de tradução: segue @erikson_sequeira.",
     "A Cora desenha o cartaz. Tu só tens de fazer um gesto: Seguir @erikson_sequeira.",
@@ -1242,6 +1250,7 @@
     "Brinquedo que fala demais, não. Aqui só o que interessa: segue @erikson_sequeira.",
     "Investimento mínimo, retorno diário: um toque em Seguir @erikson_sequeira.",
     "Do jogo falhado ao chat milionário: o próximo plot twist está em @erikson_sequeira.",
-    "A AGT quer faturas em tempo real. Ideias assim chegam-te a seguir @erikson_sequeira."
+    "A AGT quer faturas em tempo real. Ideias assim chegam-te a seguir @erikson_sequeira.",
+    "Desliga o que não reconheces. Liga-te a quem te protege: segue @erikson_sequeira."
   ]
 }
