@@ -1209,6 +1209,15 @@
       "pilar": "tecnologia",
       "tema": "Verificar em 1 minuto os dispositivos ligados ao WhatsApp e terminar sessão nos que não reconheces",
       "status": "publicado"
+    },
+    {
+      "id": "s20261222-1522",
+      "created": "2026-12-22T15:23+00:00",
+      "tipo": "lembrete",
+      "modo": "prox",
+      "pilar": "ia",
+      "tema": "Lembrete do vídeo da ideia de negócio #01: assistentes virtuais de IA para restaurantes",
+      "status": "rascunho"
     }
   ],
   "convites": [
