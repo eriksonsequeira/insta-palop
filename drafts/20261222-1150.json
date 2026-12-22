@@ -1,0 +1,104 @@
+{
+  "id": "20261222-1150",
+  "pilar": "negocios",
+  "formato": "v2-erros",
+  "design": {
+    "paleta": "oceano",
+    "capa": "rosto",
+    "layout": "a",
+    "fonte": "space"
+  },
+  "tema": "Dados dos clientes e confiança: 4 erros que a FTC apontou à Google no caso do Gemini ligado a crianças (multa recorde de mil milhões de dólares) e o que um empreendedor deve fazer em vez disso",
+  "legenda": "Dados dos clientes: a Google vai pagar mil milhões de dólares por ligar uma IA sem pedir autorização.\n\nA FTC, o regulador do consumo dos EUA, anunciou a 16/12 um acordo com a Google por causa do Gemini em contas de crianças com menos de 13 anos. É a maior multa de sempre ao abrigo da lei americana de privacidade infantil (COPPA). O acordo ainda precisa de ser aprovado pelo tribunal e as acusações são da FTC.\n\nPara quem empreende, o que interessa não é o valor. É o padrão: ativar por defeito, explicar pouco, ignorar alertas e prometer um controlo que não existe. Isto pode acontecer em qualquer negócio que guarda contactos, envia promoções ou usa inteligência artificial com dados de clientes.\n\nE não é só nos EUA. Em Portugal aplica-se o RGPD. Cabo Verde tem a Lei 133/V/2001 e a Comissão Nacional de Proteção de Dados. Angola tem a Lei 22/11 e a Agência de Proteção de Dados.\n\nComo empreendedor cabo-verdiano, vejo a confiança como o ativo mais difícil de recuperar. Uma regra simples para pequenas empresas: se tens de esconder a mudança, a mudança está errada.\n\nQual destes erros já viste numa empresa de que és cliente?\n\nGuarda este post para rever antes do teu próximo lançamento e comenta DADOS se queres uma checklist de proteção de dados para o teu negócio.\n\nFonte: FTC (Comissão Federal do Comércio dos EUA)",
+  "hashtags": [
+    "protecaodedados",
+    "privacidade",
+    "rgpd",
+    "empreendedorismo",
+    "inteligenciaartificial"
+  ],
+  "fontes": [
+    "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+    "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+    "https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot",
+    "https://www.dlapiperdataprotection.com/?c=CV&t=law",
+    "https://www.dlapiperdataprotection.com/index.html?c=CV&t=authority",
+    "https://www.dlapiperdataprotection.com/?c=AO&t=law"
+  ],
+  "alt_text": "Dados dos clientes: o erro de mil milhões da Google — 4 erros que a FTC apontou à Google e como não os repetires",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "v2": {
+    "formato": "erros",
+    "tema": "Dados dos clientes e confiança: 4 erros que a FTC apontou à Google no caso do Gemini ligado a crianças (multa recorde de mil milhões de dólares) e o que um empreendedor deve fazer em vez disso",
+    "capa_titulo": "Dados dos clientes: o erro de mil milhões da Google",
+    "capa_sub": "4 erros que a FTC apontou à Google e como não os repetires",
+    "slides": [
+      {
+        "tipo": "erro",
+        "titulo": "Ligar uma novidade sem pedir autorização",
+        "texto": "Segundo a FTC, em maio de 2025 a Google ligou o Gemini por defeito a contas de menores de 13, sem consentimento dos pais. Igual a pôr clientes numa lista sem pedir.",
+        "extra": "",
+        "url": "",
+        "chip": "",
+        "resultado": "Pede um «sim» claro antes de ativar algo novo",
+        "icone": "🔕"
+      },
+      {
+        "tipo": "erro",
+        "titulo": "Esconder o que muda nas letras pequenas",
+        "texto": "O aviso aos pais só falava do Gemini de forma vaga, escondido atrás de botões «mostrar mais», diz a FTC. Igual a mudar preços ou condições numa nota de rodapé.",
+        "extra": "",
+        "url": "",
+        "chip": "",
+        "resultado": "Diz o que muda numa frase, logo no início",
+        "icone": "🔍"
+      },
+      {
+        "tipo": "erro",
+        "titulo": "Ignorar os avisos da tua própria equipa",
+        "texto": "A FTC diz que a Google ignorou alertas de funcionários e que testes internos mostravam que crianças podiam ter respostas sobre vaping. Ouvir quem testa sai mais barato.",
+        "extra": "",
+        "url": "",
+        "chip": "",
+        "resultado": "Testa com clientes reais e regista cada alerta",
+        "icone": "🚨"
+      },
+      {
+        "tipo": "erro",
+        "titulo": "Prometer um controlo que o cliente não tem",
+        "texto": "Os pais não conseguiam desligar o modo de IA da Pesquisa, mas, segundo a FTC, foram levados a crer que controlavam o uso. A Google terá de criar um botão para desligar.",
+        "extra": "",
+        "url": "",
+        "chip": "",
+        "resultado": "Dá sempre uma forma fácil de sair ou cancelar",
+        "icone": "🎛️"
+      }
+    ],
+    "cta_titulo": "Guarda para rever antes do próximo lançamento",
+    "cta_comentario": "DADOS",
+    "legenda": "Dados dos clientes: a Google vai pagar mil milhões de dólares por ligar uma IA sem pedir autorização.\n\nA FTC, o regulador do consumo dos EUA, anunciou a 16/12 um acordo com a Google por causa do Gemini em contas de crianças com menos de 13 anos. É a maior multa de sempre ao abrigo da lei americana de privacidade infantil (COPPA). O acordo ainda precisa de ser aprovado pelo tribunal e as acusações são da FTC.\n\nPara quem empreende, o que interessa não é o valor. É o padrão: ativar por defeito, explicar pouco, ignorar alertas e prometer um controlo que não existe. Isto pode acontecer em qualquer negócio que guarda contactos, envia promoções ou usa inteligência artificial com dados de clientes.\n\nE não é só nos EUA. Em Portugal aplica-se o RGPD. Cabo Verde tem a Lei 133/V/2001 e a Comissão Nacional de Proteção de Dados. Angola tem a Lei 22/11 e a Agência de Proteção de Dados.\n\nComo empreendedor cabo-verdiano, vejo a confiança como o ativo mais difícil de recuperar. Uma regra simples para pequenas empresas: se tens de esconder a mudança, a mudança está errada.\n\nQual destes erros já viste numa empresa de que és cliente?\n\nGuarda este post para rever antes do teu próximo lançamento e comenta DADOS se queres uma checklist de proteção de dados para o teu negócio.\n\nFonte: FTC (Comissão Federal do Comércio dos EUA)",
+    "hashtags": [
+      "protecaodedados",
+      "privacidade",
+      "rgpd",
+      "empreendedorismo",
+      "inteligenciaartificial"
+    ],
+    "fontes": [
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "https://www.ftc.gov/legal-library/browse/cases-proceedings/2423011-google-gemini",
+      "https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot",
+      "https://www.dlapiperdataprotection.com/?c=CV&t=law",
+      "https://www.dlapiperdataprotection.com/index.html?c=CV&t=authority",
+      "https://www.dlapiperdataprotection.com/?c=AO&t=law"
+    ],
+    "pilar": "negocios"
+  }
+}
