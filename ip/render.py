@@ -121,7 +121,11 @@ def _avatar_uri() -> str:
             url = instagram._req("GET", IG_USER_ID, fields="profile_picture_url").get("profile_picture_url")
             if url:
                 cache.parent.mkdir(exist_ok=True)
-                cache.write_bytes(requests.get(url, timeout=30).content)
+                data = requests.get(url, timeout=30).content
+                if data[:3] == b"\xff\xd8\xff":  # só guarda se for mesmo um JPEG (senão ficava um círculo vazio)
+                    cache.write_bytes(data)
+                else:
+                    print("[story] foto de perfil inválida (não é JPEG)")
         except Exception as e:  # noqa: BLE001
             print(f"[story] sem foto de perfil: {e}")
     return "data:image/jpeg;base64," + base64.b64encode(cache.read_bytes()).decode() if cache.exists() else ""
