@@ -15,13 +15,13 @@ BUSY_NAMES = {"Reel diário", "Criar post", "Stories avulsos", "Estatísticas"}
 SLOTS = [
     ("estatisticas", "05:05", "stats.yml", 18),
     # ("reel_manha", "08:15", "reels.yml", 4),  # desligado: só Reels com vídeos do Erikson (agendados em _extras)
-    ("carrossel", "11:45", "post.yml", 4, {"_dias": [1, 3, 5]}),  # terça, quinta, sábado
-    ("story_manha_info", "09:30", "stories.yml", 2, {"mode": "info"}),
-    ("story_almoco_info", "13:00", "stories.yml", 2, {"mode": "info"}),
-    ("story_tarde", "15:15", "stories.yml", 3, {"mode": "prox"}),
-    ("story_fim_tarde_info", "18:00", "stories.yml", 2, {"mode": "info"}),
+    # ("carrossel", "11:45", "post.yml", 4, {"_dias": [1, 3, 5]}),  # PAUSADO 23/12: alcance muito baixo (20-60) e queda de seguidores; só conteúdo revisto/agendado em _extras  # terça, quinta, sábado
+    # ("story_manha_info", "09:30", "stories.yml", 2, {"mode": "info"}),  # PAUSADO 23/12: alcance muito baixo (20-60) e queda de seguidores; só conteúdo revisto/agendado em _extras
+    # ("story_almoco_info", "13:00", "stories.yml", 2, {"mode": "info"}),  # PAUSADO 23/12: alcance muito baixo (20-60) e queda de seguidores; só conteúdo revisto/agendado em _extras
+    # ("story_tarde", "15:15", "stories.yml", 3, {"mode": "prox"}),  # PAUSADO 23/12: alcance muito baixo (20-60) e queda de seguidores; só conteúdo revisto/agendado em _extras
+    # ("story_fim_tarde_info", "18:00", "stories.yml", 2, {"mode": "info"}),  # PAUSADO 23/12: alcance muito baixo (20-60) e queda de seguidores; só conteúdo revisto/agendado em _extras
     # ("reel_noite", "19:15", "reels.yml", 3),  # desligado: idem
-    ("story_noite", "21:50", "stories.yml", 1.5, {"mode": "prox"}),
+    # ("story_noite", "21:50", "stories.yml", 1.5, {"mode": "prox"}),  # PAUSADO 23/12: alcance muito baixo (20-60) e queda de seguidores; só conteúdo revisto/agendado em _extras
     # Heróis de África (@herois_africanos): o vídeo fica pronto na véspera (20:00), é revisto por um Claude agendado
     # (11:30 e 15:30) e publicado às 18:00. "criar" não faz nada se já houver um episódio pendente.
     ("herois", "17:30", "herois.yml", 4, {"acao": "publicar"}),  # prepara às 17:30, publica às 18:00 em ponto
