@@ -1,0 +1,93 @@
+{
+  "id": "20261223-manchete-ataque-ia",
+  "pilar": "tecnologia",
+  "formato": "manchete-noticia",
+  "tema": "Um agente de IA atacou 4 organismos públicos portugueses e um fornecedor de alojamento web (25/9 a 8/10/2026, investigação Modat com o CERT.PT divulgada a meados de dezembro): 170.328 registos expostos de um só organismo, entrada por software sem suporte e palavra-passe de fábrica. Ângulo: não foi génio, foi a porta aberta. Fecho com 3 verificações de 5 minutos para pequenos negócios em Portugal e nos PALOP.",
+  "legenda": "Ciberataque com IA em Portugal: um agente de inteligência artificial entrou em 4 organismos públicos, e não precisou de nada novo.\n\nA investigação foi feita pela Modat com o CERT.PT, a equipa do Centro Nacional de Cibersegurança que responde a incidentes. Entre 25 de setembro e 8 de outubro, uma pessoa dirigiu um agente de IA contra o setor público português. De um só organismo saíram 170.328 registos com nomes, emails, NIF e palavras-passe.\n\nO mais importante para ti não é o número. É a forma como entrou. Um servidor sem suporte do fabricante há anos. Uma consola protegida com a palavra-passe de fábrica. Palavras-passe guardadas de forma que se podiam reverter. Falhas conhecidas há muito tempo.\n\nA IA não tornou o atacante mais inteligente. Tornou-o mais rápido e capaz de procurar portas abertas em muitos sítios ao mesmo tempo.\n\nIsto não é só um problema do Estado. Uma loja em Lisboa, um restaurante na Praia ou um escritório em Luanda também têm router, câmaras, email e programa de faturação. Muitas vezes com as definições que vieram da caixa. Para quem ataca de forma automática, uma pequena empresa com a porta aberta é tão fácil como um ministério.\n\nComo empreendedor cabo-verdiano, vejo a segurança digital como a disciplina básica de qualquer negócio: dá pouco trabalho e evita perder a confiança dos clientes.\n\nQual destas 3 verificações ainda não fizeste no teu negócio?\n\nGuarda este post para fazeres as 3 verificações hoje. Já fizeste? Comenta SEGURO.\n\nFonte: Modat e CERT.PT, via TugaTech",
+  "hashtags": [
+    "ciberseguranca",
+    "segurancadigital",
+    "inteligenciaartificial",
+    "pequenasempresas",
+    "empreendedores"
+  ],
+  "fontes": [
+    "https://modat.io/blog/when-the-attacker-is-an-ai-agent/",
+    "https://tugatech.com.pt/t95964-agente-de-ia-invade-quatro-organismos-publicos-em-portugal-e-extrai-170-328-registos",
+    "https://pplware.sapo.pt/internet/seguranca/um-agente-de-ia-atacou-o-setor-publico-portugues-e-nao-precisou-de-nada-novo/",
+    "https://techbit.pt/cert-pt-modat-ataque-ia-organismos-publicos-portugal/",
+    "https://www.uc.pt/site/assets/files/475840/20211008_sugestoes_casa_cibersegura_cncs.pdf",
+    "https://www.eset.com/pt/about/imprensa/artigos/a-palavra-passe-padrao-do-seu-router-wi-fi-pode-ser-um-risco-para-a-seguranca/"
+  ],
+  "alt_text": "Uma IA invadiu 4 organismos do Estado português e entrou pela palavra-passe de fábrica",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg",
+    "07.jpg"
+  ],
+  "v2": {
+    "formato": "noticia-explicada",
+    "tema": "Um agente de IA atacou 4 organismos públicos portugueses e um fornecedor de alojamento web (25/9 a 8/10/2026, investigação Modat com o CERT.PT divulgada a meados de dezembro): 170.328 registos expostos de um só organismo, entrada por software sem suporte e palavra-passe de fábrica. Ângulo: não foi génio, foi a porta aberta. Fecho com 3 verificações de 5 minutos para pequenos negócios em Portugal e nos PALOP.",
+    "capa_titulo": "Ciberataque com IA em Portugal: não foi génio",
+    "capa_sub": "Foi a porta aberta. 3 verificações rápidas para o teu negócio",
+    "slides": [
+      {
+        "tipo": "dado",
+        "extra": "170.328",
+        "titulo": "registos roubados de **um só** organismo público",
+        "texto": "Nomes, emails, telefones, NIF e palavras-passe. Os ataques foram entre 25 de setembro e 8 de outubro de 2026.",
+        "fonte": "Modat e CERT.PT (CNCS)"
+      },
+      {
+        "tipo": "dica",
+        "kick": "COMO FOI",
+        "titulo": "Uma pessoa deu ordens. *A IA fez o resto.*",
+        "texto": "O agente de IA procurou falhas, escreveu os programas de ataque e testou os acessos, sozinho. Atacou **4 organismos públicos** e um fornecedor de alojamento web.",
+        "fonte": "Modat e CERT.PT"
+      },
+      {
+        "tipo": "dica",
+        "kick": "O MAIS GRAVE",
+        "titulo": "A IA *não era génia.* Era rápida.",
+        "texto": "Entrou por um servidor **sem atualizações há anos**, protegido com a **palavra-passe que veio de fábrica**. De 35 tentativas, 18 resultaram.",
+        "fonte": "Modat"
+      },
+      {
+        "tipo": "erro",
+        "titulo": "E o teu negócio *tem a mesma porta aberta?*",
+        "texto": "Router, câmaras, máquina de pagamentos, programa de faturação. Quase todos ficam com a palavra-passe da caixa. Para uma IA que ataca **milhares de alvos ao mesmo tempo**, uma loja é tão fácil como um ministério."
+      },
+      {
+        "tipo": "passo",
+        "titulo": "15 minutos *que te protegem*",
+        "texto": "1) Troca a palavra-passe de fábrica do router, câmaras e faturação 2) Instala as atualizações pendentes 3) Ativa a verificação em dois passos no email"
+      }
+    ],
+    "cta_titulo": "Faz as *3 verificações* ainda hoje",
+    "cta_comentario": "SEGURO",
+    "legenda": "Ciberataque com IA em Portugal: um agente de inteligência artificial entrou em 4 organismos públicos, e não precisou de nada novo.\n\nA investigação foi feita pela Modat com o CERT.PT, a equipa do Centro Nacional de Cibersegurança que responde a incidentes. Entre 25 de setembro e 8 de outubro, uma pessoa dirigiu um agente de IA contra o setor público português. De um só organismo saíram 170.328 registos com nomes, emails, NIF e palavras-passe.\n\nO mais importante para ti não é o número. É a forma como entrou. Um servidor sem suporte do fabricante há anos. Uma consola protegida com a palavra-passe de fábrica. Palavras-passe guardadas de forma que se podiam reverter. Falhas conhecidas há muito tempo.\n\nA IA não tornou o atacante mais inteligente. Tornou-o mais rápido e capaz de procurar portas abertas em muitos sítios ao mesmo tempo.\n\nIsto não é só um problema do Estado. Uma loja em Lisboa, um restaurante na Praia ou um escritório em Luanda também têm router, câmaras, email e programa de faturação. Muitas vezes com as definições que vieram da caixa. Para quem ataca de forma automática, uma pequena empresa com a porta aberta é tão fácil como um ministério.\n\nComo empreendedor cabo-verdiano, vejo a segurança digital como a disciplina básica de qualquer negócio: dá pouco trabalho e evita perder a confiança dos clientes.\n\nQual destas 3 verificações ainda não fizeste no teu negócio?\n\nGuarda este post para fazeres as verificações hoje e comenta SEGURO para receberes a lista.\n\nFonte: Modat e CERT.PT, via TugaTech",
+    "hashtags": [
+      "ciberseguranca",
+      "segurancadigital",
+      "inteligenciaartificial",
+      "pequenasempresas",
+      "empreendedores"
+    ],
+    "fontes": [
+      "https://modat.io/blog/when-the-attacker-is-an-ai-agent/",
+      "https://tugatech.com.pt/t95964-agente-de-ia-invade-quatro-organismos-publicos-em-portugal-e-extrai-170-328-registos",
+      "https://pplware.sapo.pt/internet/seguranca/um-agente-de-ia-atacou-o-setor-publico-portugues-e-nao-precisou-de-nada-novo/",
+      "https://techbit.pt/cert-pt-modat-ataque-ia-organismos-publicos-portugal/",
+      "https://www.uc.pt/site/assets/files/475840/20211008_sugestoes_casa_cibersegura_cncs.pdf",
+      "https://www.eset.com/pt/about/imprensa/artigos/a-palavra-passe-padrao-do-seu-router-wi-fi-pode-ser-um-risco-para-a-seguranca/"
+    ],
+    "pilar": "tecnologia",
+    "capa_tag": "⚠ ALERTA · PORTUGAL",
+    "capa_manchete": "Uma IA invadiu *4 organismos do Estado português* e entrou pela palavra-passe de fábrica",
+    "capa_img": "/private/tmp/claude-501/-Users-eriksonsequeira/db6d2288-49d1-478e-a642-a83083faaecf/scratchpad/img1/imagens/img03.jpg"
+  }
+}
