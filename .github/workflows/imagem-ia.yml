@@ -1,0 +1,46 @@
+name: Imagem IA (capa)
+
+on:
+  workflow_dispatch:
+    inputs:
+      prompts:
+        description: "Um pedido por linha (em inglês); gera 1080x1350"
+        required: true
+      w:
+        default: "1080"
+      h:
+        default: "1352"
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: ip
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pillow
+      - env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          PROMPTS: ${{ inputs.prompts }}
+          W: ${{ inputs.w }}
+          H: ${{ inputs.h }}
+        run: |
+          python - <<'PY'
+          import os, importlib.util
+          from pathlib import Path
+          spec = importlib.util.spec_from_file_location("aiimages", "ip/aiimages.py")
+          m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+          out = Path("imagens"); out.mkdir()
+          for i, p in enumerate([l.strip() for l in os.environ["PROMPTS"].splitlines() if l.strip()], 1):
+              r = m.generate(p, "", out / f"img{i:02d}.jpg", int(os.environ["W"]), int(os.environ["H"]))
+              print(i, "ok" if r else "falhou", p[:80])
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: imagens
+          path: imagens/
