@@ -153,23 +153,21 @@
     "https://en.wikipedia.org/wiki/List_of_World_Heritage_Sites_in_Angola"
    ],
    "ig": "18120965558015209"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 14,
    "titulo": "Uma maratona em menos de 2 horas",
    "texto": "A 12 de outubro de 2019, em Viena, o queniano Eliud Kipchoge correu 42,195 km em 1:59:40. Foi o primeiro ser humano a correr uma maratona abaixo das duas horas. Não conta como recorde oficial, por ter sido uma prova especial.",
-   "emoji": "🏃🏿‍♂️",
    "pais": "Quénia",
-   "fonte": "World Athletics",
    "fontes": [
     "https://worldathletics.org/news/report/eliud-kipchoge-breaks-two-hours-vienna",
     "https://olympics.com/en/news/eliud-kipchoge-first-sub-two-hour-marathon",
     "https://www.npr.org/2019/10/12/769732863/eliud-kipchoge-dashes-past-2-hour-marathon-barrier-in-assisted-event"
    ],
-   "numero": 14,
-   "img": "c0014.jpg"
-  },
+   "ig": "18148222717525319"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "O lago com mais peixes do mundo",
    "texto": "O Lago Niassa, partilhado por Moçambique, Malawi e Tanzânia, tem mais espécies de peixes do que qualquer outro lago do planeta. A maioria são ciclídeos coloridos que não existem em mais nenhum lugar da Terra.",
