@@ -246,15 +246,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhQm7-OqakT/",
    "data": "2026-12-22T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 22,
    "heroi": "Eugénio Tavares",
    "fila": "Eugénio Tavares",
-   "pasta": "media/ep22-eugenio-tavares"
-  },
+   "pasta": "media/ep22-eugenio-tavares",
+   "youtube": "https://youtube.com/shorts/xDS7tvo0DCw",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DhTMNTGzFPJ/",
+   "data": "2026-12-23T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 23,
    "heroi": "Rainha Amina de Zazzau",
