@@ -1,0 +1,79 @@
+{
+ "heroi": "Alda Espírito Santo",
+ "datas": "1926 – 2010",
+ "paises": "São Tomé e Príncipe",
+ "personagem": "Black African woman, dark brown skin, around 45 years old, dignified and determined expression, warm intelligent eyes, short natural black hair neatly combed back, small gold earrings, wearing a modest 1960s-1970s knee-length dress in deep green with a colorful patterned African wax-print headscarf or shawl over her shoulders, holding a notebook and pen, poised and elegant like a teacher and poet",
+ "titulo_ecra": "PRESA. DEPOIS ESCREVEU O HINO.",
+ "cenas": [
+  {
+   "texto": "Prenderam-na por lutar pela liberdade. Depois, escreveu o hino do seu país.",
+   "ano": null,
+   "prompt": "HERO standing tall on a green tropical hilltop at sunrise, holding a notebook to her chest, wind moving her shawl, lush volcanic peaks and ocean behind her, golden light, powerful heroic low-angle composition, empty sky in lower third kept clear"
+  },
+  {
+   "texto": "Chamava-se Alda Espírito Santo. Nasceu em 1926, na ilha de São Tomé.",
+   "ano": "1926",
+   "prompt": "Colonial-era São Tomé town by the sea in the 1920s, pastel houses, palm trees, cocoa trees on green hills, a young Black African mother with dark brown skin in a period dress holding a baby girl, peaceful warm morning light"
+  },
+  {
+   "texto": "Foi estudar para Lisboa. Lá, juntou-se a jovens africanos como Amílcar Cabral e Agostinho Neto.",
+   "ano": null,
+   "prompt": "Lisbon street in the late 1940s with tiled facades and a tram, young HERO in a 1940s coat walking with a group of young Black African men with dark brown skin in suits and overcoats, talking passionately, autumn light"
+  },
+  {
+   "texto": "Em 1951, fundaram o Centro de Estudos Africanos. As reuniões eram na casa onde ela vivia.",
+   "ano": "1951",
+   "prompt": "Cozy 1950s Lisbon apartment living room at night, young HERO leading a discussion around a table with young Black African students with dark brown skin, lamplight, cups of coffee, stacks of closed books, an atmosphere of hope and ideas"
+  },
+  {
+   "texto": "Em 1953, voltou à terra natal como professora. Nesse ano, denunciou em poesia a tragédia de Batepá.",
+   "ano": "1953",
+   "prompt": "HERO teaching in a simple tropical classroom in São Tomé, Black African children with dark brown skin in school uniforms sitting at wooden desks, then HERO at night writing by an oil lamp with a serious determined face, palm trees outside the window"
+  },
+  {
+   "texto": "Em 1965, foi presa pelas autoridades coloniais e passou meses na prisão. Não se calou.",
+   "ano": "1965",
+   "prompt": "HERO standing upright and calm beside a barred window in an old stone fortress, pale light falling on her face, firm unbroken gaze looking out at the sky, holding a small pencil, dignity and quiet strength"
+  },
+  {
+   "texto": "Em 1975, São Tomé e Príncipe ficou independente. Os seus versos tornaram-se o hino: Independência Total.",
+   "ano": "1975",
+   "prompt": "Joyful independence celebration in São Tomé, crowds of Black African people with dark brown skin in festive colorful clothes singing and dancing, fireworks in the evening sky over the bay, HERO among them with arms raised, smiling with tears of joy"
+  },
+  {
+   "texto": "Foi ministra da Educação e presidiu à Assembleia Nacional durante cerca de uma década.",
+   "ano": null,
+   "prompt": "HERO speaking with authority at a wooden podium in a modest parliament hall, Black African deputies with dark brown skin in suits and dresses listening attentively, warm daylight through tall windows"
+  },
+  {
+   "texto": "Partiu em 2010. Hoje, sempre que o hino ecoa, ecoa também a sua voz.",
+   "ano": "2010",
+   "prompt": "Black African schoolchildren with dark brown skin in uniforms singing proudly outdoors in São Tomé, hands on hearts, green mountains and the ocean behind, a soft glowing silhouette of HERO smiling in the sky above them, golden sunset"
+  },
+  {
+   "texto": "Alda Espírito Santo. Heroína de África.",
+   "ano": null,
+   "prompt": "Portrait of HERO, proud and serene, standing in front of lush São Tomé rainforest and the volcanic Pico Cão Grande at golden hour, notebook in hand, epic and dignified"
+  }
+ ],
+ "legenda": "Prenderam-na por lutar pela liberdade. Anos depois, os seus versos tornaram-se o hino do seu país. 🇸🇹\nAlda Espírito Santo nasceu em São Tomé em 1926. Em Lisboa, ao lado de Amílcar Cabral e Agostinho Neto, ajudou a fundar o Centro de Estudos Africanos.\nProfessora e poetisa, denunciou Batepá em verso, foi presa em 1965 e não se calou.\nEscreveu \"Independência Total\", foi ministra e presidiu à Assembleia Nacional.\nJá sabias que o hino de São Tomé e Príncipe foi escrito por uma mulher? Conta-nos nos comentários 👇\nSegue @herois_africanos para conheceres mais heróis da nossa história.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "AldaEspiritoSanto",
+  "SaoTomeEPrincipe",
+  "PALOP",
+  "HistoriaAfricana",
+  "MulheresAfricanas",
+  "PoesiaAfricana"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Alda_Neves_da_Gra%C3%A7a_do_Esp%C3%ADrito_Santo",
+  "https://pt.wikipedia.org/wiki/Alda_Esp%C3%ADrito_Santo",
+  "https://www.ufrgs.br/africanas/alda-espirito-santo-1926-2010/",
+  "https://www.rtp.pt/noticias/cultura/novo-livro-traz-dimensao-poetica-e-voz-insubmissa-de-alda-espirito-santo_n1771810"
+ ],
+ "numero": 27,
+ "fila": "Alda Espírito Santo",
+ "proximo": "O PAI DA CONSCIÊNCIA NEGRA|que morreu sob custódia policial aos 30 anos",
+ "thumb_ms": 93500
+}
