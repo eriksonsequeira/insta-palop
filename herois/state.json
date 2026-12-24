@@ -257,15 +257,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhTMNTGzFPJ/",
    "data": "2026-12-23T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 23,
    "heroi": "Rainha Amina de Zazzau",
    "fila": "Rainha Amina de Zazzau",
-   "pasta": "media/ep23-rainha-amina-de-zazzau"
-  },
+   "pasta": "media/ep23-rainha-amina-de-zazzau",
+   "youtube": "https://youtube.com/shorts/Zb5nhn-K3zs",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DhVwOA_PGvV/",
+   "data": "2026-12-24T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 24,
    "heroi": "Agostinho Neto",
