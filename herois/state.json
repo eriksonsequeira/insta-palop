@@ -277,6 +277,12 @@
    "heroi": "Miriam Makeba",
    "fila": "Miriam Makeba",
    "pasta": "media/ep25-miriam-makeba"
+  },
+  {
+   "numero": 26,
+   "heroi": "Ahmed Baba",
+   "fila": "Ahmed Baba de Tombuctu",
+   "pasta": "media/ep26-ahmed-baba-de-tombuctu"
   }
  ]
 }
