@@ -193,7 +193,62 @@
    ],
    "numero": 16,
    "img": "c0016.jpg"
+  },
+  {
+   "titulo": "O primeiro ouro olímpico de Moçambique",
+   "texto": "A 25 de setembro de 2000, nos Jogos Olímpicos de Sydney, Maria Mutola venceu os 800 metros em 1:56.15. Foi a primeira medalha de ouro olímpica de sempre para Moçambique. Quatro anos antes, em Atlanta, tinha ganho o bronze.",
+   "emoji": "🥇",
+   "pais": "Moçambique",
+   "fonte": "Olympedia",
+   "fontes": [
+    "https://www.olympedia.org/results/65741",
+    "https://olympics.com/pt/atletas/maria-mutola",
+    "https://worldathletics.org/competitions/olympic-games/27th-olympic-games-2363/results/women/800-metres/final/result"
+   ],
+   "numero": 17,
+   "img": "c0017.jpg"
+  },
+  {
+   "titulo": "O primeiro coração transplantado",
+   "texto": "A 3 de dezembro de 1967, no Hospital Groote Schuur, na Cidade do Cabo, uma equipa liderada pelo cirurgião Christiaan Barnard fez o primeiro transplante de coração entre humanos. O doente chamava-se Louis Washkansky. A medicina nunca mais foi a mesma.",
+   "emoji": "❤️",
+   "pais": "África do Sul",
+   "fonte": "Guinness World Records",
+   "fontes": [
+    "https://www.guinnessworldrecords.com/world-records/first-heart-transplant-operation",
+    "https://humanities.uct.ac.za/news/worlds-first-heart-transplant",
+    "https://www.history.com/this-day-in-history/december-3/first-human-heart-transplant"
+   ],
+   "numero": 18,
+   "img": "c0018.jpg"
+  },
+  {
+   "titulo": "A montanha que está sozinha",
+   "texto": "O Kilimanjaro, na Tanzânia, tem 5895 metros. É o ponto mais alto de África e a montanha isolada mais alta do mundo: não pertence a nenhuma cordilheira. A UNESCO classificou o seu parque nacional como Património Mundial em 1987.",
+   "emoji": "🏔️",
+   "pais": "Tanzânia",
+   "fonte": "UNESCO",
+   "fontes": [
+    "https://whc.unesco.org/en/list/403",
+    "https://www.guinnessworldrecords.com/world-records/112977-highest-free-standing-mountain"
+   ],
+   "numero": 19,
+   "img": "c0019.jpg"
+  },
+  {
+   "titulo": "O obelisco que voltou a casa",
+   "texto": "O Obelisco de Axum, na Etiópia, tem 24 metros e cerca de 1700 anos. Foi levado para Roma em 1937. Regressou em 2005 e, com o apoio da UNESCO, voltou a ficar de pé no seu lugar original em 2008.",
+   "emoji": "🗿",
+   "pais": "Etiópia",
+   "fonte": "ONU / UNESCO",
+   "fontes": [
+    "https://news.un.org/en/node/268092",
+    "https://whc.unesco.org/en/news/456",
+    "https://archive.archaeology.org/0905/abstracts/aksum.html"
+   ],
+   "numero": 20,
+   "img": "c0020.jpg"
   }
  ],
- "n": 16
+ "n": 20
 }
