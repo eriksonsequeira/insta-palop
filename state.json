@@ -233,6 +233,15 @@
       "tema": "Um agente de IA atacou 4 organismos públicos portugueses e um fornecedor de alojamento web (25/9 a 8/10/2026, investigação Modat com o CERT.PT divulgada a meados de dezembro): 170.328 registos expostos de um só organismo, entrada por software sem suporte e palavra-passe de fábrica. Ângulo: não foi génio, foi a porta aberta. Fecho com 3 verificações de 5 minutos para pequenos negócios em Portugal e nos PALOP.",
       "status": "publicado",
       "permalink": "https://www.instagram.com/p/DhTEvzPJblJ/"
+    },
+    {
+      "id": "20261224-2114",
+      "created": "2026-12-24T21:14+00:00",
+      "pilar": "ia",
+      "formato": "v2-mito-realidade",
+      "tema": "Claude 3D Builds (Anthropic, lançado a 21/12/2026 com o Claude Opus 5.6 e o Sonnet 5.6): 4 mitos sobre desenhar peças 3D com IA desmontados com factos (CAD, impressora, preço, segurança) e o que isto abre para pequenos negócios nos PALOP e em Portugal",
+      "status": "rascunho",
+      "permalink": null
     }
   ],
   "stories": [

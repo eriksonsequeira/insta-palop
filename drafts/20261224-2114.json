@@ -1,0 +1,104 @@
+{
+  "id": "20261224-2114",
+  "pilar": "ia",
+  "formato": "v2-mito-realidade",
+  "design": {
+    "paleta": "creme-coral",
+    "capa": "numero",
+    "layout": "b",
+    "fonte": "sora"
+  },
+  "tema": "Claude 3D Builds (Anthropic, lançado a 21/12/2026 com o Claude Opus 5.6 e o Sonnet 5.6): 4 mitos sobre desenhar peças 3D com IA desmontados com factos (CAD, impressora, preço, segurança) e o que isto abre para pequenos negócios nos PALOP e em Portugal",
+  "legenda": "Impressão 3D com inteligência artificial: já não precisas de ser engenheiro para desenhar uma peça.\n\nA 21 de dezembro, a Anthropic lançou o Claude Opus 5.6 e o Sonnet 5.6. A novidade que mais me chamou a atenção não foi o modelo. Foi o Claude 3D Builds: escreves o que queres, ou mostras um esboço, e a IA devolve um modelo 3D pronto a afinar e exportar.\n\nO que isto muda na prática:\n→ O desenho deixa de ser a barreira. Sobra a parte que conta: saber que problema queres resolver.\n→ Dá medidas concretas no pedido (largura, altura, espessura) e diz como vais fabricar a peça. A própria Anthropic recomenda isto.\n→ Começa por objetos simples, que não aguentam peso: suportes, organizadores, porta-menus.\n\nE nos PALOP? Pensa num suporte para o QR code de pagamento no balcão, um porta-menu para o restaurante, um organizador para a oficina. Há aqui espaço para um pequeno serviço de peças por encomenda para lojas e empreendedores do bairro. Quem tiver uma impressora 3D desenha com a IA e imprime. Quem não tiver pode começar pelos moldes em cartão.\n\nAtenção: o 3D Builds ainda está em beta e só nos planos pagos. Experimenta com calma antes de prometer prazos a clientes.\n\nQue peça farias primeiro para o teu negócio?\n\nGuarda este post e comenta PEÇA se queres que eu teste o 3D Builds com um caso real.\n\nFonte: Anthropic",
+  "hashtags": [
+    "impressao3d",
+    "inteligenciaartificial",
+    "claudeai",
+    "ferramentasdeia",
+    "empreendedorismodigital"
+  ],
+  "fontes": [
+    "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "https://claude.com/resources/articles/claude-3d-builds",
+    "https://support.claude.com/en/articles/19151300",
+    "https://claude.com/pricing",
+    "https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/",
+    "https://seekingalpha.com/news/4685420-anthropic-unveils-claude-opus-56-sonnet-56-models-announces-claude-3d-builds"
+  ],
+  "alt_text": "Impressão 3D com IA: mito ou realidade? — O Claude 3D Builds saiu a 21/12. O que faz mesmo e o que não faz.",
+  "images": [
+    "01.jpg",
+    "02.jpg",
+    "03.jpg",
+    "04.jpg",
+    "05.jpg",
+    "06.jpg"
+  ],
+  "v2": {
+    "formato": "mito-realidade",
+    "tema": "Claude 3D Builds (Anthropic, lançado a 21/12/2026 com o Claude Opus 5.6 e o Sonnet 5.6): 4 mitos sobre desenhar peças 3D com IA desmontados com factos (CAD, impressora, preço, segurança) e o que isto abre para pequenos negócios nos PALOP e em Portugal",
+    "capa_titulo": "Impressão 3D com IA: mito ou realidade?",
+    "capa_sub": "O Claude 3D Builds saiu a 21/12. O que faz mesmo e o que não faz.",
+    "slides": [
+      {
+        "tipo": "comparacao",
+        "titulo": "Preciso de saber CAD para criar uma peça 3D?",
+        "texto": "Não. Com o Claude 3D Builds descreves o objeto, ou mostras uma foto ou um esboço em papel, e a IA cria o modelo 3D. Depois pedes ajustes no chat.",
+        "extra": "MITO::Só para quem domina programas de CAD|REALIDADE::A Anthropic diz que não precisas de experiência em CAD",
+        "url": "",
+        "chip": "",
+        "resultado": "",
+        "icone": "✏️"
+      },
+      {
+        "tipo": "comparacao",
+        "titulo": "Sem impressora 3D, isto não me serve?",
+        "texto": "Serve. Exporta ficheiros para impressão 3D (STL, 3MF) e para outros programas de CAD (STEP). E cria moldes para imprimir em papel e montar com tesoura e cartão.",
+        "extra": "MITO::Sem impressora 3D não dá para nada|REALIDADE::Gera moldes imprimíveis para montar em cartão",
+        "url": "",
+        "chip": "",
+        "resultado": "",
+        "icone": "✂️"
+      },
+      {
+        "tipo": "comparacao",
+        "titulo": "É grátis como o resto do Claude?",
+        "texto": "Não. O Sonnet 5.6 é o novo modelo grátis do claude.ai, mas o 3D Builds está em beta só nos planos pagos e gasta mais uso do que uma conversa normal.",
+        "extra": "MITO::Vem incluído no plano grátis|REALIDADE::Só Pro (20 $/mês), Max e Ultra, em beta",
+        "url": "",
+        "chip": "",
+        "resultado": "",
+        "icone": "💳"
+      },
+      {
+        "tipo": "comparacao",
+        "titulo": "Se a IA testou a peça, posso confiar?",
+        "texto": "O 3D Builds simula a peça e estima onde pode dobrar ou partir. Mas a própria Anthropic avisa: se segura peso ou afeta a segurança, testa-a também na vida real.",
+        "extra": "MITO::A simulação garante que a peça aguenta|REALIDADE::É uma estimativa; a Anthropic pede testes reais",
+        "url": "",
+        "chip": "",
+        "resultado": "",
+        "icone": "⚠️"
+      }
+    ],
+    "cta_titulo": "Guarda para quando precisares de uma peça",
+    "cta_comentario": "PEÇA",
+    "legenda": "Impressão 3D com inteligência artificial: já não precisas de ser engenheiro para desenhar uma peça.\n\nA 21 de dezembro, a Anthropic lançou o Claude Opus 5.6 e o Sonnet 5.6. A novidade que mais me chamou a atenção não foi o modelo. Foi o Claude 3D Builds: escreves o que queres, ou mostras um esboço, e a IA devolve um modelo 3D pronto a afinar e exportar.\n\nO que isto muda na prática:\n→ O desenho deixa de ser a barreira. Sobra a parte que conta: saber que problema queres resolver.\n→ Dá medidas concretas no pedido (largura, altura, espessura) e diz como vais fabricar a peça. A própria Anthropic recomenda isto.\n→ Começa por objetos simples, que não aguentam peso: suportes, organizadores, porta-menus.\n\nE nos PALOP? Pensa num suporte para o QR code de pagamento no balcão, um porta-menu para o restaurante, um organizador para a oficina. Há aqui espaço para um pequeno serviço de peças por encomenda para lojas e empreendedores do bairro. Quem tiver uma impressora 3D desenha com a IA e imprime. Quem não tiver pode começar pelos moldes em cartão.\n\nAtenção: o 3D Builds ainda está em beta e só nos planos pagos. Experimenta com calma antes de prometer prazos a clientes.\n\nQue peça farias primeiro para o teu negócio?\n\nGuarda este post e comenta PEÇA se queres que eu teste o 3D Builds com um caso real.\n\nFonte: Anthropic",
+    "hashtags": [
+      "impressao3d",
+      "inteligenciaartificial",
+      "claudeai",
+      "ferramentasdeia",
+      "empreendedorismodigital"
+    ],
+    "fontes": [
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "https://claude.com/resources/articles/claude-3d-builds",
+      "https://support.claude.com/en/articles/19151300",
+      "https://claude.com/pricing",
+      "https://www.androidauthority.com/claude-opus-5-6-sonnet-5-6-released-3748981/",
+      "https://seekingalpha.com/news/4685420-anthropic-unveils-claude-opus-56-sonnet-56-models-announces-claude-3d-builds"
+    ],
+    "pilar": "ia"
+  }
+}
