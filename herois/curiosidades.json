@@ -189,23 +189,21 @@
     "https://www.ebsco.com/research-starters/history/university-al-quaraouiyine"
    ],
    "ig": "18153459256566437"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 17,
    "titulo": "O primeiro ouro olímpico de Moçambique",
    "texto": "A 25 de setembro de 2000, nos Jogos Olímpicos de Sydney, Maria Mutola venceu os 800 metros em 1:56.15. Foi a primeira medalha de ouro olímpica de sempre para Moçambique. Quatro anos antes, em Atlanta, tinha ganho o bronze.",
-   "emoji": "🥇",
    "pais": "Moçambique",
-   "fonte": "Olympedia",
    "fontes": [
     "https://www.olympedia.org/results/65741",
     "https://olympics.com/pt/atletas/maria-mutola",
     "https://worldathletics.org/competitions/olympic-games/27th-olympic-games-2363/results/women/800-metres/final/result"
    ],
-   "numero": 17,
-   "img": "c0017.jpg"
-  },
+   "ig": "18119003492132654"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "O primeiro coração transplantado",
    "texto": "A 3 de dezembro de 1967, no Hospital Groote Schuur, na Cidade do Cabo, uma equipa liderada pelo cirurgião Christiaan Barnard fez o primeiro transplante de coração entre humanos. O doente chamava-se Louis Washkansky. A medicina nunca mais foi a mesma.",
