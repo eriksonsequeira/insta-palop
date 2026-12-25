@@ -268,15 +268,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhVwOA_PGvV/",
    "data": "2026-12-24T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 24,
    "heroi": "Agostinho Neto",
    "fila": "Agostinho Neto",
-   "pasta": "media/ep24-agostinho-neto"
-  },
+   "pasta": "media/ep24-agostinho-neto",
+   "youtube": "https://youtube.com/shorts/rqE_gRdN8js",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DhYWBWgBS9r/",
+   "data": "2026-12-25T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 25,
    "heroi": "Miriam Makeba",
