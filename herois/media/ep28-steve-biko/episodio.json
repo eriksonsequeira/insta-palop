@@ -1,0 +1,80 @@
+{
+ "heroi": "Steve Biko",
+ "datas": "1946 – 1977",
+ "paises": "África do Sul",
+ "personagem": "Black African man, dark brown skin, about 28 years old, tall and broad-shouldered with a strong athletic build, short natural rounded afro hair, broad warm face, high cheekbones, full lips, intense calm dark eyes, clean-shaven, confident gentle smile; wears 1970s South African clothing: a light open-collar short-sleeved shirt, dark flared trousers, simple wristwatch",
+ "titulo_ecra": "PROIBIRAM-NO DE FALAR. NÃO O CALARAM.",
+ "cenas": [
+  {
+   "texto": "Proibiram-no de falar em público, de publicar e de sair da cidade. Mesmo assim, mudou um país.",
+   "ano": null,
+   "prompt": "HERO standing tall and proud on a hill at golden sunset, looking straight ahead with a firm calm gaze, wind in his shirt, a small 1970s South African town and green rolling hills of the Eastern Cape behind him, dramatic warm sky, heroic low-angle composition, empty space in the lower third"
+  },
+  {
+   "texto": "Chamava-se Steve Biko. Nasceu em 1946, em Tarkastad, na África do Sul.",
+   "ano": "1946",
+   "prompt": "Small rural village in the Eastern Cape of South Africa in the 1940s, simple house with a corrugated roof, a Black African grandmother with dark brown skin in a headscarf and long dress holding a newborn baby wrapped in a blanket at the doorway, soft morning light, dry hills and mountains in the background"
+  },
+  {
+   "texto": "Perdeu o pai aos quatro anos. A mãe criou-o sozinha, num país dividido pelo apartheid.",
+   "ano": null,
+   "prompt": "A Black African mother with dark brown skin, in a modest 1950s dress and headscarf, walking hand in hand with her small Black African son with dark brown skin, about five years old, in shorts and a clean shirt, along a dusty township road at dawn, tender protective mood, simple houses around them"
+  },
+  {
+   "texto": "Foi expulso da escola por razões políticas. Mesmo assim, entrou em Medicina.",
+   "ano": null,
+   "prompt": "HERO as a young university student in the late 1960s, wearing a white lab coat over his shirt, standing in a medical school classroom with anatomy charts without text, looking determined, other Black African students with dark brown skin in lab coats around him, bright daylight through tall windows"
+  },
+  {
+   "texto": "Em 1969, ajudou a fundar uma organização de estudantes negros. Nascia a Consciência Negra.",
+   "ano": "1969",
+   "prompt": "HERO speaking passionately to a gathering of young Black African university students with dark brown skin in 1960s clothing, seated in a lecture hall, everyone listening intently and inspired, raised hands, warm light, sense of a movement being born"
+  },
+  {
+   "texto": "A sua mensagem era simples: ser negro é ser belo. Liberta primeiro a tua mente.",
+   "ano": null,
+   "prompt": "Close-up of HERO with a gentle confident smile, touching his temple with two fingers as if saying think free, behind him a glowing sunrise and silhouettes of proud young Black African people with dark brown skin and natural afros raising their fists to the sky, uplifting mood"
+  },
+  {
+   "texto": "Em 1973, o governo baniu-o. Ficou preso à sua cidade, mas continuou a lutar.",
+   "ano": "1973",
+   "prompt": "HERO sitting at a simple wooden desk by a window at night in a modest 1970s home, writing on sheets of paper by lamplight, with a calm determined expression, a quiet small-town street outside the window, cosy amber light"
+  },
+  {
+   "texto": "Em 1977, foi detido pela polícia. Semanas depois, perdeu a vida sob custódia. Tinha trinta anos.",
+   "ano": "1977",
+   "prompt": "Silhouette of an empty chair beside a small barred window with a single beam of light coming through, dust floating in the light, melancholic and dignified atmosphere, a single white flower on the windowsill, no people"
+  },
+  {
+   "texto": "Milhares de pessoas foram ao seu funeral. As suas ideias inspiraram gerações na luta contra o apartheid.",
+   "ano": null,
+   "prompt": "A huge peaceful crowd of Black African people with dark brown skin in 1970s clothing filling a stadium, many raising fists in respect and singing together, a large framed portrait painting of HERO held up high, dramatic sky with sunbeams breaking through clouds, sense of unity and pride"
+  },
+  {
+   "texto": "Steve Biko. Herói de África.",
+   "ano": null,
+   "prompt": "Epic portrait of HERO standing proudly in front of a radiant sunrise over the Eastern Cape hills, looking toward the horizon with a calm, confident smile, golden light around him, heroic and timeless, empty space in the lower third"
+  }
+ ],
+ "legenda": "Proibiram-no de falar em público, de publicar e de sair da cidade. Mesmo assim, mudou a África do Sul. ✊🏿\nSteve Biko nasceu em 1946 e foi expulso da escola por razões políticas, mas chegou a estudar Medicina.\nEm 1969 ajudou a fundar a SASO e espalhou a Consciência Negra: \"Ser negro é ser belo.\"\nPerdeu a vida sob custódia da polícia em 1977, com apenas 30 anos. As suas ideias continuam vivas.\n\"A arma mais poderosa do opressor é a mente do oprimido.\" O que significa esta frase para ti? Escreve nos comentários 👇🏿\nSegue @herois_africanos para conheceres mais heróis da nossa história.",
+ "hashtags": [
+  "SteveBiko",
+  "HeroisDeAfrica",
+  "ConscienciaNegra",
+  "AfricaDoSul",
+  "HistoriaAfricana",
+  "PALOP",
+  "BlackIsBeautiful"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Steve_Biko",
+  "https://www.sahistory.org.za/people/stephen-bantu-biko",
+  "https://www.encyclopedia.com/people/history/southern-african-history-biographies/steve-biko",
+  "https://www.ebsco.com/research-starters/history/steve-biko",
+  "https://overcomingapartheid.msu.edu/sidebar/kid=163-581-4/"
+ ],
+ "numero": 28,
+ "fila": "Steve Biko",
+ "proximo": "A LEOA DE LISABI|que obrigou um rei a abdicar em 1949",
+ "thumb_ms": 92800
+}
