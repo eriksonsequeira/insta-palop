@@ -213,22 +213,20 @@
     "https://www.history.com/this-day-in-history/december-3/first-human-heart-transplant"
    ],
    "ig": "18114091358253264"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 19,
    "titulo": "A montanha que está sozinha",
    "texto": "O Kilimanjaro, na Tanzânia, tem 5895 metros. É o ponto mais alto de África e a montanha isolada mais alta do mundo: não pertence a nenhuma cordilheira. A UNESCO classificou o seu parque nacional como Património Mundial em 1987.",
-   "emoji": "🏔️",
    "pais": "Tanzânia",
-   "fonte": "UNESCO",
    "fontes": [
     "https://whc.unesco.org/en/list/403",
     "https://www.guinnessworldrecords.com/world-records/112977-highest-free-standing-mountain"
    ],
-   "numero": 19,
-   "img": "c0019.jpg"
-  },
+   "ig": "18159519805547932"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "O obelisco que voltou a casa",
    "texto": "O Obelisco de Axum, na Etiópia, tem 24 metros e cerca de 1700 anos. Foi levado para Roma em 1937. Regressou em 2005 e, com o apoio da UNESCO, voltou a ficar de pé no seu lugar original em 2008.",
