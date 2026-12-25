@@ -201,23 +201,21 @@
     "https://worldathletics.org/competitions/olympic-games/27th-olympic-games-2363/results/women/800-metres/final/result"
    ],
    "ig": "18119003492132654"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 18,
    "titulo": "O primeiro coração transplantado",
    "texto": "A 3 de dezembro de 1967, no Hospital Groote Schuur, na Cidade do Cabo, uma equipa liderada pelo cirurgião Christiaan Barnard fez o primeiro transplante de coração entre humanos. O doente chamava-se Louis Washkansky. A medicina nunca mais foi a mesma.",
-   "emoji": "❤️",
    "pais": "África do Sul",
-   "fonte": "Guinness World Records",
    "fontes": [
     "https://www.guinnessworldrecords.com/world-records/first-heart-transplant-operation",
     "https://humanities.uct.ac.za/news/worlds-first-heart-transplant",
     "https://www.history.com/this-day-in-history/december-3/first-human-heart-transplant"
    ],
-   "numero": 18,
-   "img": "c0018.jpg"
-  },
+   "ig": "18114091358253264"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "A montanha que está sozinha",
    "texto": "O Kilimanjaro, na Tanzânia, tem 5895 metros. É o ponto mais alto de África e a montanha isolada mais alta do mundo: não pertence a nenhuma cordilheira. A UNESCO classificou o seu parque nacional como Património Mundial em 1987.",
