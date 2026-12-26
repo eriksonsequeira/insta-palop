@@ -240,7 +240,62 @@
    ],
    "numero": 20,
    "img": "c0020.jpg"
+  },
+  {
+   "titulo": "A aldeia dentro de um vulcão",
+   "texto": "Na ilha do Fogo, em Cabo Verde, ergue-se o Pico do Fogo, com 2829 metros. É o ponto mais alto do país. Dentro da enorme cratera, a Chã das Caldeiras, vive uma comunidade que cultiva vinha em solo vulcânico.",
+   "emoji": "🌋",
+   "pais": "Cabo Verde",
+   "fonte": "NASA Earth Observatory",
+   "fontes": [
+    "https://earthobservatory.nasa.gov/IOTD/view.php?id=38963",
+    "https://en.wikipedia.org/wiki/Mount_Fogo",
+    "https://en.wikipedia.org/wiki/Ch%C3%A3_das_Caldeiras"
+   ],
+   "numero": 21,
+   "img": "c0021.jpg"
+  },
+  {
+   "titulo": "O país com mais pirâmides",
+   "texto": "Não é o Egito. É o Sudão. Os reis de Kush, na antiga Núbia, construíram mais pirâmides do que os faraós. Mais pequenas e inclinadas, muitas estão em Meroé, Património Mundial da UNESCO desde 2011.",
+   "emoji": "🔺",
+   "pais": "Sudão",
+   "fonte": "National Geographic",
+   "fontes": [
+    "https://www.nationalgeographic.com/history/history-magazine/article/ancient-egypt-nubian-kingdom-pyramids-sudan",
+    "https://www.history.co.uk/articles/sudan-so-many-pyramids",
+    "https://whc.unesco.org/en/list/1336"
+   ],
+   "numero": 22,
+   "img": "c0022.jpg"
+  },
+  {
+   "titulo": "O fumo que troveja",
+   "texto": "Os povos locais chamam Mosi-oa-Tunya às Cataratas Vitória, entre a Zâmbia e o Zimbabué: «o fumo que troveja». Com 1708 metros de largura, são a maior cortina de água em queda do mundo, segundo a UNESCO.",
+   "emoji": "💦",
+   "pais": "Zâmbia e Zimbabué",
+   "fonte": "UNESCO",
+   "fontes": [
+    "https://whc.unesco.org/en/list/509",
+    "https://www.guinnessworldrecords.com/world-records/92447-largest-waterfall-by-vertical-area"
+   ],
+   "numero": 23,
+   "img": "c0023.jpg"
+  },
+  {
+   "titulo": "Uma língua africana com dia mundial",
+   "texto": "Em novembro de 2021, a UNESCO proclamou o 7 de julho Dia Mundial da Língua Suaíli. Foi a primeira língua africana a receber um dia assim na ONU. É falada por mais de 200 milhões de pessoas.",
+   "emoji": "🗣️",
+   "pais": "África Oriental",
+   "fonte": "ONU",
+   "fontes": [
+    "https://www.un.org/en/observances/kiswahili-language-day",
+    "https://www.news24.com/swahili-becomes-the-first-african-language-to-be-honoured-by-unesco-20211126",
+    "https://www.irishtimes.com/world/africa/2022/07/07/world-kiswahili-day-celebrated-as-the-language-spreads-across-africa/"
+   ],
+   "numero": 24,
+   "img": "c0024.jpg"
   }
  ],
- "n": 20
+ "n": 24
 }
