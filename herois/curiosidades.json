@@ -236,23 +236,21 @@
     "https://archive.archaeology.org/0905/abstracts/aksum.html"
    ],
    "ig": "18151386199599698"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 21,
    "titulo": "A aldeia dentro de um vulcão",
    "texto": "Na ilha do Fogo, em Cabo Verde, ergue-se o Pico do Fogo, com 2829 metros. É o ponto mais alto do país. Dentro da enorme cratera, a Chã das Caldeiras, vive uma comunidade que cultiva vinha em solo vulcânico.",
-   "emoji": "🌋",
    "pais": "Cabo Verde",
-   "fonte": "NASA Earth Observatory",
    "fontes": [
     "https://earthobservatory.nasa.gov/IOTD/view.php?id=38963",
     "https://en.wikipedia.org/wiki/Mount_Fogo",
     "https://en.wikipedia.org/wiki/Ch%C3%A3_das_Caldeiras"
    ],
-   "numero": 21,
-   "img": "c0021.jpg"
-  },
+   "ig": "18081398384768397"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "O país com mais pirâmides",
    "texto": "Não é o Egito. É o Sudão. Os reis de Kush, na antiga Núbia, construíram mais pirâmides do que os faraós. Mais pequenas e inclinadas, muitas estão em Meroé, Património Mundial da UNESCO desde 2011.",
