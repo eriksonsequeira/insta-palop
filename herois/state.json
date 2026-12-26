@@ -279,15 +279,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhYWBWgBS9r/",
    "data": "2026-12-25T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 25,
    "heroi": "Miriam Makeba",
    "fila": "Miriam Makeba",
-   "pasta": "media/ep25-miriam-makeba"
-  },
+   "pasta": "media/ep25-miriam-makeba",
+   "youtube": "https://youtube.com/shorts/nn7WL0h_3Es",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/Dha7UkAhEmZ/",
+   "data": "2026-12-26T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 26,
    "heroi": "Ahmed Baba",
