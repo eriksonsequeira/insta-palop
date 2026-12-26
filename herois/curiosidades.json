@@ -224,23 +224,21 @@
     "https://www.guinnessworldrecords.com/world-records/112977-highest-free-standing-mountain"
    ],
    "ig": "18159519805547932"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 20,
    "titulo": "O obelisco que voltou a casa",
    "texto": "O Obelisco de Axum, na Etiópia, tem 24 metros e cerca de 1700 anos. Foi levado para Roma em 1937. Regressou em 2005 e, com o apoio da UNESCO, voltou a ficar de pé no seu lugar original em 2008.",
-   "emoji": "🗿",
    "pais": "Etiópia",
-   "fonte": "ONU / UNESCO",
    "fontes": [
     "https://news.un.org/en/node/268092",
     "https://whc.unesco.org/en/news/456",
     "https://archive.archaeology.org/0905/abstracts/aksum.html"
    ],
-   "numero": 20,
-   "img": "c0020.jpg"
-  },
+   "ig": "18151386199599698"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "A aldeia dentro de um vulcão",
    "texto": "Na ilha do Fogo, em Cabo Verde, ergue-se o Pico do Fogo, com 2829 metros. É o ponto mais alto do país. Dentro da enorme cratera, a Chã das Caldeiras, vive uma comunidade que cultiva vinha em solo vulcânico.",
