@@ -1,0 +1,82 @@
+{
+ "heroi": "Samora Machel",
+ "datas": "1933 – 1986",
+ "paises": "Moçambique",
+ "personagem": "Black African man in his early 40s, dark brown skin, short black hair, a short full black beard and moustache, lively intense dark eyes, broad warm smile, energetic and charismatic posture; wears olive-green military fatigues with rolled sleeves and a matching olive field cap, sometimes a simple olive jacket; often raising his right fist in a confident salute",
+ "titulo_ecra": "DE ENFERMEIRO A LIBERTADOR",
+ "cenas": [
+  {
+   "texto": "Começou a cuidar de doentes num hospital. Acabou a libertar um país inteiro.",
+   "ano": null,
+   "prompt": "Dramatic heroic portrait of HERO standing tall on a hill at golden sunrise over the green Mozambican savanna, raising his right fist confidently, a white nurse's coat draped over one shoulder transitioning into his olive uniform, warm epic light behind him, empty sky and grass in the lower third"
+  },
+  {
+   "texto": "Chamava-se Samora Machel. Nasceu em 1933, em Chilembene, na província de Gaza, Moçambique.",
+   "ano": "1933",
+   "prompt": "Peaceful rural village of round thatched huts near the Limpopo River in southern Mozambique in the 1930s, Black African families with dark brown skin in simple cotton clothes, a mother holding a newborn baby wrapped in colourful capulana cloth, soft morning light, open ground in the lower third"
+  },
+  {
+   "texto": "Cresceu numa família de camponeses, sob o domínio colonial português. Estudou numa missão e foi trabalhar como enfermeiro.",
+   "ano": null,
+   "prompt": "A Black African boy with dark brown skin, about ten years old, in a simple shirt and shorts, working in a maize field beside his farming parents, also Black African with dark brown skin, then looking curiously toward a small whitewashed mission school building in the distance, warm afternoon light, open field in the lower third"
+  },
+  {
+   "texto": "Em Lourenço Marques, hoje Maputo, tratava os doentes. Mas via todos os dias a injustiça colonial.",
+   "ano": "1954",
+   "prompt": "HERO as a young man in a clean white nurse's uniform in a simple 1950s hospital ward, gently caring for a Black African elderly patient with dark brown skin sitting up in bed, HERO looking thoughtfully toward the window with a serious, determined expression, soft light through the window, clear floor in the lower third"
+  },
+  {
+   "texto": "Em 1963, deixou tudo para trás. Juntou-se à FRELIMO e foi treinar na Argélia.",
+   "ano": "1963",
+   "prompt": "HERO walking away at dusk carrying a small bag, looking back once over his shoulder at the distant lights of a coastal city, then a dusty North African training camp under a bright sun with Black African young volunteers with dark brown skin in olive uniforms doing physical exercise in lines, determined faces, open ground in the lower third"
+  },
+  {
+   "texto": "Tornou-se comandante das forças de libertação. Em 1970, assumiu a liderança da FRELIMO.",
+   "ano": "1970",
+   "prompt": "HERO in his olive uniform and cap standing firmly in a forest clearing in northern Mozambique, speaking with passion to a gathered group of Black African men and women fighters with dark brown skin in olive uniforms, who listen attentively, dappled sunlight through tall trees, open ground in the lower third"
+  },
+  {
+   "texto": "A 25 de junho de 1975, Moçambique ficou independente. Samora tornou-se o seu primeiro presidente.",
+   "ano": "1975",
+   "prompt": "Night celebration in a packed stadium in Maputo in 1975, HERO on a stage raising his fist triumphantly, a joyful crowd of Black African people with dark brown skin cheering and dancing, fireworks of colour in the sky, no flags, open space in the lower third"
+  },
+  {
+   "texto": "Lançou campanhas para ensinar a ler e levar saúde ao povo. Em 1986, a sua vida foi interrompida, em circunstâncias ainda envoltas em suspeitas.",
+   "ano": "1986",
+   "prompt": "Open-air literacy class under a large tree, Black African adults and children with dark brown skin sitting on benches writing on slates, HERO smiling and encouraging them; in the background a rural health post with a nurse; warm late afternoon light fading into a quiet, solemn sunset over the Lebombo mountains, clear ground in the lower third"
+  },
+  {
+   "texto": "Hoje, o seu grito ainda ecoa em África: «A luta continua!» É o símbolo da independência moçambicana.",
+   "ano": null,
+   "prompt": "Modern-day Maputo square at golden hour, young Black African students and families with dark brown skin in contemporary clothes gathered around a bronze statue of HERO with raised fist, a girl looking up at it with pride, warm inspiring light, open pavement in the lower third"
+  },
+  {
+   "texto": "Samora Machel. Herói de África.",
+   "ano": null,
+   "prompt": "Epic final portrait of HERO in olive uniform and cap, smiling with confidence and raising his fist against a glowing sunset over the Indian Ocean coast of Mozambique, palm trees silhouetted, majestic sky, empty sand in the lower third"
+  }
+ ],
+ "legenda": "Era enfermeiro num hospital colonial… e tornou-se o primeiro presidente de Moçambique. 🇲🇿\nSamora Machel nasceu em 1933, em Chilembene, Gaza. Em 1963 deixou tudo para se juntar à FRELIMO.\nComandou a luta de libertação e, a 25 de junho de 1975, levou Moçambique à independência.\nLançou campanhas para ensinar a ler e levar saúde ao povo. \"A luta continua!\" ainda ecoa hoje.\nQue lição de Samora Machel achas que os jovens africanos devem levar para o futuro? Conta-nos nos comentários 👇\nSegue @herois_africanos para conhecer mais heróis da nossa história!",
+ "hashtags": [
+  "SamoraMachel",
+  "Moçambique",
+  "HeroisDeAfrica",
+  "HistoriaAfricana",
+  "PALOP",
+  "Independencia",
+  "ALutaContinua",
+  "Africa"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Samora_Machel",
+  "https://www.infopedia.pt/artigos/$samora-machel",
+  "https://sahistory.org.za/tn/people/samora-machel",
+  "https://www.encyclopedia.com/people/history/african-history-biographies/samora-moises-machel",
+  "https://snl.no/Samora_Moises_Machel",
+  "https://ebsco.com/research-starters/history/samora-machel"
+ ],
+ "numero": 30,
+ "fila": "Samora Machel",
+ "proximo": "O SÁBIO QUE REESCREVEU O EGITO|e traduziu partes da relatividade de Einstein para wolof",
+ "thumb_ms": 107700
+}
