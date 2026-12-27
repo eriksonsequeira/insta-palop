@@ -52,15 +52,16 @@ jobs:
         run: |
           echo "pendente=$(python -c "import json;s=json.load(open('state.json'));n=len(s.get('pendentes') or ([1] if s.get('pendente') else []));print(1 if n>=2 else 0)")" >> "$GITHUB_OUTPUT"
           echo "vazio=$(python -c "import json;s=json.load(open('state.json'));print(0 if s.get('pendentes') else 1)")" >> "$GITHUB_OUTPUT"
+          echo "cheia=$(python -c "import json;s=json.load(open('state.json'));print(1 if len(s.get('pendentes') or [])>=5 else 0)")" >> "$GITHUB_OUTPUT"
       - name: Instalar dependências
-        if: (steps.st.outputs.pendente == '0' && inputs.acao == 'auto') || inputs.acao == 'criar' || inputs.dry_run == '1' || (inputs.acao == 'publicar' && steps.st.outputs.vazio == '1')  # sem vídeo pronto à hora de publicar: cria-o já
+        if: (steps.st.outputs.pendente == '0' && inputs.acao == 'auto') || (inputs.acao == 'criar' && steps.st.outputs.cheia == '0') || inputs.dry_run == '1' || (inputs.acao == 'publicar' && steps.st.outputs.vazio == '1')  # sem vídeo pronto à hora de publicar: cria-o já
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji
           pip install pydantic requests pillow faster-whisper numpy
           npm install -g @anthropic-ai/claude-code
           cd studio && npm ci && npx remotion browser ensure
       - name: Criar episódio
-        if: (steps.st.outputs.pendente == '0' && inputs.acao == 'auto') || inputs.acao == 'criar' || inputs.dry_run == '1' || (inputs.acao == 'publicar' && steps.st.outputs.vazio == '1')  # sem vídeo pronto à hora de publicar: cria-o já
+        if: (steps.st.outputs.pendente == '0' && inputs.acao == 'auto') || (inputs.acao == 'criar' && steps.st.outputs.cheia == '0') || inputs.dry_run == '1' || (inputs.acao == 'publicar' && steps.st.outputs.vazio == '1')  # sem vídeo pronto à hora de publicar: cria-o já
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -72,7 +73,7 @@ jobs:
           if [ "${{ inputs.dry_run }}" = "1" ]; then exit 0; fi
           git config user.name "herois-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add media state.json && git commit -m "Heróis de África: novo episódio" && bash ../scripts/push.sh
+          git add media state.json; git diff --cached --quiet || { git commit -m "Heróis de África: novo episódio" && bash ../scripts/push.sh; }
       - name: Guardar vídeo (teste)
         if: inputs.dry_run == '1'
         uses: actions/upload-artifact@v4
