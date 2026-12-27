@@ -297,15 +297,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/Dha7UkAhEmZ/",
    "data": "2026-12-26T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 26,
    "heroi": "Ahmed Baba",
    "fila": "Ahmed Baba de Tombuctu",
-   "pasta": "media/ep26-ahmed-baba-de-tombuctu"
-  },
+   "pasta": "media/ep26-ahmed-baba-de-tombuctu",
+   "youtube": "https://youtube.com/shorts/2GsiIXkzUpI",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DhdftX2t1Cf/",
+   "data": "2026-12-27T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 27,
    "heroi": "Alda Espírito Santo",
