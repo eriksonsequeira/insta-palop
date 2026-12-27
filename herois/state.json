@@ -334,6 +334,12 @@
    "heroi": "Samora Machel",
    "fila": "Samora Machel",
    "pasta": "media/ep30-samora-machel"
+  },
+  {
+   "numero": 31,
+   "heroi": "Cheikh Anta Diop",
+   "fila": "Cheikh Anta Diop",
+   "pasta": "media/ep31-cheikh-anta-diop"
   }
  ]
 }

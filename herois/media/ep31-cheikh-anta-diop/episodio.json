@@ -1,0 +1,81 @@
+{
+ "heroi": "Cheikh Anta Diop",
+ "datas": "1923 – 1986",
+ "paises": "Senegal",
+ "personagem": "Black African man, dark brown skin, around 45 years old, Senegalese Wolof scholar; short close-cropped black hair with slightly receding hairline, thin neat moustache, calm intense intelligent eyes, high forehead, slim face; wears 1960s dark grey suit, white shirt and thin dark tie, sometimes a lab coat over it; dignified upright posture of a professor and scientist",
+ "titulo_ecra": "DEFENDEU A HISTÓRIA DE ÁFRICA",
+ "cenas": [
+  {
+   "texto": "Diziam que África não tinha história. Ele respondeu com ciência.",
+   "ano": null,
+   "prompt": "Dramatic low-angle portrait of HERO standing tall in front of giant ancient Egyptian temple columns and pyramids at golden sunset, holding a glowing scientific glass vial, determined gaze toward the horizon, warm cinematic light, empty sandy foreground in the lower third"
+  },
+  {
+   "texto": "Chamava-se Cheikh Anta Diop. Nasceu em 1923, em Thieytou, no Senegal.",
+   "ano": null,
+   "prompt": "Peaceful Wolof village in the Diourbel region of Senegal in the 1920s, round huts with thatched roofs, baobab trees, Black African families with dark brown skin in colourful traditional boubous, a mother holding a newborn baby, soft morning light"
+  },
+  {
+   "texto": "Em criança, estudou numa escola corânica e, depois, numa escola francesa.",
+   "ano": null,
+   "prompt": "A curious Black African boy of about 8 with dark brown skin, short hair, white kaftan, sitting on a mat under a tree with other children studying wooden writing tablets, a kind elderly teacher in a white boubou and cap beside them, Senegal 1930s, warm light"
+  },
+  {
+   "texto": "Em 1946, partiu para Paris. Estudou filosofia, química e, mais tarde, física nuclear.",
+   "ano": null,
+   "prompt": "Young HERO aged about 23 walking along a Paris street in 1946 with books under his arm, wearing a long overcoat, classic Parisian buildings and a university dome behind, grey autumn sky, then a glimpse of a laboratory window glowing"
+  },
+  {
+   "texto": "Em 1954, publicou \"Nações Negras e Cultura\". Defendia que o antigo Egito era uma civilização africana negra.",
+   "ano": null,
+   "prompt": "HERO at a wooden desk at night under a lamp, writing manuscripts, behind him a dreamlike vision of ancient Egyptian pharaohs and queens depicted as Black Africans with dark brown skin, temples along the Nile, golden glow, no legible text"
+  },
+  {
+   "texto": "Muitos sábios europeus rejeitaram as suas ideias. Ele não recuou. Em 1960, conquistou o doutoramento em Paris.",
+   "ano": null,
+   "prompt": "HERO standing upright and calm at a lectern in a grand old Parisian university lecture hall, facing a panel of stern older European professors in dark suits, his gaze firm and confident, wood panelling and tall windows, dramatic light"
+  },
+  {
+   "texto": "De volta a Dakar, criou um laboratório pioneiro de datação por radiocarbono.",
+   "ano": null,
+   "prompt": "HERO in a white lab coat inside a 1960s scientific laboratory in Dakar, examining samples beside large vintage measuring machines with dials, young Black African assistants with dark brown skin in lab coats working attentively, sunlight from windows"
+  },
+  {
+   "texto": "Em 1974, no Cairo, defendeu as suas teses perante cientistas de todo o mundo.",
+   "ano": null,
+   "prompt": "HERO speaking confidently at an international scientific conference table in Cairo in 1974, scholars from many countries listening with microphones and papers, large window showing the Nile and city skyline, solemn atmosphere"
+  },
+  {
+   "texto": "Partiu em 1986. Hoje, a maior universidade do Senegal tem o seu nome. Ensinou África a orgulhar-se do seu passado.",
+   "ano": null,
+   "prompt": "Modern university campus in Dakar with bright buildings and palm trees, crowds of young Black African students with dark brown skin carrying books, smiling and proud, a large painted mural portrait of HERO on a wall, sunny day"
+  },
+  {
+   "texto": "Cheikh Anta Diop. Herói de África.",
+   "ano": null,
+   "prompt": "Heroic portrait of HERO standing on a hill overlooking the Atlantic coast of Dakar at sunrise, gentle sea breeze, ancient pyramids faintly appearing in the golden sky behind him like a memory, proud serene expression"
+  }
+ ],
+ "legenda": "Diziam que África não tinha história. Um senegalês respondeu com ciência. 🌍\nCheikh Anta Diop (1923–1986) estudou em Paris filosofia, química e física nuclear.\nEm 1954 defendeu que o antigo Egito era uma civilização africana negra, uma tese que ainda hoje gera debate, e enfrentou a academia europeia.\nCriou em Dakar um laboratório pioneiro de radiocarbono, e hoje a maior universidade do Senegal tem o seu nome.\nJá conhecias Cheikh Anta Diop? Conta-nos nos comentários! 👇\nSegue @herois_africanos para mais heróis da nossa história.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "CheikhAntaDiop",
+  "Senegal",
+  "HistoriaAfricana",
+  "PALOP",
+  "OrgulhoAfricano",
+  "AntigoEgito",
+  "Diaspora"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Cheikh_Anta_Diop",
+  "https://www.universalis.fr/encyclopedie/cheikh-anta-diop/",
+  "https://www.blackpast.org/gah/diop-cheikh-anta-1923-1986",
+  "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/cheikh-anta-diop",
+  "https://idih.hab.de/HF-e-sample-diop.htm"
+ ],
+ "numero": 31,
+ "fila": "Cheikh Anta Diop",
+ "proximo": "O EMIR QUE DESAFIOU A FRANÇA|e depois salvou milhares de cristãos em Damasco",
+ "thumb_ms": 97600
+}
