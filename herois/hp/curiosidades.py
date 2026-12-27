@@ -63,7 +63,7 @@ def criar() -> None:
          "Verde, Guiné-Bissau, Moçambique, São Tomé e Príncipe) e várias regiões de África.\n"
          "Regras: cada facto confirmado em pelo menos 2 fontes fiáveis e independentes (indica os URLs); números e "
          "datas exatos como nas fontes; nada de mitos, lendas apresentadas como factos, exageros ou temas em que as "
-         "fontes divergem; tom positivo e respeitoso, nada de violência gráfica, nada de política atual.\n"
+         "fontes divergem; "o primeiro", "o maior", "o único" e recordes só com a formulação EXATA das fontes (ex.: "primeiro africano negro", não "primeiro africano"); tom positivo e respeitoso, nada de violência gráfica, nada de política atual.\n"
          "O título é um gancho curto que dá vontade de ler (ex.: 'O deserto que já foi verde').\n"
          f"NÃO repitas nenhuma destas já usadas: {json.dumps(usados, ensure_ascii=False)}\n"
          f"Evita repetir os heróis dos episódios (já contados): {', '.join(herois)}.")
@@ -71,7 +71,7 @@ def criar() -> None:
     v = (_claude(
         "És o verificador de factos dos Stories 'Sabias que…?' da conta @herois_africanos. Para CADA curiosidade "
         "abaixo, pesquisa na web e confirma cada número, data, nome e lugar em pelo menos 2 fontes fiáveis e "
-        "independentes. Confirma também que é português de Portugal. Aprova (índice em 'aprovadas') só o que está "
+        "independentes. Atenção redobrada a "o primeiro/o maior/o único/recorde": têm de dizer exatamente o que as fontes dizem, senão corrige. Confirma também que é português de Portugal. Aprova (índice em 'aprovadas') só o que está "
         "certo; se um erro for pequeno e corrigível, põe a versão corrigida em 'corrigidas' e o índice em "
         "'indices_corrigidos'; o resto rejeita e explica em 'problemas'.\n\n"
         + json.dumps([c.model_dump() for c in lote], ensure_ascii=False, indent=1), Revisao, timeout=1500))
