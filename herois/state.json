@@ -308,15 +308,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhdftX2t1Cf/",
    "data": "2026-12-27T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 27,
    "heroi": "Alda Espírito Santo",
    "fila": "Alda Espírito Santo",
-   "pasta": "media/ep27-alda-espirito-santo"
-  },
+   "pasta": "media/ep27-alda-espirito-santo",
+   "youtube": "https://youtube.com/shorts/ulwa2KVBwfo",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DhgEnTvB1eH/",
+   "data": "2026-12-28T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 28,
    "heroi": "Steve Biko",
