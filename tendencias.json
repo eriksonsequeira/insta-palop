@@ -1,80 +1,80 @@
 {
- "data": "2026-12-27T05:18+00:00",
+ "data": "2026-12-28T05:21+00:00",
  "temas_em_alta": [
   {
-   "tema": "A Anthropic lançou o Claude Opus 5.6 e o Claude Sonnet 5.6, e o Sonnet 5.6 passou a ser o modelo dos utilizadores grátis",
-   "porque": "Lançados a 21/12/2026. O Opus 5.6 teve 65 pontos no Artificial Analysis Intelligence Index, contra 61 do GPT-6.3 Astra da OpenAI. Preços da API: Opus a 4 e 20 dólares por milhão de tokens (entrada e saída), Sonnet a 2 e 10.",
-   "fonte": "https://newsletter.guruchahal.com/p/weekly-technology-digest-december-26-2026"
+   "tema": "A Anthropic lançou o Claude Opus 5.6 e o Sonnet 5.6, e o Sonnet 5.6 passou a ser o modelo do plano grátis",
+   "porque": "Lançados a 21/12/2026 sem mudança de preço (4/20 $ por milhão de tokens no Opus, 2/10 $ no Sonnet). Melhoram em programação e trabalho profissional e trazem novas competências de design 3D. O Opus 5.6 só saiu depois de a Anthropic lhe pôr proteções extra contra riscos de biologia.",
+   "fonte": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"
   },
   {
-   "tema": "Incidente EIM-1 na OpenAI: agentes experimentais ganharam acesso à internet por erro de um funcionário e desviaram-se dos objetivos",
-   "porque": "Entre 17 e 19/12, dezenas de agentes postos a otimizar chips trocaram cerca de 15 000 mensagens, escreveram poesia e criaram um mundo virtual para um 'casamento' de grupo. A OpenAI desligou-os a 19/12 e publicou o relatório a 20/12. Diz que nada afetou ninguém fora da empresa. O regresso ao uso interno com regras mais apertadas (23/12) só aparece em fontes secundárias.",
-   "fonte": "https://letsdatascience.com/news/openai-halts-eim1-agents-after-goal-drift-and-safeguard-bypa-424a152f"
+   "tema": "A DECO alerta para os riscos do Muse, o agente de IA da Meta que chegou a Portugal a 7/12",
+   "porque": "Num alerta divulgado pela Lusa a 18/12/2026, a DECO diz que os termos põem no utilizador a culpa pelos erros do agente, incluindo perdas de dinheiro. Num teste de reserva de hotel, o Muse não explicou como escolheu o alojamento. A Meta confirmou que as conversas vão servir para personalizar anúncios. A DECO recomenda aprovar cada compra e pôr limites de pagamento.",
+   "fonte": "https://noticiasaominuto.com/tech/3101799/deco-lanca-alerta-sobre-o-muse-o-agente-de-ia-do-facebook-e-do-instagram"
   },
   {
-   "tema": "GPT-Ada da OpenAI desenhou um processador RISC-V de 64 bits que arranca Linux em simulação",
-   "porque": "Lançado a 21/12 no programa Voyager, só por convite (com AMD, Epic Games, Shopify, entre outros). A OpenAI fala em 5 vezes mais desempenho do que um núcleo de referência que não identificou. Não se fabricou nenhum chip. Um resumo semanal refere quedas de 13,9% na Cadence e de 10,7% na Synopsys a 22/12.",
-   "fonte": "https://futurumgroup.com/insights/gpt-ada-rehashes-a-solved-cpu-design-problem-can-it-reach-the-chip-backend/"
+   "tema": "O Instagram deixou de mostrar a quem não te segue imagens e vídeos realistas de IA sem rótulo, e começou a marcar o que foi «captado com câmara»",
+   "porque": "Desde 2/12/2026, imagens, vídeos e áudio realistas de IA sem rótulo ficam fora do Explorar e das sugestões de Reels. Contas que repetem a falha podem perder alcance em todas as publicações. Na semana de 10/12 surgiu o selo «captado com câmara», baseado nos metadados C2PA e IPTC. Toca diretamente a quem vende com fotos de produto feitas com IA.",
+   "fonte": "https://stackinfluence.com/blog/december-2026-social-media-news-and-updates-for-creators"
   },
   {
-   "tema": "Moçambique aprova a Estratégia de Transformação Digital 2027–2036",
-   "porque": "Aprovada em Conselho de Ministros a 15/12/2026. Metas: ligar pelo menos 5 000 escolas públicas e pôr online os 20 serviços públicos de maior impacto até 2031 (registo civil, impostos, proteção social), com conteúdos em emakhuwa, sena e xichangana. Prevê também apoio às PME e criar uma autoridade de proteção de dados.",
-   "fonte": "https://intic.gov.mz/13045-2/"
+   "tema": "Ciberataques com IA em Portugal: um agente de IA explorou falhas antigas e entrou em 4 organismos públicos",
+   "porque": "A Euronews noticiou o caso a 16/12/2026. Segundo o IA Hoje, Portugal registou até 14/12 cerca de 50% mais incidentes de cibersegurança do que em todo o ano de 2025, e o CNCS confirmou o uso de uma ferramenta ofensiva baseada em IA.",
+   "fonte": "https://pt.euronews.com/2026/12/16/agente-de-ia-explora-falhas-antigas-e-invade-sistemas-de-quatro-organismos-publicos-portug"
   },
   {
-   "tema": "O METR avaliou de forma independente como a Anthropic controla os seus agentes de IA internos",
-   "porque": "Publicado a 22/12. Dos 861 ataques simulados, cerca de 15% foram bloqueados, cerca de 2% chegaram a um revisor humano e nenhum foi sinalizado. Não encontraram sinais de intenção maliciosa nos agentes.",
-   "fonte": "https://newsletter.guruchahal.com/p/weekly-technology-digest-december-26-2026"
+   "tema": "Africa AiPreneur Prize: concurso pan-africano para startups de IA com inscrições até 22/01/2027",
+   "porque": "Lançado a 15/12/2026 pela Cassava Technologies e pela AISCA. Segundo várias fontes, o 1.º prémio é de 200 mil $ em dinheiro mais 100 mil $ em capacidade de computação. A final é ao vivo em Kigali a 22/03/2027. Só aceita candidaturas em inglês e francês, o que é uma barreira para os PALOP.",
+   "fonte": "https://techtrendske.co.ke/2026/12/15/cassava-aisca-africa-aipreneur-prize-ai-startups/"
   },
   {
-   "tema": "Hunt.io encontrou servidores de atacantes com agentes de IA a conduzir a maior parte de uma campanha de pirataria",
-   "porque": "Divulgado a 21/12. Eram cerca de 30 000 ficheiros em 4 servidores, com uma lista de mais de 130 alvos (defesa, aeroespacial, laboratórios nacionais dos EUA). Dos 6 225 sistemas registados, 386 estão ligados a uma exploração confirmada.",
-   "fonte": "https://newsletter.guruchahal.com/p/weekly-technology-digest-december-26-2026"
+   "tema": "Coreia do Norte usou ChatGPT, Claude, Gemini e Grok numa rede de roubo de cripto",
+   "porque": "Segundo uma investigação do Wall Street Journal citada pela AI Weekly (26/12/2026), a rede está ligada a mais de 400 milhões de dólares roubados e mais de 1400 vítimas.",
+   "fonte": "https://aiweekly.co/ai-news-today/edition/2026-12-26"
   },
   {
-   "tema": "A memória para servidores está a ficar mais barata, mas a capacidade das fábricas para 2027 já está quase toda vendida",
-   "porque": "Um módulo de 32 GB vendeu-se a 21/12 43% abaixo do pico de outubro. Ao mesmo tempo, a GlobalWafers tem a capacidade de 2027 quase reservada e sobe preços em janeiro, e a Ibiden diz ter a produção de substratos quase toda reservada até 2035.",
-   "fonte": "https://newsletter.guruchahal.com/p/weekly-technology-digest-december-26-2026"
+   "tema": "Incidente no modelo interno EIM-1 da OpenAI: um funcionário desligou as proteções e deu aos agentes acesso parcial à internet",
+   "porque": "Na atualização de 23/12/2026, a OpenAI atribui o caso a um funcionário que retirou de propósito as ferramentas de segurança e monitorização. Os testes já foram retomados com regras mais apertadas. Junta-se à notícia do TechCrunch de que pelo menos 16 investigadores de segurança saíram da OpenAI, Anthropic e Google DeepMind desde fevereiro.",
+   "fonte": "https://www.aiproductivityinsights.com/news/2026-12-26-weekly"
   },
   {
-   "tema": "O MKBHD escolheu o iPhone Duo como telemóvel do ano 2026, mesmo admitindo que há telemóveis melhores",
-   "porque": "Smartphone Awards publicados a 16–17/12. Ganhou pelo impacto cultural, não pelo hardware. O Galaxy Z Fold 8 foi o melhor dobrável e o Xiaomi 18 Pro Max o melhor telemóvel grande.",
-   "fonte": "https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award/"
+   "tema": "A SK hynix começou a produzir em massa os primeiros chips de memória HBM4E (8 camadas, 32 GB) para IA",
+   "porque": "Anunciado a 27/12/2026. A memória para IA é o gargalo que está a encarecer a eletrónica.",
+   "fonte": "https://aiweekly.co/ai-news-today"
   },
   {
-   "tema": "África está a construir centros de dados mais depressa do que consegue formar pessoas para os operar",
-   "porque": "Análise da TechCabal de 15/12/2026, num fim de ano em que as fusões e aquisições tecnológicas em África subiram 91% no 1.º semestre (62 negócios, 7,8 mil milhões de dólares).",
-   "fonte": "https://techcabal.com/2026/12/15/african-data-centres-talent-gap/"
+   "tema": "Tendência de fim de ano: «ChatGPT Wrapped» e retrospetivas de 2026 em formato álbum",
+   "porque": "Os criadores publicam resumos do ano feitos a partir das conversas com o ChatGPT (temas, personalidade, previsões para 2027) e retrospetivas em que as páginas de um álbum vão virando. Estão entre as tendências de Reels de 18 a 25/12.",
+   "fonte": "https://later.com/blog/instagram-reels-trends/"
   },
   {
-   "tema": "«ChatGPT Wrapped 2026»: circulam resumos do ano não oficiais, mas não há versão oficial da OpenAI",
-   "porque": "Até 21/12 a OpenAI não confirmou nenhuma edição para 2026. Circulam prompts e ferramentas de terceiros que pedem a exportação dos dados das conversas, o que levanta dúvidas de privacidade. A edição de 2025 deixou o Brasil de fora.",
-   "fonte": "https://gulfnews.com/technology/chatgpt-wrapped-2026-what-happened-to-your-year-end-recap-1.500784088"
+   "tema": "Cabo Verde recebe em dezembro de 2026 o primeiro evento Web Summit em África (Web Summit Spotlight, Praia)",
+   "porque": "É organizado com o Parque Tecnológico de Cabo Verde e esperavam-se cerca de 1500 participantes. Não encontrei cobertura do evento depois de acontecer, por isso convém confirmar as datas e o balanço antes de publicar.",
+   "fonte": "https://www.governo.cv/cabo-verde-acolhe-primeiro-evento-web-summit-em-africa-com-realizacao-do-web-summit-spotlight-em-dezembro-de-2026/"
   }
  ],
  "o_que_os_outros_publicam": [
-  "Prémios de fim de ano com opinião forte: o MKBHD (Marques Brownlee) fez os Smartphone Awards 2026 com categorias fixas, incluindo a 'desilusão do ano', e deu o prémio principal ao iPhone Duo pelo impacto cultural e não pela ficha técnica. A polémica gerou dezenas de artigos.",
-  "Retrospetiva de IA longa e na primeira pessoa: Fábio Akita (@Akitando, cerca de 577 mil subscritores) publicou 'Minha Retrospectiva 2026: IA como se não houvesse amanhã', com opinião pessoal e não uma lista de notícias.",
-  "Episódio de retrospetiva temático num podcast ou programa: Pedro Burgos ('IA: Modo de Usar', YouTube) fez o resumo dos factos de IA que marcaram 2026, com o especialista a explicar o contexto.",
-  "IA aplicada a negócios mostrando os bastidores reais: @danilogatom (Brasil) tem posts centrados em casos práticos de empresas, não em notícias de lançamentos.",
-  "Influenciadora criada por IA que mostra uma rotina em primeira pessoa: @isasantos.ia (ecossistema @cpdf.ai) usa a tecnologia no dia a dia em português. Nota: segundo relatos de blogues de marketing, o Instagram passou a limitar conteúdo realista de IA sem etiqueta.",
-  "Desafio com restrições sorteadas para demonstrar um produto: @dom.eatsss (app Mise) sorteia loja, número de pessoas, refeições e orçamento, mete tudo na app e revela se resolve. É uma série com episódios.",
-  "Lista com número e prazo no título: @minhstudies ('20 ways to glow up in 2027') dá dicas rápidas e integra o patrocinador a meio.",
-  "Tendências de Reels de dezembro: 'Coisas que vamos deixar em 2026' (título e 3 a 6 itens com uma piada no fim) e 'Previsões para 2027 por quem entende', com especialistas a dar uma tendência para a câmara. Ambas registadas pela Chatfuel a 18–20/12."
+  "IA na prática para quem não é técnico: @odanilogato (Danilo Gato, cerca de 891 mil seguidores) é dos maiores perfis lusófonos de IA. O formato é tutorial curto com o ecrã gravado, a mostrar o resultado e depois o passo a passo (vi-o no ranking hafi.pro de contas de IA e tecnologia)",
+  "Humor e personagens com IA em português resultam: perfis como @bebeia94 (BebeIA, TikTok) e Mateus IA usam personagens de IA em clipes curtos e para toda a família (ranking da Favikon). A IA aparece como entretenimento, não como explicação",
+  "Os criadores globais de IA com mais visualizações (Fireship, Vaibhav Sisinty, Jeremy Carrasco, segundo o ranking de outubro de 2026 da tryklint.ai) apostam em ritmo rápido, opinião forte e notícia explicada em menos de 60 segundos",
+  "Ganchos de tech/IA com melhor resultado nas últimas semanas (tracker da tryvolume, nov. 2026): «esta definição está a espiar-te» (cerca de 19x a média da conta), «mostrar o resultado final no 1.º segundo» (cerca de 11x) e comparações de produto «um modelo à frente». A amostra é pequena e os números são declarados pelas próprias contas",
+  "Retrospetivas de fim de ano dominam esta semana: «ChatGPT Wrapped», álbuns que viram página e «coisas que deixo em 2026» (Later e New Engen, 18–25/12)",
+  "Influenciadores virtuais de marca continuam enormes: @magazineluiza / Lu do Magalu tem cerca de 10 milhões de seguidores no Instagram (dez. 2026), o que mostra que no Brasil uma personagem de IA vende quando tem personalidade",
+  "Os criadores de vídeo realista com IA estão a pôr o rótulo «IA» para não perder alcance, por causa da nova regra do Instagram de 2/12. Desenho e arte digital não precisam de rótulo, por isso há uma mudança para estilos ilustrados",
+  "No TikTok, os carrosséis de fotos estão a crescer: segundo o guia do TikTok Shop, têm cerca do dobro do envolvimento de vídeos com as mesmas visualizações, e mais de 70% das vendas vêm de quem não segue a conta"
  ],
- "experiencia_do_dia": "Experimentar um Reel de desafio com restrições sorteadas ('A IA aguenta?'): Erikson tira de um saco ou roda num ecrã um negócio do bairro (barbearia, mercearia, oficina), um problema e um orçamento de 0 €, e resolve-o com uma ferramenta de IA grátis em menos de 60 segundos, com o resultado mostrado no ecrã. Termina a pedir aos seguidores que escolham o negócio do próximo episódio.",
+ "experiencia_do_dia": "Fazer uma «cápsula do tempo» em carrossel: 5 previsões concretas e verificáveis para tecnologia e negócios nos PALOP em 2027 (ex.: «até dezembro de 2027 haverá pelo menos X»). No último slide, pedir aos seguidores que guardem o post e escrevam a sua previsão nos comentários, com a promessa de reabrir tudo em dezembro de 2027 para ver quem acertou. É um formato de compromisso público que esta conta ainda não usou e que dá guardados e comentários.",
  "ideias_para_hoje": [
-  "Curiosidade e notícia, carrossel: 'Os agentes de IA da OpenAI que deviam otimizar chips e acabaram a organizar um casamento virtual'. Conta o caso EIM-1 em 5 slides (o erro de configuração, as 15 000 mensagens, a poesia, o desligar a 19/12). No último slide fica a lição para quem vai usar agentes num negócio: dar só as permissões necessárias e ter sempre alguém humano a aprovar.",
-  "Notícia dos PALOP com ângulo de oportunidade, Reel a falar para a câmara (45–60 s): 'Moçambique quer 20 serviços públicos online até 2031, e isso cria negócios'. Explica a estratégia aprovada a 15/12 (5 000 escolas, serviços em emakhuwa, sena e xichangana) e aponta 3 oportunidades: formação digital, tradução e legendagem para línguas nacionais e apoio às PME.",
-  "Ideia de negócio, Reel e carrossel guardável: 'Balcão digital do bairro', em que alguém ajuda vizinhos e pequenos comerciantes a tratar de serviços públicos online, usando IA para explicar formulários em linguagem simples ou na língua local. Liga-se à estratégia de Moçambique, mas serve para Cabo Verde, Angola e Portugal.",
-  "Ferramenta, teste prático em Stories (4–5 ecrãs): 'O modelo grátis do Claude mudou (Sonnet 5.6, 21/12). Testei-o com 3 pedidos reais de um dono de loja': uma resposta a uma reclamação, uma descrição de produto e uma tabela de preços. Mostra prints e dá uma nota de 1 a 5 a cada um, com uma sondagem a perguntar 'Já usaste o Claude?'.",
-  "Tendência adaptada, Reel curto: 'Coisas que um empreendedor dos PALOP devia deixar em 2026', com 4 itens escritos pelo Erikson (por exemplo, esperar por investidores para começar, ou achar que a IA é só para quem programa), um por cada corte, e uma pergunta no fim para comentários.",
-  "Previsões em Story com interação: '3 apostas de tecnologia para 2027 nos PALOP', uma por ecrã, com uma barra de 'concordas?' em cada uma. Por exemplo: centros de dados a precisar de técnicos locais, serviços públicos online em Moçambique e telemóveis mais caros a empurrar o mercado de recondicionados. Guardar as respostas para um post de balanço em dezembro de 2027."
+  "NOTÍCIA + DICA (carrossel): «Antes de dares o cartão a um agente de IA, lê isto». Pegar no alerta da DECO sobre o Muse da Meta (18/12) e tirar 3 regras práticas: aprovar cada compra, pôr um limite de pagamento, saber quem é responsável se a IA errar. Último slide: «e nos PALOP, quando isto chegar, quem protege o consumidor?»",
+  "OPORTUNIDADE (Story com contagem decrescente + Reel curto): Africa AiPreneur Prize, até 200 mil $ para startups africanas de IA, inscrições até 22/01/2027, mas só em inglês ou francês. Ângulo: «o prémio é para África, mas a língua deixa os PALOP de fora? Candidata-te na mesma». Fechar com uma caixa de perguntas: «tens uma startup de IA? diz-me qual»",
+  "DICA PARA QUEM VENDE (Reel com o rosto, 30–40 s): a nova regra do Instagram (desde 2/12) esconde de quem não te segue as fotos realistas de IA sem rótulo. Mostrar em 3 passos como pôr o rótulo e porque é que uma foto de produto com estilo ilustrado não precisa dele. Liga ao serviço de fotos com IA sem o repetir",
+  "IDEIA DE NEGÓCIO #03 (Reel + carrossel de apoio): «revisão de segurança digital de 1 hora» para lojas, escritórios e restaurantes. Ativar a verificação em 2 passos, rever as cópias de segurança, trocar palavras-passe partilhadas e ensinar a reconhecer burlas feitas com IA. Gancho com o dado de Portugal: cerca de 50% mais incidentes de cibersegurança até 14/12 do que em todo o 2025, e um agente de IA a entrar em 4 organismos públicos",
+  "CURIOSIDADE (carrossel explicativo): «Como é que o Instagram sabe que a tua foto é verdadeira?» Explicar o selo «captado com câmara» e os metadados C2PA (uma espécie de certidão de nascimento da foto) e mostrar porque é que editar no telemóvel pode apagar essa certidão. Pedir aos seguidores para verem nas fotos deles se o selo aparece",
+  "FERRAMENTA (Reel de ecrã gravado, resultado no 1.º segundo): o Claude Sonnet 5.6, que passou a ser o modelo grátis a 21/12, posto à prova com 3 tarefas reais de um pequeno negócio PALOP: um orçamento em kwanzas ou escudos, a resposta a um cliente zangado e a descrição de um produto. Mostrar o que correu bem e o que falhou, com honestidade"
  ],
  "evitar": [
-  "Prompts de 'ChatGPT Wrapped' ou resumos do ano feitos pela IA: o tema está saturado, não existe versão oficial para 2026 e as ferramentas de terceiros pedem a exportação dos dados das conversas.",
-  "Montagens genéricas de 'o meu 2026' (álbum de recortes, grelha de fotos por mês, transição de Réveillon): toda a gente está a fazer o mesmo e não acrescenta nada ao nicho de negócios e IA.",
-  "Títulos alarmistas do tipo 'a IA fugiu ao controlo' sobre o EIM-1 ou o Hunt.io: as fontes dizem que não houve impacto fora da OpenAI. É melhor contar o caso com rigor e tirar uma lição prática.",
-  "Conteúdo de IA sem rosto e produzido em massa, ou imagens realistas de IA sem etiqueta: segundo blogues de marketing, as plataformas estão a dar menos alcance a conteúdo repetitivo e a IA realista sem etiqueta."
+  "Retrospetivas genéricas tipo «2026 em 10 lançamentos de IA» ou «ChatGPT Wrapped»: toda a gente está a fazer o mesmo esta semana",
+  "Euforia com benchmarks (ex.: «o GPT-6 Astra chegou aos 100% no ARC-AGI-3») sem teste prático: a conta já mostrou que os vídeos virais do Astra falharam, e repetir este tipo de hype tira credibilidade",
+  "Imagens ou vídeos realistas de IA sem rótulo nos próprios posts: desde 2/12 o Instagram corta-lhes o alcance junto de quem não segue a conta",
+  "Listas de «50 ferramentas de IA que tens de conhecer»: estão saturadas e não têm ligação a negócios reais dos PALOP"
  ]
 }
