@@ -345,6 +345,12 @@
    "heroi": "Cheikh Anta Diop",
    "fila": "Cheikh Anta Diop",
    "pasta": "media/ep31-cheikh-anta-diop"
+  },
+  {
+   "numero": 32,
+   "heroi": "Emir Abd el-Kader",
+   "fila": "Abd el-Kader",
+   "pasta": "media/ep32-abd-el-kader"
   }
  ]
 }
