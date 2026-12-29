@@ -248,23 +248,21 @@
     "https://en.wikipedia.org/wiki/Ch%C3%A3_das_Caldeiras"
    ],
    "ig": "18081398384768397"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 22,
    "titulo": "O país com mais pirâmides",
    "texto": "Não é o Egito. É o Sudão. Os reis de Kush, na antiga Núbia, construíram mais pirâmides do que os faraós. Mais pequenas e inclinadas, muitas estão em Meroé, Património Mundial da UNESCO desde 2011.",
-   "emoji": "🔺",
    "pais": "Sudão",
-   "fonte": "National Geographic",
    "fontes": [
     "https://www.nationalgeographic.com/history/history-magazine/article/ancient-egypt-nubian-kingdom-pyramids-sudan",
     "https://www.history.co.uk/articles/sudan-so-many-pyramids",
     "https://whc.unesco.org/en/list/1336"
    ],
-   "numero": 22,
-   "img": "c0022.jpg"
-  },
+   "ig": "18229194019356126"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "O fumo que troveja",
    "texto": "Os povos locais chamam Mosi-oa-Tunya às Cataratas Vitória, entre a Zâmbia e o Zimbabué: «o fumo que troveja». Com 1708 metros de largura, são a maior cortina de água em queda do mundo, segundo a UNESCO.",
