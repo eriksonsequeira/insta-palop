@@ -319,15 +319,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhgEnTvB1eH/",
    "data": "2026-12-28T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 28,
    "heroi": "Steve Biko",
    "fila": "Steve Biko",
-   "pasta": "media/ep28-steve-biko"
-  },
+   "pasta": "media/ep28-steve-biko",
+   "youtube": "https://youtube.com/shorts/Em4PgMlMb8Q",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DhipaTJJOPW/",
+   "data": "2026-12-29T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 29,
    "heroi": "Funmilayo Ransome-Kuti",
