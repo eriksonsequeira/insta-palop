@@ -330,15 +330,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhipaTJJOPW/",
    "data": "2026-12-29T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 29,
    "heroi": "Funmilayo Ransome-Kuti",
    "fila": "Funmilayo Ransome-Kuti",
-   "pasta": "media/ep29-funmilayo-ransome-kuti"
-  },
+   "pasta": "media/ep29-funmilayo-ransome-kuti",
+   "youtube": "https://youtube.com/shorts/jfFI3fQrgJU",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DhlN7XlxZBL/",
+   "data": "2026-12-30T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 30,
    "heroi": "Samora Machel",
