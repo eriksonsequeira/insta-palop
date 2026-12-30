@@ -295,23 +295,21 @@
     "https://en.wikipedia.org/wiki/Island_of_Pr%C3%ADncipe_Biosphere_Reserve"
    ],
    "ig": "17877507399644129"
-  }
- ],
- "pendentes": [
+  },
   {
+   "numero": 26,
    "titulo": "Ferramentas mais velhas que o Homo",
    "texto": "Em Lomekwi 3, junto ao lago Turkana, no Quénia, foram encontradas ferramentas de pedra com cerca de 3,3 milhões de anos. A descoberta foi publicada em 2015, na revista Nature. São cerca de 700 mil anos mais antigas do que o anterior recorde.",
-   "emoji": "🪨",
    "pais": "Quénia",
-   "fonte": "Smithsonian Magazine",
    "fontes": [
     "https://www.smithsonianmag.com/science-nature/oldest-known-stone-tools-unearthed-kenya-180955341/",
     "https://www.sciencenews.org/article/earliest-known-stone-tools-unearthed-kenya",
     "https://www.scientificamerican.com/article/ancient-stone-tools-force-rethinking-of-human-origins/"
    ],
-   "numero": 26,
-   "img": "c0026.jpg"
-  },
+   "ig": "18122110850022149"
+  }
+ ],
+ "pendentes": [
   {
    "titulo": "O alfabeto nascido na Guiné",
    "texto": "Em 1949, Solomana Kanté, natural de Kankan, na Guiné, criou o N'Ko, um alfabeto para escrever as línguas mandingas da África Ocidental. Escreve-se da direita para a esquerda. O 14 de abril é celebrado como Dia do Alfabeto N'Ko.",
