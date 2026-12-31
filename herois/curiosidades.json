@@ -334,7 +334,62 @@
    ],
    "numero": 28,
    "img": "c0028.jpg"
+  },
+  {
+   "titulo": "Orquestras com 30 xilofones",
+   "texto": "No sul de Moçambique, o povo chope toca timbila: xilofones de madeira com ressoadores de cabaça. As orquestras juntam de cinco a trinta instrumentos. Em 2005, a UNESCO proclamou a Timbila Chope Obra-Prima do Património Oral e Imaterial da Humanidade.",
+   "emoji": "🎶",
+   "pais": "Moçambique",
+   "fonte": "UNESCO",
+   "fontes": [
+    "https://ich.unesco.org/en/RL/chopi-timbila-00133",
+    "https://www.unesco.emb-japan.go.jp/htm/d_ich_chopi%20timbila.htm",
+    "https://ich.unesco.org/en/projects/safeguarding-the-chopi-timbila-tradition-in-mozambique-00041"
+   ],
+   "numero": 29,
+   "img": "c0029.jpg"
+  },
+  {
+   "titulo": "As dunas que bebem nevoeiro",
+   "texto": "O Mar de Areia do Namibe, na Namíbia, é Património Mundial desde 2013. Segundo a UNESCO, é o único deserto costeiro do mundo com extensos campos de dunas influenciados pelo nevoeiro. Lá, o nevoeiro é a principal fonte de água para animais e plantas.",
+   "emoji": "🏜️",
+   "pais": "Namíbia",
+   "fonte": "UNESCO",
+   "fontes": [
+    "https://whc.unesco.org/en/list/1430",
+    "https://worldheritageoutlook.iucn.org/node/1175"
+   ],
+   "numero": 30,
+   "img": "c0030.jpg"
+  },
+  {
+   "titulo": "O primeiro ouro de Marrocos",
+   "texto": "Nos Jogos Olímpicos de Los Angeles, em 1984, Nawal El Moutawakel venceu os 400 metros barreiras femininos. A prova estreava-se nos Jogos. A atleta correu em 54,61 segundos e conquistou a primeira medalha de ouro olímpica de Marrocos.",
+   "emoji": "🥇",
+   "pais": "Marrocos",
+   "fonte": "World Athletics",
+   "fontes": [
+    "https://worldathletics.org/heritage/news/nawal-el-moutawakel-olympic-champion-comic-feature",
+    "https://en.wikipedia.org/wiki/Nawal_El_Moutawakel",
+    "https://au.finance.yahoo.com/news/changed-the-game-nawal-el-moutawakels-stunning-gold-medal-broke-barrier-for-muslim-athletes-130021373.html"
+   ],
+   "numero": 31,
+   "img": "c0031.jpg"
+  },
+  {
+   "titulo": "O país com 13 meses",
+   "texto": "Na Etiópia, o calendário oficial tem 13 meses. Os primeiros 12 têm 30 dias cada. O último, Pagume, tem só 5 dias, ou 6 nos anos bissextos. O Ano Novo, Enkutatash, é a 11 de setembro. Depois de um Pagume de 6 dias, passa para 12.",
+   "emoji": "📅",
+   "pais": "Etiópia",
+   "fonte": "Time and Date",
+   "fontes": [
+    "https://www.timeanddate.com/calendar/ethiopia-calendar.html",
+    "https://www.officeholidays.com/holidays/ethiopia/ethiopian-new-year",
+    "https://allafrica.com/stories/202509040487.html"
+   ],
+   "numero": 32,
+   "img": "c0032.jpg"
   }
  ],
- "n": 28
+ "n": 32
 }
