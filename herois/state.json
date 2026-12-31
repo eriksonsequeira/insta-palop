@@ -341,15 +341,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhlN7XlxZBL/",
    "data": "2026-12-30T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 30,
    "heroi": "Samora Machel",
    "fila": "Samora Machel",
-   "pasta": "media/ep30-samora-machel"
-  },
+   "pasta": "media/ep30-samora-machel",
+   "youtube": "https://youtube.com/shorts/pVEyqAwqAn4",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/Dhnxojcid8j/",
+   "data": "2026-12-31T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 31,
    "heroi": "Cheikh Anta Diop",
