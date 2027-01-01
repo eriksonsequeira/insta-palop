@@ -352,15 +352,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/Dhnxojcid8j/",
    "data": "2026-12-31T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 31,
    "heroi": "Cheikh Anta Diop",
    "fila": "Cheikh Anta Diop",
-   "pasta": "media/ep31-cheikh-anta-diop"
-  },
+   "pasta": "media/ep31-cheikh-anta-diop",
+   "youtube": "https://youtube.com/shorts/5H9oQhmLdH4",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/DhqXvFwt7F5/",
+   "data": "2027-01-01T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 32,
    "heroi": "Emir Abd el-Kader",
