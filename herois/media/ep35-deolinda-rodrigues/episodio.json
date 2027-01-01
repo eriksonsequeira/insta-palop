@@ -1,0 +1,79 @@
+{
+ "heroi": "Deolinda Rodrigues",
+ "datas": "1939 – c. 1968",
+ "paises": "Angola",
+ "personagem": "Black African woman, dark brown skin, about 27 years old, slim, oval face with high cheekbones, warm determined dark eyes, short natural afro hair, small round earrings; wears a 1960s olive-green guerrilla field shirt with rolled sleeves and khaki trousers, a simple patterned headwrap sometimes, carries a small notebook and pen (no visible writing)",
+ "titulo_ecra": "2 DE MARÇO: O DIA DELA",
+ "cenas": [
+  {
+   "texto": "Angola celebra as mulheres no dia em que a capturaram. Quem era ela?",
+   "ano": null,
+   "prompt": "Close-up heroic portrait of HERO standing tall at golden sunrise over the green hills of northern Angola, wind in her hair, proud firm gaze toward the horizon, soft glowing light behind her, empty sky and grass in the lower third"
+  },
+  {
+   "texto": "Chamava-se Deolinda Rodrigues. Nasceu em 1939, em Catete, Angola.",
+   "ano": "1939",
+   "prompt": "Peaceful 1940s village of Catete, Angola, small whitewashed houses with tiled roofs among baobab trees and red earth, Black African families with dark brown skin in period clothing walking, warm afternoon light, open foreground in lower third"
+  },
+  {
+   "texto": "Filha de professores, com o pai pastor metodista, era prima de Agostinho Neto. Cresceu entre livros.",
+   "ano": null,
+   "prompt": "A young Black African girl with dark brown skin, about 10 years old, short hair, simple 1940s cotton dress, sitting at a wooden table in a modest mission schoolhouse writing in a notebook, her Black African parents with dark brown skin, a teacher couple in 1940s clothes, smiling behind her, warm lamplight, no legible text"
+  },
+  {
+   "texto": "Aos 20 anos, a polícia colonial quis prendê-la. Fugiu para o Brasil.",
+   "ano": "1959",
+   "prompt": "HERO at age 20 wearing a 1950s modest dress and carrying a small suitcase, walking with determination up the gangway of a large ocean liner at Luanda harbour at dusk, calm sea and palm trees, looking back over her shoulder with resolve"
+  },
+  {
+   "texto": "Estudou no Brasil e nos Estados Unidos. Até escreveu a Martin Luther King.",
+   "ano": null,
+   "prompt": "HERO in a 1960s blouse and skirt sitting at a desk by a window in a university dormitory at night, writing a letter by lamplight, envelopes stacked beside her, a campus with autumn trees outside, no legible text"
+  },
+  {
+   "texto": "Em 1962, voltou a África. Ajudou a fundar a Organização da Mulher Angolana. Chamavam-lhe Langidila, a sentinela.",
+   "ano": "1962",
+   "prompt": "HERO standing in front of a group of Black African women with dark brown skin in colourful 1960s wrap dresses and headwraps, gathered under a large mango tree, she speaks passionately with an open raised hand, the women listen with pride and hope, bright daylight"
+  },
+  {
+   "texto": "Era a única mulher na direção do MPLA. Em 1966, entrou na guerrilha, no Esquadrão Kamy.",
+   "ano": "1966",
+   "prompt": "HERO walking at the front of a small group of Black African guerrilla fighters with dark brown skin, four of them women, all in olive-green 1960s uniforms with backpacks, crossing a dense misty tropical forest path, determined faces, no weapons visible"
+  },
+  {
+   "texto": "A 2 de março de 1967, foi capturada com quatro companheiras. Perdeu a vida em cativeiro, por volta de 1968.",
+   "ano": "1967",
+   "prompt": "HERO standing upright and dignified with four Black African women companions with dark brown skin in olive-green uniforms, side by side under a stormy twilight sky at the edge of a forest, calm unbroken expressions, holding hands, a single ray of light breaking through the clouds"
+  },
+  {
+   "texto": "Hoje, esse dia é o Dia da Mulher Angolana. A sua coragem vive em cada angolana.",
+   "ano": null,
+   "prompt": "Modern-day celebration in a sunny square in Luanda, a crowd of Black African women and girls with dark brown skin in vibrant colourful clothes smiling and holding flowers around a bronze monument of five standing women, joyful atmosphere, no text or flags"
+  },
+  {
+   "texto": "Deolinda Rodrigues. Heroína de África.",
+   "ano": null,
+   "prompt": "HERO in silhouette-lit portrait standing on a hill at sunset, looking proudly over Angola's vast landscape, a gentle breeze moving her headwrap, warm orange sky, open space in lower third"
+  }
+ ],
+ "legenda": "Angola celebra as mulheres no dia em que ela foi capturada. 🇦🇴\nDeolinda Rodrigues, \"Langidila\", nasceu em Catete em 1939. Fugiu da polícia colonial, estudou no Brasil e nos EUA e escreveu a Martin Luther King.\nVoltou para ajudar a fundar a Organização da Mulher Angolana e juntou-se à guerrilha no Esquadrão Kamy.\nCapturada a 2 de março de 1967, perdeu a vida por volta de 1968 — e esse dia é hoje o Dia da Mulher Angolana.\nQue mulher da tua família é a tua \"sentinela\"? Conta-nos nos comentários 👇\nSegue @herois_africanos para mais heróis da nossa história.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "DeolindaRodrigues",
+  "Angola",
+  "DiaDaMulherAngolana",
+  "HistoriaAfricana",
+  "MulheresAfricanas",
+  "PALOP"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Deolinda_Rodrigues",
+  "https://www.ufrgs.br/africanas/?p=917",
+  "https://www.infinite-women.com/?p=9264",
+  "https://revistas.uneb.br/index.php/africas/article/view/9403/6244"
+ ],
+ "numero": 35,
+ "fila": "Deolinda Rodrigues",
+ "proximo": "O GENERAL QUE TOMOU O TRONO|que voltou de Meca com o título de califa",
+ "thumb_ms": 98400
+}
