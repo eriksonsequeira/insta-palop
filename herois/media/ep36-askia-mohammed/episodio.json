@@ -1,0 +1,82 @@
+{
+ "heroi": "Askia Mohammed",
+ "datas": "c. 1443 – 1538",
+ "paises": "Mali / Império Songhai",
+ "personagem": "Black African man, dark brown skin, around 50 years old, strong dignified face, short neatly trimmed black beard with touches of grey, calm piercing eyes; wears a large white turban wrapped around the head, a flowing indigo-blue and white embroidered grand boubou robe of the 15th-century Sahel, a red and gold sash, leather sandals, a simple gold ring; regal, upright posture of a Songhai emperor",
+ "titulo_ecra": "ERGUEU UM DOS MAIORES IMPÉRIOS DE ÁFRICA",
+ "cenas": [
+  {
+   "texto": "Um general desafiou o herdeiro do trono. E ergueu um dos maiores impérios de África.",
+   "ano": null,
+   "prompt": "Epic low-angle portrait of HERO standing alone on a sand dune at golden sunset, robe and turban moving in the wind, confident gaze toward the horizon, the wide Niger River and the earthen city of Gao glowing far behind him, dramatic sky, empty space in the lower third"
+  },
+  {
+   "texto": "Chamava-se Muhammad Touré, o futuro Askia Mohammed. Nasceu por volta de 1443, na África Ocidental.",
+   "ano": null,
+   "prompt": "Wide view of a 15th-century Sahel village of round mud-brick houses with thatched roofs beside a river, Black African people with dark brown skin in colourful traditional robes going about daily life, a young Black African boy with dark brown skin in a simple white tunic looking at the sky, warm morning light, open space at bottom"
+  },
+  {
+   "texto": "Serviu como general do poderoso rei Sonni Ali, senhor do Império Songhai.",
+   "ano": null,
+   "prompt": "HERO as a younger general in light leather and cloth armour riding a horse at the head of Songhai cavalry along the Niger River, Black African horsemen with dark brown skin in colourful robes and turbans behind him, spears held upright, banners without symbols, dust in golden light, lower third clear"
+  },
+  {
+   "texto": "Em 1493, venceu o herdeiro Sonni Baru perto de Gao. Tomou o título de Askia.",
+   "ano": "1493",
+   "prompt": "HERO standing tall and solemn in a royal courtyard of the mud-brick city of Gao, being honoured by Black African nobles and soldiers with dark brown skin who raise their hands in acclamation, drums and horns, dramatic evening light, no weapons pointed at anyone, lower third empty"
+  },
+  {
+   "texto": "Em 1496, partiu para Meca com mil e quinhentos homens. No Cairo, recebeu o título de califa.",
+   "ano": "1496",
+   "prompt": "A long caravan of camels and horses crossing the golden Sahara desert under a vast sky, HERO riding at the front on a white horse, Black African horsemen and walkers with dark brown skin in robes and turbans following, distant dunes, cinematic wide shot, lower third clear"
+  },
+  {
+   "texto": "Alargou o império do Saara às cidades Haúça. Criou províncias, um exército profissional e medidas comuns.",
+   "ano": null,
+   "prompt": "HERO seated on a carved wooden throne under a shaded canopy, receiving Black African governors and merchants with dark brown skin in rich robes, a merchant showing balanced brass scales with gold dust and salt slabs, busy Sahel market in the background, warm light, space at bottom"
+  },
+  {
+   "texto": "Chamou sábios a Tombuctu. A cidade tornou-se um farol de conhecimento do mundo islâmico.",
+   "ano": null,
+   "prompt": "The earthen Sankore mosque of Timbuktu with wooden beams sticking out of its walls, in its courtyard Black African scholars and students with dark brown skin in white robes and turbans reading closed manuscripts and discussing, HERO walking among them with respect, soft afternoon light, no legible text, lower third clear"
+  },
+  {
+   "texto": "Já velho e cego, foi afastado pelo filho em 1528. Morreu em Gao, por volta de 1538.",
+   "ano": "1528",
+   "prompt": "HERO now elderly with a white beard and clouded eyes, sitting calmly and with dignity on a riverbank of the Niger at dusk, wrapped in a white robe, a wooden canoe nearby, serene melancholic orange sky, lower third empty"
+  },
+  {
+   "texto": "O seu túmulo em Gao é hoje Património Mundial. Símbolo de um império sábio e organizado.",
+   "ano": null,
+   "prompt": "The pyramid-shaped mud-brick Tomb of Askia in Gao with wooden stakes protruding from its walls, under a bright blue sky, modern Black African families and children with dark brown skin in colourful clothes looking up at it with pride, warm sunlight, lower third clear"
+  },
+  {
+   "texto": "Askia Mohammed. Herói de África.",
+   "ano": null,
+   "prompt": "Majestic heroic portrait of HERO standing in front of the Tomb of Askia at golden hour, arms calmly crossed, looking directly at the viewer with pride, glowing sunset sky, clean composition with empty lower third"
+  }
+ ],
+ "legenda": "Começou como general. Acabou à frente de um dos maiores impérios da história de África. 👑\nEm 1493, Askia Mohammed tomou o trono do Império Songhai e alargou-o do Saara às cidades Haúça.\nNa peregrinação a Meca, recebeu no Cairo o título de califa, e fez de Tombuctu um farol do saber.\nO seu túmulo em Gao é hoje Património Mundial da UNESCO.\nJá tinhas ouvido falar do Império Songhai? Conta-nos nos comentários! 👇\nSegue @herois_africanos para conheceres mais heróis da nossa história.",
+ "hashtags": [
+  "HeroisDeAfrica",
+  "AskiaMohammed",
+  "ImperioSonghai",
+  "HistoriaAfricana",
+  "Mali",
+  "Tombuctu",
+  "PALOP",
+  "OrgulhoAfricano"
+ ],
+ "fontes": [
+  "https://en.wikipedia.org/wiki/Askia_Muhammad_I",
+  "https://en.wikipedia.org/wiki/Tomb_of_Askia",
+  "https://whc.unesco.org/en/list/1139",
+  "https://encyclopedia.com/history/news-wires-white-papers-and-books/askia-muhammad-i",
+  "https://snl.no/Muhammad_Askia",
+  "https://www.ebsco.com/research-starters/history/songhai-empire"
+ ],
+ "numero": 36,
+ "fila": "Askia Mohammed",
+ "proximo": "O COMANDANTE QUE CAIU NO BOÉ|onde a independência seria proclamada em 1973",
+ "thumb_ms": 94300
+}
