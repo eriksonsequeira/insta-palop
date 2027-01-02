@@ -363,15 +363,20 @@
    "yt_cc": true,
    "permalink": "https://www.instagram.com/reel/DhqXvFwt7F5/",
    "data": "2027-01-01T18:00+00:00"
-  }
- ],
- "pendentes": [
+  },
   {
    "numero": 32,
    "heroi": "Emir Abd el-Kader",
    "fila": "Abd el-Kader",
-   "pasta": "media/ep32-abd-el-kader"
-  },
+   "pasta": "media/ep32-abd-el-kader",
+   "youtube": "https://youtube.com/shorts/cLWuTW98gYs",
+   "yt_seo": 2,
+   "yt_cc": true,
+   "permalink": "https://www.instagram.com/reel/Dhs8W2yB-wq/",
+   "data": "2027-01-02T18:00+00:00"
+  }
+ ],
+ "pendentes": [
   {
    "numero": 33,
    "heroi": "Noémia de Sousa",
